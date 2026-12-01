@@ -241,7 +241,8 @@ test('ten reviews have first-party provenance and are rendered from that source'
 
   const rail = read('components/TestimonialsRail.tsx');
   assert.match(rail, /import provenance from ['"]@\/app\/review-provenance\.json['"]/);
-  assert.match(rail, /provenance\.records\.map\(/);
+  assert.match(rail, /\[\.\.\.provenance\.records, \.\.\.provenance\.records\]\.map\(/);
+  assert.match(rail, /aria-hidden=\{index >= provenance\.records\.length \|\| undefined\}/);
   assert.match(rail, /href=\{provenance\.source\}/);
   assert.match(rail, /aria-label="Ten verified reviews"/);
 });
@@ -389,6 +390,7 @@ test('accessible color and motion controls meet the release contract', () => {
   assert.doesNotMatch(contactCss, /#ff755f/i, 'legacy low-contrast coral must be removed');
   assert.match(rail, /prefers-reduced-motion: reduce/);
   assert.match(rail, /onMouseEnter=\{\(\) => setInteractionPaused\(true\)\}/);
+  assert.match(rail, /onMouseLeave=/);
   assert.match(rail, /onFocusCapture=\{\(\) => setInteractionPaused\(true\)\}/);
   assert.match(rail, /onBlurCapture=/);
   assert.doesNotMatch(rail, /testimonial-card[^>]*tabIndex=/, 'review cards must not add unnecessary tab stops');

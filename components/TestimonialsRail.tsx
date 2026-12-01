@@ -28,7 +28,7 @@ export function TestimonialsRail() {
     return () => cancelAnimationFrame(frame);
   }, [paused]);
 
-  return <section className="testimonials" aria-labelledby="reviews-title"   onFocusCapture={() => setInteractionPaused(true)} onBlurCapture={event => { if (!event.currentTarget.contains(event.relatedTarget)) setInteractionPaused(false); }}>
+  return <section className="testimonials" aria-labelledby="reviews-title" onMouseEnter={() => setInteractionPaused(true)} onMouseLeave={event => { if (!event.currentTarget.contains(document.activeElement)) setInteractionPaused(false); }} onFocusCapture={() => setInteractionPaused(true)} onBlurCapture={event => { if (!event.currentTarget.contains(event.relatedTarget)) setInteractionPaused(false); }}>
     <div className="reviews-heading">
       <div><p className="eyebrow">Verified client perspective</p><h2 id="reviews-title">StealthAgents reviews</h2></div>
       <div className="reviews-controls">

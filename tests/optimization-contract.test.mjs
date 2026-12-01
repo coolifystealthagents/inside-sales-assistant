@@ -162,8 +162,9 @@ test('homepage discovery and service CTAs preserve the current contact and booki
   const marketing = read('components/Marketing.tsx');
   const leadForm = read('components/LeadForm.tsx');
   const thankYou = read('app/thank-you/page.tsx');
-  assert.match(marketing, /id="cta-home-hero-bookcall" className="button primary" href="\/contact-us">Request a discovery call/);
-  assert.match(marketing, /className="quiet-link" href="\/services">Explore services/);
+  assert.match(marketing, /const CTA = .*href="\/contact-us"/);
+  assert.match(marketing, /<CTA id="cta-home-hero-bookcall">Request a discovery call<\/CTA>/);
+  assert.match(marketing, /href="\/services">Explore services<\/Link>/);
   assert.match(leadForm, /router\.push\('\/thank-you'\)/);
   assert.match(thankYou, /https:\/\/go\.oncehub\.com\/StealthAgentsTeam/);
 });
