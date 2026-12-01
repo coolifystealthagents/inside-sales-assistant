@@ -116,84 +116,67 @@ test('homepage first fold keeps the primary CTA before imagery with natural resp
   assert.doesNotMatch(marketing, /className="method-art"/);
 });
 
-test('homepage hero, workflow strip, and introduction stay centered without scaling the page', () => {
+test('homepage hero and workflow overview stay centered without scaling the page', () => {
   const css = read('app/globals.css');
   const layout = read('app/layout.tsx');
+  const marketing = read('components/Marketing.tsx');
   assert.match(css, /\.home \.hero-copy\{[^}]*justify-self:center;text-align:left/);
   assert.match(css, /\.design-signal \.hero-visual\{[^}]*aspect-ratio:3\/2/);
   assert.match(css, /\.design-signal \.signal-strip\{[^}]*justify-items:center/);
-  assert.match(css, /\.home \.intro\{[^}]*justify-items:center[^}]*text-align:center/);
+  assert.match(marketing, /className="signal-strip"/);
+  assert.match(marketing, /className="home-audience"/);
   assert.doesNotMatch(css, /(?:^|[;{])\s*zoom\s*:/i, 'native browser zoom must not be overridden');
   assert.doesNotMatch(layout, /maximum-scale|user-scalable\s*=\s*["']?no/i, 'the viewport must remain user-zoomable');
 });
 
-test('homepage adds reviewable operating depth without unsupported performance claims', () => {
+test('homepage links published services and makes the inbound handoff concrete', () => {
   const marketing = read('components/Marketing.tsx');
   const site = read('lib/site.ts');
   const cssForHome = read('app/globals.css');
   const sources = JSON.parse(read('public/optimization/sources.json'));
-  for (const section of ['home-audience', 'home-ledger', 'home-onboarding', 'home-fit', 'home-faq']) {
+  for (const section of ['home-audience', 'home-services', 'home-example', 'home-engagement', 'home-faq', 'home-proof']) {
     assert.match(marketing, new RegExp(`className="[^"]*${section}`), `homepage is missing ${section}`);
   }
-  assert.match(marketing, /data-label="Preparation record"/);
-  assert.match(cssForHome, /\.home-ledger-table tbody td:before\{content:attr\(data-label\)/);
+  for (const slug of ['inbound-lead-routing', 'prospect-research', 'crm-administration', 'sales-follow-up', 'meeting-coordination', 'pipeline-reporting']) {
+    assert.match(marketing, new RegExp(slug));
+  }
+  assert.match(marketing, /href=\{`\/services\/\$\{service\.slug\}`\}/);
+  assert.match(marketing, /Request a discovery call/);
+  assert.match(marketing, /href="\/services">Explore services/);
+  assert.match(marketing, /Fictional data/);
+  assert.match(marketing, /Territory was missing/);
+  assert.match(marketing, /approved acknowledgment/);
+  assert.match(marketing, /seller owns qualification/);
+  assert.match(marketing, /Sales operations resolves routing exceptions/);
+  assert.match(marketing, /CRM access/);
+  assert.match(marketing, /Who owns the lead/);
+  assert.match(marketing, /What reporting can the assistant provide/);
+  assert.match(marketing, /not specific performance claims about this sales service/);
+  assert.match(cssForHome, /\.home-example-layout\{display:grid/);
   assert.match(site, /heroImage:\s*'\/optimization\/home\.webp'/);
   assert.ok(sources.some((asset) => asset.file === '/optimization/home.webp' && asset.photograph === true && asset.license));
   assert.ok(statSync(join(root, 'public/optimization/home.webp')).size > 50_000);
-  assert.match(marketing, /Review a focused sample and update the process when patterns emerge/);
 });
 
-test('homepage method uses licensed collaboration photography and keeps the workflow guidance and CTA', () => {
+test('homepage discovery and service CTAs preserve the current contact and booking flow', () => {
   const marketing = read('components/Marketing.tsx');
-  const mapping = read('lib/site-imagery.ts');
-  const css = read('components/Marketing.module.css');
-  const provenance = read('ASSET_PROVENANCE.md');
-  const start = marketing.indexOf('<section className="section method"');
-  const end = marketing.indexOf('<section className="section home-onboarding"', start);
-  const method = marketing.slice(start, end);
-
-  assert.ok(start >= 0 && end > start, 'homepage method section should remain before onboarding');
-  assert.match(method, /<figure className=\{styles\.methodPhoto\}>/);
-  assert.match(method, /src=\{imagery\.homeWorkflow\.src\} alt=\{imagery\.homeWorkflow\.alt\} width=\{2400\} height=\{1600\}/);
-  assert.doesNotMatch(method, /process-panel|process-diagram/);
-  for (const detail of ['recurring work that already has an owner', 'clear escalation path', 'Define the boundary.', 'Document the handoff.', 'Improve with evidence.', 'Set inputs, output format, review points, and exception rules.', 'Review a focused sample']) {
-    assert.ok(method.includes(detail), `homepage method must retain ${detail}`);
-  }
-  assert.match(method, /id="cta-home-method-consultation"/);
-  assert.match(method, /Plan a free consultation/);
-  assert.match(mapping, /homeWorkflow:\s*\{[^}]*home-method-team\.webp[^}]*alt:/);
-  assert.match(mapping, /Three coworkers review a laptop together in a bright office/);
-  assert.match(provenance, /home-method-team\.webp[^\n]*https:\/\/www\.pexels\.com\/photo\/focused-business-team-with-laptop-discussing-project-3932229\//);
-  assert.match(css, /\.methodPhoto\s*\{[^}]*aspect-ratio:\s*3 \/ 2/);
-  assert.match(css, /\.methodPhoto img\s*\{[^}]*object-fit:\s*cover/);
+  const leadForm = read('components/LeadForm.tsx');
+  const thankYou = read('app/thank-you/page.tsx');
+  assert.match(marketing, /id="cta-home-hero-bookcall" className="button primary" href="\/contact-us">Request a discovery call/);
+  assert.match(marketing, /className="quiet-link" href="\/services">Explore services/);
+  assert.match(leadForm, /router\.push\('\/thank-you'\)/);
+  assert.match(thankYou, /https:\/\/go\.oncehub\.com\/StealthAgentsTeam/);
 });
 
-test('controlled-start steps keep their copy and use ordered, decorative workflow icons', () => {
+test('engagement steps identify client inputs and first-handoff review', () => {
   const marketing = read('components/Marketing.tsx');
-  const icons = read('components/Icons.tsx');
-  const css = read('app/globals.css');
-  const start = marketing.indexOf('const onboardingSteps = [');
-  const end = marketing.indexOf('\n];', start);
-  const steps = marketing.slice(start, end);
-  const expected = [
-    ['Choose one recurring queue', 'Start with work that has known inputs and an existing owner.', 'QueueListIcon'],
-    ['Set the handoff boundary', 'Name the source, expected output, access level, reviewer, and exception path.', 'ShieldIcon'],
-    ['Review a bounded sample', 'Compare completed work with the acceptance checklist and keep each exception visible.', 'ClipboardCheckIcon'],
-    ['Expand only after review', 'Add scope when the owner can inspect the record and explain the next action.', 'ExpandArrowsIcon'],
-  ];
-  let cursor = -1;
-  for (const [title, copy, icon] of expected) {
-    const next = steps.indexOf(`title: '${title}'`, cursor + 1);
-    assert.ok(next > cursor, `${title} should stay in order`);
-    assert.ok(steps.slice(next).includes(`copy: '${copy}'`), `${title} copy should remain unchanged`);
-    assert.ok(steps.slice(next).includes(`Icon: ${icon}`), `${title} should use ${icon}`);
-    assert.match(icons, new RegExp(`function ${icon}\\(\\)[^\\n]*aria-hidden="true"`));
-    cursor = next;
-  }
-  assert.match(marketing, /className="home-onboarding-icon" aria-hidden="true"><Icon \/><\/span>/);
-  assert.doesNotMatch(steps, /padStart|index \+/);
-  assert.match(css, /\.home-onboarding-icon\{display:grid;width:3rem;height:3rem/);
-  assert.match(css, /\.home-onboarding-icon\{margin-bottom:1rem\}/);
+  assert.match(marketing, /Map the workflow/);
+  assert.match(marketing, /Set the role boundary/);
+  assert.match(marketing, /Match the support/);
+  assert.match(marketing, /Review the first handoffs/);
+  assert.match(marketing, /What your team brings/);
+  assert.match(marketing, /A sample queue or recurring task/);
+  assert.match(marketing, /A named reviewer and exception owner/);
 });
 
 test('blog and research indexes include every published family and expose working search and topic filters', () => {
