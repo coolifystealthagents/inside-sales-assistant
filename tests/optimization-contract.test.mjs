@@ -153,6 +153,7 @@ test('homepage links published services and makes the inbound handoff concrete',
   assert.match(marketing, /What reporting can the assistant provide/);
   assert.match(marketing, /not specific performance claims about this sales service/);
   assert.match(cssForHome, /\.home-example-layout\{display:grid/);
+  assert.match(cssForHome, /\.home-proof \.testimonials-rail\{display:flex/);
   assert.match(site, /heroImage:\s*'\/optimization\/home\.webp'/);
   assert.ok(sources.some((asset) => asset.file === '/optimization/home.webp' && asset.photograph === true && asset.license));
   assert.ok(statSync(join(root, 'public/optimization/home.webp')).size > 50_000);
