@@ -2,13 +2,23 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { site } from '@/lib/site';
 import { blogPosts } from '@/lib/content';
-import { ArrowIcon, CheckIcon, SparkIcon } from './Icons';
+import { ArrowIcon, BarChartIcon, BranchingArrowsIcon, CalendarIcon, CheckIcon, ClipboardCheckIcon, DatabaseIcon, DocumentSearchIcon, PersonCheckIcon, ReplyMessageIcon, ShieldCheckIcon, SparkIcon, WorkflowDiagramIcon } from './Icons';
 import { TestimonialsRail } from './TestimonialsRail';
 
 const CTA = ({ id, children }: { id: string; children: React.ReactNode }) => <Link id={id} className="button primary" href="/contact-us">{children} <ArrowIcon /></Link>;
 
-const featuredServices = ['inbound-lead-routing', 'prospect-research', 'crm-administration', 'sales-follow-up', 'meeting-coordination', 'pipeline-reporting'];
-const services = featuredServices.map(slug => site.services.find(service => service.slug === slug)).filter((service): service is NonNullable<typeof service> => Boolean(service));
+const featuredServices = [
+  { slug: 'inbound-lead-routing', Icon: BranchingArrowsIcon },
+  { slug: 'prospect-research', Icon: DocumentSearchIcon },
+  { slug: 'crm-administration', Icon: DatabaseIcon },
+  { slug: 'sales-follow-up', Icon: ReplyMessageIcon },
+  { slug: 'meeting-coordination', Icon: CalendarIcon },
+  { slug: 'pipeline-reporting', Icon: BarChartIcon },
+];
+const services = featuredServices.flatMap(({ slug, Icon }) => {
+  const service = site.services.find(item => item.slug === slug);
+  return service ? [{ service, Icon }] : [];
+});
 
 const inboundSteps = [
   { title: 'Inquiry lands', label: 'CRM intake', copy: 'The assistant checks the approved queue, captures the source and received time, and records the prospect’s stated request.' },
@@ -19,10 +29,10 @@ const inboundSteps = [
 ];
 
 const engagementSteps = [
-  ['Map the workflow', 'Describe one recurring queue, its current owner, and where work gets stuck.'],
-  ['Set the role boundary', 'Agree the required fields, approved sources, access, reviewer, and escalation rules.'],
-  ['Match the support', 'Review professionals whose strengths fit the work and communication needs.'],
-  ['Review the first handoffs', 'Compare completed work with your checklist, resolve exceptions, and adjust the scope with your owner.'],
+  { title: 'Map the workflow', copy: 'Describe one recurring queue, its current owner, and where work gets stuck.', Icon: WorkflowDiagramIcon },
+  { title: 'Set the role boundary', copy: 'Agree the required fields, approved sources, access, reviewer, and escalation rules.', Icon: ShieldCheckIcon },
+  { title: 'Match the support', copy: 'Review professionals whose strengths fit the work and communication needs.', Icon: PersonCheckIcon },
+  { title: 'Review the first handoffs', copy: 'Compare completed work with your checklist, resolve exceptions, and adjust the scope with your owner.', Icon: ClipboardCheckIcon },
 ];
 
 const homeFaqs = [
@@ -57,7 +67,7 @@ export function HomePage() {
 
     <section className="section services home-services" aria-labelledby="home-services-heading">
       <div className="home-section-intro"><p className="eyebrow">What you can delegate</p><h2 id="home-services-heading">Move the work between conversations.</h2><p>Give recurring preparation and coordination a clear owner while your sellers keep the customer decisions.</p></div>
-      <div className="home-service-list">{services.map((service, index) => <Link className="home-service-item" href={`/services/${service.slug}`} key={service.slug}><span className="home-service-index">0{index + 1}</span><span><strong>{service.name}</strong><small>{service.short}</small></span><ArrowIcon /></Link>)}</div>
+      <div className="home-service-list">{services.map(({ service, Icon }) => <Link className="home-service-item" href={`/services/${service.slug}`} key={service.slug}><span className="home-list-icon" aria-hidden="true"><Icon /></span><span className="home-service-copy"><strong>{service.name}</strong><small>{service.short}</small></span><ArrowIcon /></Link>)}</div>
       <Link className="text-link home-all-services" href="/services">View all services <ArrowIcon /></Link>
     </section>
 
@@ -80,7 +90,7 @@ export function HomePage() {
 
     <section className="section home-engagement" aria-labelledby="home-engagement-heading">
       <div className="home-section-intro"><p className="eyebrow">How an engagement starts</p><h2 id="home-engagement-heading">Start with one queue your team can review.</h2><p>The current service model moves from workflow discovery and role design to candidate matching and a controlled launch.</p><CTA id="cta-home-method-consultation">Book a discovery call</CTA></div>
-      <div className="home-engagement-detail"><ol className="home-engagement-steps">{engagementSteps.map(([title, copy], index) => <li key={title}><span>0{index + 1}</span><div><h3>{title}</h3><p>{copy}</p></div></li>)}</ol>
+      <div className="home-engagement-detail"><ol className="home-engagement-steps">{engagementSteps.map(({ title, copy, Icon }) => <li key={title}><span className="home-list-icon" aria-hidden="true"><Icon /></span><div><h3>{title}</h3><p>{copy}</p></div></li>)}</ol>
         <aside className="home-client-input"><h3>What your team brings</h3><ul><li>A sample queue or recurring task</li><li>Current field rules, templates, and approved sources</li><li>Systems and the access level under consideration</li><li>A named reviewer and exception owner</li></ul></aside>
       </div>
     </section>
