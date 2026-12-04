@@ -29,3 +29,10 @@
 .role-profile .eyebrow,.role-profile h1,.role-profile>div>p {color:#f4f8ff}
 .role-profile h1 {font:720 clamp(2.4rem,4.5vw,5rem)/1.04 system-ui,sans-serif;letter-spacing:-.045em}
 .role-profile .page-hero-image {border-radius:22px;overflow:hidden}
+@media(min-width:761px){
+  .home .hero .hero-copy{justify-self:start;margin-inline:0;width:48%;max-width:690px}
+}
+@media(max-width:760px){
+  .home .hero .hero-copy{order:0;justify-self:stretch;width:100%}
+  .home .hero .hero-visual{order:1;justify-self:stretch;width:100%;border-radius:14px}
+}
