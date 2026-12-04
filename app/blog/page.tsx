@@ -1,3 +1,4 @@
+import { libraryPreview } from '@/app/library-preview';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { blogPosts } from '@/lib/content';
@@ -26,7 +27,7 @@ export default function BlogPage() {
     <ResourceFilters targetId="blog-resource-list" resourceNoun="blog articles" topics={topics} total={indexPosts.length} />
     <div className="article-grid editorial-index" id="blog-resource-list">
     {indexPosts.map(post => <Link className="article-card" href={`/blog/${post.slug}`} key={post.slug} data-resource-card data-topic={post.category} data-search={`${post.title} ${post.description} ${post.category}`}>
-      {post.thumbnail ? <img src={post.thumbnail} width="1200" height="630" alt="" /> : <TopicVisual compact title={post.title} seed={post.slug} intake={post.category.toUpperCase()} process="WORKFLOW" output="GUIDE" />}
+      {post.thumbnail ? <img loading="lazy" decoding="async" src={libraryPreview(post.thumbnail)} width="1200" height="630" alt="" /> : <TopicVisual compact title={post.title} seed={post.slug} intake={post.category.toUpperCase()} process="WORKFLOW" output="GUIDE" />}
       <span className="pill">{post.category}</span>
       <h2>{post.title}</h2>
       <p>{post.description}</p>
