@@ -1,0 +1,28 @@
+@font-face {
+  font-family: 'manrope';
+  src: url('/specialist-studio/type/manrope.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+:root { --brand-reading:'manrope',Arial,sans-serif; --brand-heading:'manrope',Arial,sans-serif; }
+body { --body:var(--brand-reading)!important; --display:var(--brand-heading)!important; font-family:var(--brand-reading)!important }
+body :is(p,li,dt,dd,label,a,button,input,select,textarea,summary,figcaption,small,th,td,blockquote) { font-family:var(--brand-reading)!important }
+body :is(h1,h2,h3,h4,h5,h6),body :is(h1,h2,h3,h4,h5,h6) :is(a,span,em,strong) { font-family:var(--brand-heading)!important }
+body :is(h1,h2,h3) {text-wrap:balance}
+body main h1 {letter-spacing:-.052em!important}
+body main :is(.section,.contact-section,.mortgage-section,.service-system) {padding-block:clamp(32px,4.25vw,64px)}
+body main :is(.closing,.mortgage-closing) {padding-block:clamp(42px,5vw,76px);min-height:0}
+body main .workflow-example,body main .selection-guide {margin-block:clamp(26px,3.5vw,54px)}
+
+/* A sales queue pairs concise records with landscape previews. */
+.home .home-service-list {gap:0 2rem}
+.home .home-service-item {border-radius:0;border:0;border-top:1px solid #a4b5d1; padding:1rem 0; background:transparent}
+.home .home-service-item .home-list-thumb {border-radius:6px;object-fit:cover}
+.home .home-service-item:hover {background:#eef4ff}
+@media(min-width:920px){
+  main .sales-catalog {grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  main .sales-catalog a:has(h3){display:grid;grid-template-columns:31% 1fr;column-gap:1rem;align-content:center;padding:1rem;border-radius:8px}
+  main .sales-catalog a>span:has(img){grid-area:1/1/span 3/2;aspect-ratio:1;width:100%;margin:0;align-self:center;border:0;border-radius:4px}
+  main .sales-catalog a>:not(span:has(img)){grid-column:2}
+}

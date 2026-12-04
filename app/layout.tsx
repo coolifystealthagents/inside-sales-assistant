@@ -6,6 +6,7 @@ import './globals.css';
 
 import "./site-chrome-fixes.css";
 import "./specialist-studio.css";
+import "./brand.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(`https://${site.domain}`),
