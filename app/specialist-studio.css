@@ -1,0 +1,25 @@
+
+.workflow-example { --example-accent: #2c539e; margin:clamp(32px,5vw,80px) auto; width:min(90%,1360px); display:grid; gap:clamp(20px,4vw,64px); align-items:start; color:#182c33; }
+.workflow-example header { position:static; height:auto; background:none; box-shadow:none; display:block; padding:0; border:0; }
+.workflow-example .example-label { color:var(--example-accent); font:700 12px/1.5 system-ui,sans-serif; text-transform:uppercase; letter-spacing:.12em; margin:0 0 12px; }
+.workflow-example h2 { color:inherit; margin:0 0 14px; font-size:clamp(1.8rem,3.4vw,3.5rem); line-height:1.06; letter-spacing:-.035em; max-width:23ch; }
+.workflow-example header>p:last-child { max-width:55ch; margin:0; font-size:1.05rem; line-height:1.55; }
+.workflow-example .example-stages { list-style:none; padding:0; margin:0; display:grid; gap:0; }
+.example-stages strong,.example-stages dt { display:block; font-weight:700; font-size:1.04rem; }
+.example-stages p,.example-stages dd { color:inherit; line-height:1.5; font-size:1rem; margin:6px 0 0; }
+@media(prefers-reduced-motion:no-preference){ a:has(img):hover img {filter:saturate(1.08)} }
+
+.sales-catalog a:has(h3){border-radius:14px;border:1px solid #bbcaee;overflow:hidden}.sales-catalog a:has(h3):hover{box-shadow:0 6px 20px #1227561a}.sales-catalog h3{letter-spacing:-.025em}
+ .home .hero{position:relative;isolation:isolate;background:#10244b;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);padding:clamp(28px,5vw,84px);gap:4vw;min-height:0;align-items:center}.home .hero .hero-copy{position:relative;z-index:1;padding:0}.home .hero h1{color:white;font-family:system-ui,sans-serif;font-size:clamp(2.7rem,5.2vw,5.8rem);max-width:17ch;line-height:1.01;letter-spacing:-.055em}.home .hero h1 em{color:#a2c6ff}.home .hero .hero-visual{border-radius:48% 48% 14px 14px;aspect-ratio:1.45;min-height:0;overflow:hidden;border:1px solid #698dc2;box-shadow:none}.home-list-thumb{width:84px;height:60px;object-fit:cover;border-radius:8px}.home .home-service-item{grid-template-columns:auto 1fr auto}.home .signal-strip{background:#263f73;color:white}
+.workflow-example{background:#edf3ff;padding:clamp(22px,4vw,56px);border-radius:24px;grid-template-columns:.85fr 1fr}.example-stages li{border-left:3px solid #3673d2;margin-left:8px;padding:0 0 22px 20px}.example-stages li:last-child{padding-bottom:0}
+@media(max-width:760px){
+  .workflow-example,.workflow-example .example-stages{grid-template-columns:1fr}
+  .home .hero,.home.design-commerce .hero,.mortgage-home .mortgage-hero{grid-template-columns:minmax(0,1fr);gap:16px}
+  .home .hero .hero-visual,.home.design-commerce .hero-visual,.mortgage-home .mortgage-hero-art{order:0;min-height:0;height:clamp(210px,56vw,340px);width:auto;aspect-ratio:auto}
+  .home .hero .hero-copy{min-width:0}
+  .documentary-hero-home .documentary-media{border-radius:38px 8px}
+  .home .hero .hero-actions,.documentary-hero-home .hero-actions{flex-wrap:wrap}
+}
+
+.selection-guide{width:min(90%,1360px);margin:clamp(32px,5vw,78px) auto;display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:clamp(18px,3vw,52px);border-top:4px solid #2c539e;padding-top:26px}.selection-guide h2{font-size:clamp(1.7rem,3vw,2.9rem);line-height:1.08;letter-spacing:-.035em;margin:0}.selection-guide h3{margin:0 0 8px;font-size:1.15rem}.selection-guide p{line-height:1.6;margin:0}@media(max-width:760px){.selection-guide{grid-template-columns:1fr}}
+@media(min-width:761px){.home .hero{display:block;overflow:hidden}.home .hero .hero-copy{max-width:58%}.home .hero .hero-visual{position:absolute;inset:0 0 0 auto;width:54%;height:100%;border:0;border-radius:0;aspect-ratio:auto}.home .hero .hero-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#10244b,transparent 48%);pointer-events:none}.home .hero .hero-label{z-index:1}}

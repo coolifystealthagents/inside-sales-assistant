@@ -73,7 +73,7 @@ export default function ServicesPage() {
           <h2 id="service-offering-heading">Match the role to the queue.</h2>
           <p>Browse support built around the recurring work your sales team needs to prepare, coordinate, and review.</p>
         </div>
-        <div className={styles.roleGrid}>
+        <div className={`${styles.roleGrid} sales-catalog`}>
           {site.services.map(service => {
             const image = serviceImagery[service.slug];
             const cardPosition = service.slug === 'inbound-lead-routing' ? 'center 72%' : image.position ?? 'center center';
@@ -88,6 +88,11 @@ export default function ServicesPage() {
           })}
         </div>
       </div>
+    </section>
+    <section className="selection-guide" aria-label="Where does the next sales action belong?">
+      <h2>Where does the next sales action belong?</h2>
+      <div><h3>Before a seller takes the call</h3><p>Use inbound routing to establish ownership. Use prospect research when the owner is known but the account background is incomplete.</p></div>
+      <div><h3>After a conversation</h3><p>Meeting coordination handles the calendar. Follow-up support records the agreed action and prepares the approved message.</p></div>
     </section>
 
     <section className={styles.boundarySection} aria-labelledby="task-boundary-heading">

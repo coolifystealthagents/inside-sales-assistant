@@ -1,5 +1,7 @@
+import { WorkflowExample } from './WorkflowExample';
 import Image from 'next/image';
 import Link from 'next/link';
+import { serviceImagery } from '@/lib/site-imagery';
 import { site } from '@/lib/site';
 import { blogPosts } from '@/lib/content';
 import { ArrowIcon, BarChartIcon, BranchingArrowsIcon, CalendarIcon, CheckIcon, ClipboardCheckIcon, DatabaseIcon, DocumentSearchIcon, PersonCheckIcon, ReplyMessageIcon, ShieldCheckIcon, SparkIcon, WorkflowDiagramIcon } from './Icons';
@@ -55,8 +57,9 @@ export function HomePage() {
         <div className="hero-actions"><CTA id="cta-home-hero-bookcall">Request a discovery call</CTA><Link className="quiet-link" href="/services">Explore services</Link></div>
         <div className="hero-principles"><span><CheckIcon /> Clear task boundaries</span><span><CheckIcon /> Seller-owned decisions</span></div>
       </div>
-      <div className="hero-visual"><Image src={site.heroImage} alt="Sales operations professional coordinating work at a laptop" fill priority sizes="(max-width: 900px) 100vw, 52vw" /><div className="hero-label"><SparkIcon /><span>Research, records, and next steps kept in view.</span></div></div>
+      <div className="hero-visual"><Image src="/specialist-studio/cover.webp" alt="Headset on a cobalt-blue studio block" fill priority sizes="(max-width: 900px) 100vw, 52vw" /><div className="hero-label"><SparkIcon /><span>Research, records, and next steps kept in view.</span></div></div>
     </section>
+    <WorkflowExample />
 
     <section className="signal-strip" aria-label="Inside sales workflow"><span>Prospecting support</span><span>CRM hygiene</span><span>Follow through</span><span>Pipeline visibility</span></section>
 
@@ -67,7 +70,7 @@ export function HomePage() {
 
     <section className="section services home-services" aria-labelledby="home-services-heading">
       <div className="home-section-intro"><p className="eyebrow">What you can delegate</p><h2 id="home-services-heading">Move the work between conversations.</h2><p>Give recurring preparation and coordination a clear owner while your sellers keep the customer decisions.</p></div>
-      <div className="home-service-list">{services.map(({ service, Icon }) => <Link className="home-service-item" href={`/services/${service.slug}`} key={service.slug}><span className="home-list-icon" aria-hidden="true"><Icon /></span><span className="home-service-copy"><strong>{service.name}</strong><small>{service.short}</small></span><ArrowIcon /></Link>)}</div>
+      <div className="home-service-list">{services.map(({ service }) => <Link className="home-service-item" href={`/services/${service.slug}`} key={service.slug}><Image className="home-list-thumb" src={serviceImagery[service.slug].src} alt="" width={168} height={120} /><span className="home-service-copy"><strong>{service.name}</strong><small>{service.short}</small></span><ArrowIcon /></Link>)}</div>
       <Link className="text-link home-all-services" href="/services">View all services <ArrowIcon /></Link>
     </section>
 
