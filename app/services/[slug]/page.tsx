@@ -25,7 +25,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   const image = serviceImagery[service.slug];
   const related = service.related.map(item => serviceBySlug(item)).filter(Boolean);
   return <main className="ob-service-detail">
-    <header className="page-hero split-hero"><div><p className="eyebrow">Specialist inside sales role</p><h1>{service.name}</h1><p>{service.short}</p><Link id={`cta-services-${service.slug}-bookcall`} className="button primary" href="/contact-us">Discuss this role <ArrowIcon /></Link></div><ContextImage image={image} className="page-hero-image" priority /></header>
+    <header className="page-hero split-hero role-profile"><div><p className="eyebrow">Specialist inside sales role</p><h1>{service.name}</h1><p>{service.short}</p><Link id={`cta-services-${service.slug}-bookcall`} className="button primary" href="/contact-us">Discuss this role <ArrowIcon /></Link></div><ContextImage image={image} className="page-hero-image" priority /></header>
     <section className="section service-intro"><div><p className="eyebrow">Audience and problem</p><h2>Where this role creates useful capacity.</h2></div><div><p><strong>Built for:</strong> {service.audience}</p><p>{service.problem}</p></div></section>
     <div className="content-wrap service-prose">
       <div className="service-two-col"><ListBlock title="Inputs required" items={service.inputs} /><ListBlock title="Scope and tasks" items={service.tasks} /></div>
