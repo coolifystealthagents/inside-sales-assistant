@@ -50,3 +50,6 @@ body .testimonials .review-stars {color:#916100;line-height:1}
 .ob-service-detail .service-prose .workflow-list {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr));gap:8px}
 .ob-service-detail .workflow-list li {padding:1rem;background:#173658;color:white;border-radius:6px}
 @media(max-width:700px){.ob-service-detail .service-two-col {grid-template-columns:1fr}}
+.ob-service-detail .service-prose {gap:12px}
+.ob-service-detail .service-prose > section,.ob-service-detail .service-two-col {width:100%;max-width:none;margin:0}
+.ob-service-detail .service-two-col {background:transparent;border:0}
