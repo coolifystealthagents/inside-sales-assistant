@@ -57,7 +57,7 @@ export function HomePage() {
         <div className="hero-actions"><CTA id="cta-home-hero-bookcall">Request a discovery call</CTA><Link className="quiet-link" href="/services">Explore services</Link></div>
         <div className="hero-principles"><span><CheckIcon /> Clear task boundaries</span><span><CheckIcon /> Seller-owned decisions</span></div>
       </div>
-      <div className="hero-visual"><Image src="/specialist-studio/cover.webp" alt="Headset on a cobalt-blue studio block" fill priority sizes="(max-width: 900px) 100vw, 52vw" /><div className="hero-label"><SparkIcon /><span>Research, records, and next steps kept in view.</span></div></div>
+      <div className="hero-visual"><Image unoptimized src="/specialist-studio/sales-team.webp" alt="Three sales colleagues reviewing an account together at a laptop" fill priority sizes="(max-width: 900px) 100vw, 52vw" /><div className="hero-label"><SparkIcon /><span>Research, records, and next steps kept in view.</span></div></div>
     </section>
     <WorkflowExample />
 
@@ -100,7 +100,7 @@ export function HomePage() {
 
     <section className="section home-faq" aria-labelledby="home-faq-heading"><div className="home-section-intro"><p className="eyebrow">Common buyer questions</p><h2 id="home-faq-heading">Keep access, ownership, and reporting clear.</h2><p>Define the operating rules with the people who own the system and the sales relationship.</p></div><div>{homeFaqs.map(([question, answer]) => <details key={question}><summary>{question}</summary><p>{answer}</p></details>)}</div></section>
 
-    <section className="home-proof" aria-label="Verified client perspectives"><div className="home-proof-intro"><p className="eyebrow">Client perspectives</p><p>Verified reviews of StealthAgents’ broader remote staffing support. These comments are not specific performance claims about this sales service.</p></div><TestimonialsRail /></section>
+    <section className="home-proof" aria-label="Verified client perspectives"><div className="home-proof-intro"><p>Clients describe their experience with our staffing partner, StealthAgents. These are not specific performance claims about this sales service.</p></div><TestimonialsRail /></section>
 
     <section className="section journal"><div className="section-heading"><p className="eyebrow">Field notes</p><h2>Practical guidance for better sales handoffs.</h2></div><Latest /></section>
 

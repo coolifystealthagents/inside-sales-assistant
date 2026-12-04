@@ -26,3 +26,27 @@ body main .workflow-example,body main .selection-guide {margin-block:clamp(26px,
   main .sales-catalog a>span:has(img){grid-area:1/1/span 3/2;aspect-ratio:1;width:100%;margin:0;align-self:center;border:0;border-radius:4px}
   main .sales-catalog a>:not(span:has(img)){grid-column:2}
 }
+
+.home .hero .hero-visual img {object-position:55% center}
+.home .home-proof {background:#e9eff7;padding:clamp(26px,4vw,52px) 5vw}
+.home .home-proof-intro {padding:0;margin-bottom:.35rem}
+.home .home-proof .testimonials {padding:0;max-width:none}
+body .testimonials .reviews-heading {display:flex;align-items:baseline;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin:0 0 1rem}
+body .testimonials .reviews-heading .eyebrow {display:none}
+body .testimonials .reviews-heading h2 {font-size:clamp(1.4rem,3vw,2.1rem);margin:0;letter-spacing:-.03em}
+body .testimonials .reviews-controls a {color:inherit;text-underline-offset:3px}
+body .testimonials .testimonial-card {display:flex;flex-direction:column;gap:.5rem;background:#fff;color:#162e52;border:1px solid #bfcddd;border-top:3px solid #4165aa;border-radius:8px;padding:1.1rem;height:auto;min-height:0;box-shadow:none}
+body .testimonials .testimonial-card h3 {margin:0;font-size:1.1rem;line-height:1.25}
+body .testimonials .testimonial-card blockquote {font-size:.98rem;line-height:1.45;margin:0;color:#344760}
+body .testimonials .testimonial-card p {margin:auto 0 0;padding-top:.55rem;border-top:1px solid #d9e2ed;color:#213955}
+body .testimonials .testimonial-card p span {display:block;font-size:.8rem}
+body .testimonials .review-stars {color:#916100;line-height:1}
+.ob-service-detail .service-prose {width:min(1280px,92%);max-width:none;margin:auto;padding:0 0 2rem}
+.ob-service-detail .service-prose > section,.ob-service-detail .service-two-col {margin:0 0 14px}
+.ob-service-detail .service-two-col {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.ob-service-detail .service-prose section {padding:clamp(17px,2.3vw,29px);background:#f0f5fb;border:1px solid #cdd9ea;border-radius:12px;min-width:0}
+.ob-service-detail .service-two-col section {margin:0}
+.ob-service-detail .service-prose h2 {font-size:clamp(1.35rem,2.2vw,2rem);margin:0 0 .65rem}
+.ob-service-detail .service-prose .workflow-list {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr));gap:8px}
+.ob-service-detail .workflow-list li {padding:1rem;background:#173658;color:white;border-radius:6px}
+@media(max-width:700px){.ob-service-detail .service-two-col {grid-template-columns:1fr}}

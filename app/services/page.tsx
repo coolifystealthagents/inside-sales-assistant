@@ -61,7 +61,7 @@ export default function ServicesPage() {
           <p className={styles.heroNote}>Start with one recurring queue. Expand only after the handoff and review process works.</p>
         </div>
         <figure className={styles.heroImageFrame}>
-          <Image src={imagery.services.src} alt={imagery.services.alt} fill priority sizes="(max-width: 900px) 100vw, 50vw" style={{ objectPosition: imagery.services.position }} />
+          <Image unoptimized src="/specialist-studio/services-desk.webp" alt={imagery.services.alt} fill priority sizes="(max-width: 900px) 100vw, 50vw" style={{ objectPosition: imagery.services.position }} />
         </figure>
       </div>
     </header>
@@ -77,7 +77,7 @@ export default function ServicesPage() {
           {site.services.map(service => {
             return <Link className={styles.roleCard} href={`/services/${service.slug}`} key={service.slug}>
               <span className={styles.roleImageFrame}>
-                <Image className={styles.roleImage} src={`/specialist-studio/catalog/${service.slug}.webp`} alt="" width={1200} height={800} sizes="(max-width: 600px) 100vw, 300px" style={{ objectPosition: service.slug === 'inbound-lead-routing' ? 'center 72%' : 'center' }} />
+                <Image unoptimized className={styles.roleImage} src={`/specialist-studio/catalog/${service.slug}.webp`} alt="" width={1200} height={800} sizes="(max-width: 600px) 100vw, 300px" style={{ objectPosition: service.slug === 'inbound-lead-routing' ? 'center 72%' : 'center' }} />
               </span>
               <h3>{service.name}</h3>
               <p>{service.short}</p>
