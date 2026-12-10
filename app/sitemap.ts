@@ -1,3 +1,4 @@
+import { publishedSlugs } from "./services/published-service-data";
 import type { MetadataRoute } from 'next';
 import { site } from '@/lib/site';
 import { blogPosts, researchPosts } from '@/lib/content';
@@ -12,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = ['', '/about', '/services', '/contact-us', '/blog', '/research', '/privacy', '/terms'];
 
   return [
+    ...publishedSlugs.map((slug) => ({ url: `${base}/services/${slug}` })),
     ...staticRoutes.map(path => ({ url: `${base}${path}`, lastModified: generatedAt })),
     ...site.services.map(service => ({ url: `${base}/services/${service.slug}`, lastModified: generatedAt })),
     ...[...october13Blog, ...october12Blog, ...blogPosts].map(post => ({

@@ -1,3 +1,5 @@
+import { MappedServiceBrief, NewPublishedService } from "../published-service-catalog";
+import { publishedSlugs, serviceBriefs } from "../published-service-data";
 import { handoffExamples } from "./handoff-examples";
 import './role-guide.css';
 import type { Metadata } from 'next';
@@ -8,16 +10,16 @@ import { serviceImagery } from '@/lib/site-imagery';
 import { serviceBySlug } from '@/lib/content';
 import { ContextImage } from '@/components/ContextImage';
 
-export function generateStaticParams() { return site.services.map(({ slug }) => ({ slug })); }
+export function generateStaticParams() { return [...site.services.map(({ slug }) => ({ slug })), ...publishedSlugs.map((slug) => ({ slug }))]; }
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
-  const { slug } = await params;
+  const { slug } = await params; const mapped = serviceBriefs[slug]; if (mapped) return {title:mapped.title, description:mapped.deliverable, alternates:{canonical:`https://insidesalesassistant.com/services/${slug}`}, openGraph:{title:mapped.title, description:mapped.deliverable, images:[{url:`https://insidesalesassistant.com${mapped.photo}`,alt:mapped.alt}]}};
   const service = serviceBySlug(slug);
   return service ? { title: service.name, description: service.short, alternates: { canonical: `/services/${service.slug}` } } : {};
 }
 
 
 export default async function ServicePage({ params }: { params: Promise<{ slug: string }> }) {
-  const { slug } = await params;
+  const { slug } = await params; const brief = serviceBriefs[slug]; if (brief && !brief.existing) return <main tabIndex={-1}><NewPublishedService service={brief} /></main>;
   const service = serviceBySlug(slug);
   if (!service) notFound();
   const image = serviceImagery[service.slug];
@@ -34,7 +36,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           <div className="rg-actions"><Link id={`cta-services-${service.slug}-bookcall`} className="rg-action" href="/contact-us">Scope sales support ↗</Link><Link className="rg-text-link" href="/services">Compare services</Link></div>
         </div>
         <figure className="rg-preview">
-          <div className="rg-photo"><ContextImage image={image} priority /></div>
+          <div className="rg-photo"><ContextImage image={brief ? { ...image, src: brief.photo, alt: brief.alt } : image} priority /></div>
           <figcaption><small>In practice</small><strong>{service.scenarios[0].title}</strong></figcaption>
         </figure>
       </header>
@@ -94,5 +96,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       <div className="rg-head"><p className="rg-cap">Related services</p><h2>Adjacent services</h2></div><div className="rg-related">{related.map(item => item && <Link key={item.slug} href={`/services/${item.slug}`}><strong>{item.name} ↗</strong><span>{item.short}</span></Link>)}</div>
     </section>
 <section className="rg-end"><div className="rg-wrap"><h2>Which sales queue needs an owner?</h2><Link className="rg-action" id={`cta-services-${service.slug}-consultation`} href="/contact-us">Plan a free consultation ↗</Link></div></section>
-  </main>;
+
+      <MappedServiceBrief slug={slug} />
+</main>;
 }

@@ -1,0 +1,1154 @@
+{
+  "crm-administration": {
+    "title": "Virtual Sales Assistant CRM Updates & Call-Note Logging",
+    "group": "pipeline",
+    "existing": true,
+    "example": "A rep records the same call in two accounts. The assistant confirms the account identity and queues the duplicate before changing CRM history.",
+    "intro": "This workflow starts with the active CRM record, approved stage definitions and responsible rep. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "CRM Data Entry & Call-Note Logging",
+        "description": "Confirm the active CRM record, approved stage definitions and responsible rep before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Deal Metric & Pipeline Hygiene",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Daily Activity Reporting",
+        "description": "Prepare the completed handoff and any unresolved items together. A CRM activity register with source links and owner corrections."
+      }
+    ],
+    "deliverable": "A CRM activity register with source links and owner corrections.",
+    "photo": "/service-catalog/crm-administration.jpg",
+    "alt": "A field note or paper worklist being updated",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "start": "Bring the active CRM record, approved stage definitions and responsible rep. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for virtual Sales Assistant CRM Updates & Call-Note Logging?",
+        "answer": "A CRM activity register with source links and owner corrections."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the active CRM record, approved stage definitions and responsible rep. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "meeting-coordination": {
+    "title": "Sales Meeting Coordination",
+    "group": "meetings",
+    "existing": true,
+    "example": "A decision maker joins from a different time zone. The coordinator checks working windows and confirms attendance before updating the rep's calendar.",
+    "intro": "This workflow starts with the available dates, approved attendees and calendar owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Prospect and stakeholder calendar coordination",
+        "description": "Confirm the available dates, approved attendees and calendar owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Rep calendar management",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Meeting confirmations and rescheduling",
+        "description": "Prepare the completed handoff and any unresolved items together. A meeting plan with participants, time zones and accepted handoffs."
+      }
+    ],
+    "deliverable": "A meeting plan with participants, time zones and accepted handoffs.",
+    "photo": "/service-catalog/meeting-coordination.jpg",
+    "alt": "Receiving the first work item of a shift",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "start": "Bring the available dates, approved attendees and calendar owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for sales Meeting Coordination?",
+        "answer": "A meeting plan with participants, time zones and accepted handoffs."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the available dates, approved attendees and calendar owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "pipeline-reporting": {
+    "title": "Pipeline Visibility & Deal Metrics Reporting",
+    "group": "pipeline",
+    "existing": true,
+    "example": "A reopened opportunity distorts the weekly change report. Sales operations decides how to count it and the assistant documents the rule.",
+    "intro": "This workflow starts with the active CRM record, approved stage definitions and responsible rep. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "CRM Tracking Accuracy",
+        "description": "Confirm the active CRM record, approved stage definitions and responsible rep before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Deal Metrics Dashboard",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Weekly Management Reporting",
+        "description": "Prepare the completed handoff and any unresolved items together. A stage report with dated snapshots and definition checks."
+      }
+    ],
+    "deliverable": "A stage report with dated snapshots and definition checks.",
+    "photo": "/service-catalog/pipeline-reporting.jpg",
+    "alt": "Preparing an item for handoff",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "start": "Bring the active CRM record, approved stage definitions and responsible rep. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for pipeline Visibility & Deal Metrics Reporting?",
+        "answer": "A stage report with dated snapshots and definition checks."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the active CRM record, approved stage definitions and responsible rep. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "sales-proposal-administration": {
+    "title": "Sales Quote & Contract Preparation Support",
+    "group": "proposals",
+    "existing": true,
+    "example": "The draft uses last month's discount matrix. The assistant prepares a version comparison and asks the commercial owner to approve the price.",
+    "intro": "This workflow starts with the approved version, source terms and designated reviewer. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Quote Templates & Turnaround",
+        "description": "Confirm the approved version, source terms and designated reviewer before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Contract Preparation Workflow",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Approval & Handoff to Reps",
+        "description": "Prepare the completed handoff and any unresolved items together. A current quote packet with approved pricing, signature documents and version history."
+      }
+    ],
+    "deliverable": "A current quote packet with approved pricing, signature documents and version history.",
+    "photo": "/service-catalog/sales-proposal-administration.jpg",
+    "alt": "A check before sending something out",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "start": "Bring the approved version, source terms and designated reviewer. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for sales Quote & Contract Preparation Support?",
+        "answer": "A current quote packet with approved pricing, signature documents and version history."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved version, source terms and designated reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "qualified-sales-meeting-booking": {
+    "title": "Qualified Sales Meeting Setting",
+    "group": "meetings",
+    "existing": false,
+    "example": "A buyer asks for a demo without providing their organization. The team records the missing fit evidence and routes the request for clarification.",
+    "intro": "This workflow starts with the available dates, approved attendees and calendar owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Authority and Need Qualification",
+        "description": "Confirm the available dates, approved attendees and calendar owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Reply Handling by Sellers",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Meeting Handoff with Background Notes",
+        "description": "Prepare the completed handoff and any unresolved items together. A booking record with qualification criteria, agenda and rep ownership."
+      }
+    ],
+    "deliverable": "A booking record with qualification criteria, agenda and rep ownership.",
+    "photo": "/service-catalog/qualified-sales-meeting-booking.jpg",
+    "alt": "Sorting completed and outstanding work",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "start": "Bring the available dates, approved attendees and calendar owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for qualified Sales Meeting Setting?",
+        "answer": "A booking record with qualification criteria, agenda and rep ownership."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the available dates, approved attendees and calendar owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "b2b-appointment-setting": {
+    "title": "B2B Appointment Setting Services",
+    "group": "meetings",
+    "existing": false,
+    "example": "A multi-site prospect requests a regional rep. The coordinator verifies territory routing before confirming a meeting.",
+    "intro": "This workflow starts with the available dates, approved attendees and calendar owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Custom H2H call script and onboarding qualification criteria",
+        "description": "Confirm the available dates, approved attendees and calendar owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "US-based manual-dial caller team and quality control review",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Real-time call reporting on conversions and campaign performance",
+        "description": "Prepare the completed handoff and any unresolved items together. A B2B appointment queue with buyer role, source and confirmed next step."
+      }
+    ],
+    "deliverable": "A B2B appointment queue with buyer role, source and confirmed next step.",
+    "photo": "/service-catalog/b2b-appointment-setting.jpg",
+    "alt": "Checking a discrepancy against a second source",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "start": "Bring the available dates, approved attendees and calendar owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for b2B Appointment Setting Services?",
+        "answer": "A B2B appointment queue with buyer role, source and confirmed next step."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the available dates, approved attendees and calendar owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "lead-segmentation-services": {
+    "title": "Lead Segmentation Support for Inside Sales Teams",
+    "group": "outreach",
+    "existing": false,
+    "example": "Some subsidiaries appear under a parent's domain. The assistant preserves account IDs and asks the campaign owner how to segment them.",
+    "intro": "This workflow starts with the approved message, contact consent and permitted channel. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Segmentation Criteria Setup (demographic, firmographic and behavioral tags)",
+        "description": "Confirm the approved message, contact consent and permitted channel before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "CRM Lead Categorization and Field Tagging",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Segment-Based Follow-Up Handoff to Reps",
+        "description": "Prepare the completed handoff and any unresolved items together. A segment workbook with fit criteria, exclusions and review notes."
+      }
+    ],
+    "deliverable": "A segment workbook with fit criteria, exclusions and review notes.",
+    "photo": "/service-catalog/lead-segmentation-services.jpg",
+    "alt": "Finishing the last open item before leaving",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "start": "Bring the approved message, contact consent and permitted channel. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for lead Segmentation Support for Inside Sales Teams?",
+        "answer": "A segment workbook with fit criteria, exclusions and review notes."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved message, contact consent and permitted channel. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "sales-activity-logging": {
+    "title": "Sales Activity Logging & CRM Updates by a Remote Inside Sales Assistant",
+    "group": "pipeline",
+    "existing": false,
+    "example": "A message thread records the first reply but the CRM shows no response. The assistant updates the approved field after verifying the correct opportunity.",
+    "intro": "This workflow starts with the active CRM record, approved stage definitions and responsible rep. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "What Gets Logged",
+        "description": "Calls, Emails, Meetings and Follow-Ups. Confirm the active CRM record, approved stage definitions and responsible rep before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "How Entries Are Recorded and Kept Consistent in Your CRM",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Reporting and Audit Checks on Logged Activity",
+        "description": "Prepare the completed handoff and any unresolved items together. A standardized sales activity log with source records and correction history."
+      }
+    ],
+    "deliverable": "A standardized sales activity log with source records and correction history.",
+    "photo": "/service-catalog/sales-activity-logging.jpg",
+    "alt": "A practical bottleneck being resolved",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "start": "Bring the active CRM record, approved stage definitions and responsible rep. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for sales Activity Logging & CRM Updates by a Remote Inside Sales Assistant?",
+        "answer": "A standardized sales activity log with source records and correction history."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the active CRM record, approved stage definitions and responsible rep. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "outsourced-sales-handoff-coordination-services": {
+    "title": "Outsourced Sales Handoff Coordination Services for B2B Teams",
+    "group": "pipeline",
+    "existing": false,
+    "example": "A lead is transferred before the requested pricing question is answered. The receiving rep gets the question, context and requested deadline.",
+    "intro": "This workflow starts with the active CRM record, approved stage definitions and responsible rep. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "SDR-to-AE handoff workflow design",
+        "description": "Confirm the active CRM record, approved stage definitions and responsible rep before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "CRM lead intake and routing rules",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Meeting prep briefs and follow-up task assignment",
+        "description": "Prepare the completed handoff and any unresolved items together. An accepted sales handoff checklist with open questions and named owners."
+      }
+    ],
+    "deliverable": "An accepted sales handoff checklist with open questions and named owners.",
+    "photo": "/service-catalog/outsourced-sales-handoff-coordination-services.jpg",
+    "alt": "An informal walk-through in the working space",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "start": "Bring the active CRM record, approved stage definitions and responsible rep. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for outsourced Sales Handoff Coordination Services for B2B Teams?",
+        "answer": "An accepted sales handoff checklist with open questions and named owners."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the active CRM record, approved stage definitions and responsible rep. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "outsourced-sales-onboarding-coordination-services": {
+    "title": "Outsourced Sales Onboarding Coordination Services",
+    "group": "meetings",
+    "existing": false,
+    "example": "A new rep has CRM access but can't view the regional report. The coordinator routes the approved access request and tracks it separately.",
+    "intro": "This workflow starts with the available dates, approved attendees and calendar owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Onboarding of outsourced sales staff on brand and offer",
+        "description": "Confirm the available dates, approved attendees and calendar owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Regular update cadence and handoff documentation",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "CRM access setup and workflow training coordination",
+        "description": "Prepare the completed handoff and any unresolved items together. An onboarding tracker with access requests, training and milestone owners."
+      }
+    ],
+    "deliverable": "An onboarding tracker with access requests, training and milestone owners.",
+    "photo": "/service-catalog/outsourced-sales-onboarding-coordination-services.jpg",
+    "alt": "One person reviewing a routine correction",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "start": "Bring the available dates, approved attendees and calendar owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for outsourced Sales Onboarding Coordination Services?",
+        "answer": "An onboarding tracker with access requests, training and milestone owners."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the available dates, approved attendees and calendar owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "outsourced-sales-incentive-tracking-services": {
+    "title": "Outsourced Sales Support and Incentive Tracking Services",
+    "group": "proposals",
+    "existing": false,
+    "example": "A split deal changes ownership after close. The desk records the dates and asks compensation administration how to treat the credit.",
+    "intro": "This workflow starts with the approved version, source terms and designated reviewer. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Pipeline activity and quota attainment reporting",
+        "description": "Confirm the approved version, source terms and designated reviewer before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Commission and incentive data compilation from CRM",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Weekly performance dashboards and exception flags",
+        "description": "Prepare the completed handoff and any unresolved items together. An incentive workpaper with activity evidence and unresolved payouts."
+      }
+    ],
+    "deliverable": "An incentive workpaper with activity evidence and unresolved payouts.",
+    "photo": "/service-catalog/outsourced-sales-incentive-tracking-services.jpg",
+    "alt": "A quiet moment immediately after the task",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "start": "Bring the approved version, source terms and designated reviewer. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for outsourced Sales Support and Incentive Tracking Services?",
+        "answer": "An incentive workpaper with activity evidence and unresolved payouts."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved version, source terms and designated reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "sales-event-coordination-virtual-assistant": {
+    "title": "Sales Event Coordination Assistant for Webinars, Trade Shows, and Client Meetings",
+    "group": "meetings",
+    "existing": false,
+    "example": "A webinar speaker cancels after invitations go out. The coordinator records the revised plan and routes the attendee message for approval.",
+    "intro": "This workflow starts with the available dates, approved attendees and calendar owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Event Logistics Checklist and Scheduling",
+        "description": "Confirm the available dates, approved attendees and calendar owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Attendee Follow-Up List Preparation",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Post-Event Lead Capture and CRM Entry",
+        "description": "Prepare the completed handoff and any unresolved items together. An event calendar with invitation, staffing and follow-up records."
+      }
+    ],
+    "deliverable": "An event calendar with invitation, staffing and follow-up records.",
+    "photo": "/service-catalog/sales-event-coordination-virtual-assistant.jpg",
+    "alt": "Someone retrieving an item from its normal storage",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "start": "Bring the available dates, approved attendees and calendar owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for sales Event Coordination Assistant for Webinars, Trade Shows, and Client Meetings?",
+        "answer": "An event calendar with invitation, staffing and follow-up records."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the available dates, approved attendees and calendar owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "sales-lead-reactivation-campaigns": {
+    "title": "Lead Reactivation & Dormant Prospect Follow-Up Services",
+    "group": "outreach",
+    "existing": false,
+    "example": "A previously dormant account has already contacted support about an upgrade. The assistant pauses outbound messaging and links the active conversation.",
+    "intro": "This workflow starts with the approved message, contact consent and permitted channel. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Dormant Lead Audit and CRM Segmentation",
+        "description": "Confirm the approved message, contact consent and permitted channel before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Multi-Touch Reactivation Outreach and Follow-Up Cadence",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Re-Engaged Lead Handoff and Meeting Booking",
+        "description": "Prepare the completed handoff and any unresolved items together. A reactivation worklist with reason codes, eligible contacts and replies."
+      }
+    ],
+    "deliverable": "A reactivation worklist with reason codes, eligible contacts and replies.",
+    "photo": "/service-catalog/sales-lead-reactivation-campaigns.jpg",
+    "alt": "Looking up a reference before making a decision",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "start": "Bring the approved message, contact consent and permitted channel. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for lead Reactivation & Dormant Prospect Follow-Up Services?",
+        "answer": "A reactivation worklist with reason codes, eligible contacts and replies."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved message, contact consent and permitted channel. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "outsourced-sales-documentation-services": {
+    "title": "Outsourced Sales Documentation Services",
+    "group": "proposals",
+    "existing": false,
+    "example": "Two pitch decks list different support terms. The assistant identifies the source and checks with sales enablement before publishing a replacement.",
+    "intro": "This workflow starts with the approved version, source terms and designated reviewer. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "CRM record cleanup and standardization",
+        "description": "Confirm the approved version, source terms and designated reviewer before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Call notes, meeting summaries and account profiles",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Process documentation and sales playbook upkeep",
+        "description": "Prepare the completed handoff and any unresolved items together. A controlled sales documentation library with version and approval records."
+      }
+    ],
+    "deliverable": "A controlled sales documentation library with version and approval records.",
+    "photo": "/service-catalog/outsourced-sales-documentation-services.jpg",
+    "alt": "A brief question between two colleagues",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "start": "Bring the approved version, source terms and designated reviewer. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for outsourced Sales Documentation Services?",
+        "answer": "A controlled sales documentation library with version and approval records."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved version, source terms and designated reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "linkedin-lead-generation-assistant": {
+    "title": "LinkedIn Lead Generation Virtual Assistant",
+    "group": "outreach",
+    "existing": false,
+    "example": "A profile looks relevant but no current role is verifiable. Leave it in review rather than attributing title or authority.",
+    "intro": "This workflow starts with the approved message, contact consent and permitted channel. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Who Are Intelus LinkedIn Lead Generation Assistants For?",
+        "description": "Confirm the approved message, contact consent and permitted channel before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Review Hand-Selected Candidates",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Why Intelus Is The Smarter Virtual Assistant Staffing Agency",
+        "description": "Prepare the completed handoff and any unresolved items together. An account research list with permission notes and sourced contact records."
+      }
+    ],
+    "deliverable": "An account research list with permission notes and sourced contact records.",
+    "photo": "/service-catalog/linkedin-lead-generation-assistant.jpg",
+    "alt": "An anonymous workstation between appointments",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "start": "Bring the approved message, contact consent and permitted channel. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for linkedIn Lead Generation Virtual Assistant?",
+        "answer": "An account research list with permission notes and sourced contact records."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved message, contact consent and permitted channel. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "outbound-campaign-support": {
+    "title": "Outbound Campaign Support Services",
+    "group": "outreach",
+    "existing": false,
+    "example": "A pilot uses a new lead segment and a short follow-up window. The owner verifies exclusions and approves the first batch.",
+    "intro": "This workflow starts with the approved message, contact consent and permitted channel. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Outreach list preparation",
+        "description": "Confirm the approved message, contact consent and permitted channel before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Campaign sequence support",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Response and reply triage",
+        "description": "Prepare the completed handoff and any unresolved items together. A campaign execution sheet with message approvals and queue exceptions."
+      }
+    ],
+    "deliverable": "A campaign execution sheet with message approvals and queue exceptions.",
+    "photo": "/service-catalog/outbound-campaign-support.jpg",
+    "alt": "Preparing the next day’s materials",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "start": "Bring the approved message, contact consent and permitted channel. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for outbound Campaign Support Services?",
+        "answer": "A campaign execution sheet with message approvals and queue exceptions."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved message, contact consent and permitted channel. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "cold-outreach-messaging": {
+    "title": "Segment-Based Outreach Messaging",
+    "group": "outreach",
+    "existing": false,
+    "example": "A customer quote appears in a prospecting template. The assistant checks publication permission before the claim is used.",
+    "intro": "This workflow starts with the approved message, contact consent and permitted channel. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Audience Segment Messaging",
+        "description": "Confirm the approved message, contact consent and permitted channel before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Account Research Before Writing",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Signal-Based Email Samples",
+        "description": "Prepare the completed handoff and any unresolved items together. A set of segment-specific drafts with source claims and approval notes."
+      }
+    ],
+    "deliverable": "A set of segment-specific drafts with source claims and approval notes.",
+    "photo": "/service-catalog/cold-outreach-messaging.jpg",
+    "alt": "Following up on one missing piece",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "start": "Bring the approved message, contact consent and permitted channel. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for segment-Based Outreach Messaging?",
+        "answer": "A set of segment-specific drafts with source claims and approval notes."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved message, contact consent and permitted channel. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "b2b-cold-calling-services": {
+    "title": "B2B Cold Calling Support",
+    "group": "outreach",
+    "existing": false,
+    "example": "A requested callback comes from a number that had opted out of campaign calls. The supervisor reviews the correct inbound follow-up path before action.",
+    "intro": "This workflow starts with the approved message, contact consent and permitted channel. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Done For You Cold Calling Service",
+        "description": "Confirm the approved message, contact consent and permitted channel before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "A Cold Calling Company That's An Extension of Your Team",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Full-Time Quality Control Team",
+        "description": "Prepare the completed handoff and any unresolved items together. A call guide and disposition report linked to approved audiences."
+      }
+    ],
+    "deliverable": "A call guide and disposition report linked to approved audiences.",
+    "photo": "/service-catalog/b2b-cold-calling-services.jpg",
+    "alt": "The person responsible taking a call",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "start": "Bring the approved message, contact consent and permitted channel. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for b2B Cold Calling Support?",
+        "answer": "A call guide and disposition report linked to approved audiences."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved message, contact consent and permitted channel. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "sending-domain-setup-and-deliverability": {
+    "title": "Email Deliverability and Sender Health Support",
+    "group": "outreach",
+    "existing": false,
+    "example": "A new campaign creates an unexplained bounce pattern. The desk stops the affected sequence and routes configuration review to the approved technical owner.",
+    "intro": "This workflow starts with the approved message, contact consent and permitted channel. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Branded Sending Domain Setup",
+        "description": "Confirm the approved message, contact consent and permitted channel before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Main Domain Protection",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Weekly Deliverability Review",
+        "description": "Prepare the completed handoff and any unresolved items together. A sending configuration review with sender health, bounce records and changes for IT."
+      }
+    ],
+    "deliverable": "A sending configuration review with sender health, bounce records and changes for IT.",
+    "photo": "/service-catalog/sending-domain-setup-and-deliverability.jpg",
+    "alt": "A detail of the actual tools in use",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "start": "Bring the approved message, contact consent and permitted channel. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for email Deliverability and Sender Health Support?",
+        "answer": "A sending configuration review with sender health, bounce records and changes for IT."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved message, contact consent and permitted channel. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "outsourced-sales-proposal-administration-services": {
+    "title": "Outsourced Sales Proposal Administration Support",
+    "group": "proposals",
+    "existing": false,
+    "example": "A quote is approved but the cover letter still promises a different implementation date. The proposal owner resolves the mismatch before release.",
+    "intro": "This workflow starts with the approved version, source terms and designated reviewer. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Proposal drafting and formatting coordination",
+        "description": "Confirm the approved version, source terms and designated reviewer before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "CRM-linked quote and proposal tracking",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Follow-up scheduling after proposal delivery",
+        "description": "Prepare the completed handoff and any unresolved items together. A proposal intake checklist with signed-off pricing and distribution history."
+      }
+    ],
+    "deliverable": "A proposal intake checklist with signed-off pricing and distribution history.",
+    "photo": "/service-catalog/outsourced-sales-proposal-administration-services.jpg",
+    "alt": "A colleague explaining one small detail",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "start": "Bring the approved version, source terms and designated reviewer. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for outsourced Sales Proposal Administration Support?",
+        "answer": "A proposal intake checklist with signed-off pricing and distribution history."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved version, source terms and designated reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "sdr-as-a-service": {
+    "title": "SDR Support as a Service: Remote Sales Admin & Pipeline Assistance",
+    "group": "pipeline",
+    "existing": false,
+    "example": "An SDR enters a call task on an open customer case. The sales lead checks the overlap before routing outreach.",
+    "intro": "This workflow starts with the active CRM record, approved stage definitions and responsible rep. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Prospect Research & Lead List Building",
+        "description": "Confirm the active CRM record, approved stage definitions and responsible rep before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "CRM Updates & Pipeline Hygiene",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Meeting Scheduling & Follow-Up Sequencing",
+        "description": "Prepare the completed handoff and any unresolved items together. An SDR support worklist with activity summaries and owner checkpoints."
+      }
+    ],
+    "deliverable": "An SDR support worklist with activity summaries and owner checkpoints.",
+    "photo": "/service-catalog/sdr-as-a-service.jpg",
+    "alt": "An informal walk-through in the working space",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "start": "Bring the active CRM record, approved stage definitions and responsible rep. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for sDR Support as a Service: Remote Sales Admin & Pipeline Assistance?",
+        "answer": "An SDR support worklist with activity summaries and owner checkpoints."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the active CRM record, approved stage definitions and responsible rep. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "outsourced-sdr-team": {
+    "title": "Outsourced SDR Services for B2B Sales Teams",
+    "group": "outreach",
+    "existing": false,
+    "example": "A qualified buyer requests a security review before scheduling. The team adds the request to the handoff and assigns the right sales engineer.",
+    "intro": "This workflow starts with the approved message, contact consent and permitted channel. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Rapid ramp-up compared with in-house SDR hiring",
+        "description": "Confirm the approved message, contact consent and permitted channel before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Account strategist-led initial strategy and onboarding",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Month-to-month engagement without long-term contracts",
+        "description": "Prepare the completed handoff and any unresolved items together. An SDR campaign brief, qualification checklist and reply handoff log."
+      }
+    ],
+    "deliverable": "An SDR campaign brief, qualification checklist and reply handoff log.",
+    "photo": "/service-catalog/outsourced-sdr-team.jpg",
+    "alt": "Sorting completed and outstanding work",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "start": "Bring the approved message, contact consent and permitted channel. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for outsourced SDR Services for B2B Sales Teams?",
+        "answer": "An SDR campaign brief, qualification checklist and reply handoff log."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved message, contact consent and permitted channel. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "cold-call-script-development": {
+    "title": "Custom Cold Calling Script and Strategy",
+    "group": "outreach",
+    "existing": false,
+    "example": "A buyer asks an unsupported comparison question. The script routes it to the rep rather than inventing a position.",
+    "intro": "This workflow starts with the approved message, contact consent and permitted channel. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "A Cold Calling Company That's An Extension of Your Team",
+        "description": "Confirm the approved message, contact consent and permitted channel before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Done For You Cold Calling Service",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Best in Class Cold Calling Services",
+        "description": "Prepare the completed handoff and any unresolved items together. An approved call script with objections, qualification and escalation steps."
+      }
+    ],
+    "deliverable": "An approved call script with objections, qualification and escalation steps.",
+    "photo": "/service-catalog/cold-call-script-development.jpg",
+    "alt": "The person responsible taking a call",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "start": "Bring the approved message, contact consent and permitted channel. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for custom Cold Calling Script and Strategy?",
+        "answer": "An approved call script with objections, qualification and escalation steps."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved message, contact consent and permitted channel. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "sales-follow-up": {
+    "title": "Post-Meeting Sales Follow-Up Email Service",
+    "group": "meetings",
+    "existing": true,
+    "example": "The buyer and rep record different dates for the next decision. The assistant highlights the conflict in the draft for review.",
+    "intro": "This workflow starts with the available dates, approved attendees and calendar owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Post-Meeting Email Cadence",
+        "description": "Confirm the available dates, approved attendees and calendar owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Follow-Up Call Support",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Template & Tone Approval Process",
+        "description": "Prepare the completed handoff and any unresolved items together. A post-meeting follow-up draft, action log and CRM evidence reference."
+      }
+    ],
+    "deliverable": "A post-meeting follow-up draft, action log and CRM evidence reference.",
+    "photo": "/service-catalog/sales-follow-up.jpg",
+    "alt": "Looking up a reference before making a decision",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "start": "Bring the available dates, approved attendees and calendar owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for post-Meeting Sales Follow-Up Email Service?",
+        "answer": "A post-meeting follow-up draft, action log and CRM evidence reference."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the available dates, approved attendees and calendar owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "outsourced-lead-data-cleansing-services": {
+    "title": "Outsourced Lead Data Cleansing & CRM Record Standardization",
+    "group": "pipeline",
+    "existing": false,
+    "example": "Two divisions use different organization names in the CRM. The data owner receives both record histories before approving standardization.",
+    "intro": "This workflow starts with the active CRM record, approved stage definitions and responsible rep. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Scope",
+        "description": "Standardizing, Deduplicating & Validating Lead Records. Confirm the active CRM record, approved stage definitions and responsible rep before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Process",
+        "description": "Intake Audit, Cleansing Rules & Change Logging. Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Deliverables",
+        "description": "Cleansing Report & Updated CRM Import File. Prepare the completed handoff and any unresolved items together. A staged CRM correction file linking conflicting fields and source evidence."
+      }
+    ],
+    "deliverable": "A staged CRM correction file linking conflicting fields and source evidence.",
+    "photo": "/service-catalog/outsourced-lead-data-cleansing-services.jpg",
+    "alt": "A brief question between two colleagues",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "start": "Bring the active CRM record, approved stage definitions and responsible rep. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for outsourced Lead Data Cleansing & CRM Record Standardization?",
+        "answer": "A staged CRM correction file linking conflicting fields and source evidence."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the active CRM record, approved stage definitions and responsible rep. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "outsourced-lead-nurturing-follow-up-services": {
+    "title": "Outsourced Lead Nurturing and Follow-Up Support",
+    "group": "outreach",
+    "existing": false,
+    "example": "An account asks for a callback after budget planning. The assistant pauses the generic sequence and records the requested month for the owner.",
+    "intro": "This workflow starts with the approved message, contact consent and permitted channel. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Rapid response to new inbound leads",
+        "description": "Confirm the approved message, contact consent and permitted channel before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Scheduled multi-touch follow-up sequences",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "CRM activity logging and handoff to sales reps",
+        "description": "Prepare the completed handoff and any unresolved items together. A nurture worklist with contact eligibility, cadence and outcomes."
+      }
+    ],
+    "deliverable": "A nurture worklist with contact eligibility, cadence and outcomes.",
+    "photo": "/service-catalog/outsourced-lead-nurturing-follow-up-services.jpg",
+    "alt": "A check before sending something out",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "start": "Bring the approved message, contact consent and permitted channel. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for outsourced Lead Nurturing and Follow-Up Support?",
+        "answer": "A nurture worklist with contact eligibility, cadence and outcomes."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved message, contact consent and permitted channel. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "outsourced-sales-email-outreach-management-services": {
+    "title": "Outsourced Cold Email Outreach Management for B2B Sales Teams",
+    "group": "outreach",
+    "existing": false,
+    "example": "A reply asks the team to stop contacting an individual but invites communication with purchasing. The assistant protects the opt-out and logs the new authorized route.",
+    "intro": "This workflow starts with the approved message, contact consent and permitted channel. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Campaign Setup & Sequence Management",
+        "description": "prospect list loading, email sequence scheduling and send tracking. Confirm the approved message, contact consent and permitted channel before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Reply Handling & Categorization",
+        "description": "inbox monitoring, sorting replies into interested, not now, referral and unsubscribe, with CRM logging. Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Meeting Handoff & Reporting",
+        "description": "booking qualified replies onto sales calendars and reporting sequence activity and response outcomes. Prepare the completed handoff and any unresolved items together. An approved email campaign worksheet with audience, replies and suppression outcomes."
+      }
+    ],
+    "deliverable": "An approved email campaign worksheet with audience, replies and suppression outcomes.",
+    "photo": "/service-catalog/outsourced-sales-email-outreach-management-services.jpg",
+    "alt": "Finishing the last open item before leaving",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "start": "Bring the approved message, contact consent and permitted channel. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for outsourced Cold Email Outreach Management for B2B Sales Teams?",
+        "answer": "An approved email campaign worksheet with audience, replies and suppression outcomes."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved message, contact consent and permitted channel. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "linkedin-prospecting-virtual-assistant": {
+    "title": "LinkedIn Prospecting Virtual Assistant Services for Inside Sales Teams",
+    "group": "outreach",
+    "existing": false,
+    "example": "Two profiles represent the same individual with different employment dates. The research stays in review until a current source confirms the role.",
+    "intro": "This workflow starts with the approved message, contact consent and permitted channel. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Prospect list building and ICP targeting",
+        "description": "Confirm the approved message, contact consent and permitted channel before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "LinkedIn connection and message outreach handling",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "CRM logging of replies and booked meetings",
+        "description": "Prepare the completed handoff and any unresolved items together. A prospecting queue with fit evidence, company role and review notes."
+      }
+    ],
+    "deliverable": "A prospecting queue with fit evidence, company role and review notes.",
+    "photo": "/service-catalog/linkedin-prospecting-virtual-assistant.jpg",
+    "alt": "An anonymous workstation between appointments",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "start": "Bring the approved message, contact consent and permitted channel. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for linkedIn Prospecting Virtual Assistant Services for Inside Sales Teams?",
+        "answer": "A prospecting queue with fit evidence, company role and review notes."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved message, contact consent and permitted channel. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "inside-sales-assistant-virtual-assistant": {
+    "title": "Inside Sales Virtual Assistant for Follow-Up, CRM Updates & Quotes",
+    "group": "pipeline",
+    "existing": false,
+    "example": "An open quote has no assigned rep after a territory change. The assistant prepares the paperwork and routes the ownership decision.",
+    "intro": "This workflow starts with the active CRM record, approved stage definitions and responsible rep. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Scope",
+        "description": "Lead Follow-Up, CRM Logging & Quote Preparation. Confirm the active CRM record, approved stage definitions and responsible rep before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Process",
+        "description": "Daily Task Intake, Execution & Rep Handoff. Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Deliverables",
+        "description": "Daily Task Report & Updated CRM Activity Records. Prepare the completed handoff and any unresolved items together. An inside-sales handoff ledger for quotes, follow-ups and CRM corrections."
+      }
+    ],
+    "deliverable": "An inside-sales handoff ledger for quotes, follow-ups and CRM corrections.",
+    "photo": "/service-catalog/inside-sales-assistant-virtual-assistant.jpg",
+    "alt": "A colleague explaining one small detail",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "start": "Bring the active CRM record, approved stage definitions and responsible rep. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for inside Sales Virtual Assistant for Follow-Up, CRM Updates & Quotes?",
+        "answer": "An inside-sales handoff ledger for quotes, follow-ups and CRM corrections."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the active CRM record, approved stage definitions and responsible rep. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "sales-incentive-program-design": {
+    "title": "Sales Incentive Plan Administration and Design Support",
+    "group": "proposals",
+    "existing": false,
+    "example": "Sales leadership adds a team credit to an individual plan. The reviewer confirms effective dates before the calculation sheet changes.",
+    "intro": "This workflow starts with the approved version, source terms and designated reviewer. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Reward Plan Structure Drafting (tiers, quotas, payout rules)",
+        "description": "Confirm the approved version, source terms and designated reviewer before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Performance Data Tracking and Pipeline Reporting Inputs",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Rep-Facing Plan Summaries and Enablement Materials",
+        "description": "Prepare the completed handoff and any unresolved items together. An incentive plan draft with eligibility fields and owner-approved exception rules."
+      }
+    ],
+    "deliverable": "An incentive plan draft with eligibility fields and owner-approved exception rules.",
+    "photo": "/service-catalog/sales-incentive-program-design.jpg",
+    "alt": "Checking a discrepancy against a second source",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "start": "Bring the approved version, source terms and designated reviewer. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for sales Incentive Plan Administration and Design Support?",
+        "answer": "An incentive plan draft with eligibility fields and owner-approved exception rules."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved version, source terms and designated reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "remote-sales-team-coordination-virtual-assistant": {
+    "title": "Remote Sales Team Coordination Assistant for Outbound and Inside Sales Teams",
+    "group": "meetings",
+    "existing": false,
+    "example": "An inside-sales shift cannot cover an event thought to be outside its hours. The coordinator confirms coverage before changing outbound commitments.",
+    "intro": "This workflow starts with the available dates, approved attendees and calendar owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Weekly Agenda and Meeting Minutes Support",
+        "description": "Confirm the available dates, approved attendees and calendar owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Action-Item Tracker Maintenance",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Follow-Up Reminders and Status Updates for Reps and Managers",
+        "description": "Prepare the completed handoff and any unresolved items together. A team coordination board for cross-time-zone meetings, staffing and approvals."
+      }
+    ],
+    "deliverable": "A team coordination board for cross-time-zone meetings, staffing and approvals.",
+    "photo": "/service-catalog/remote-sales-team-coordination-virtual-assistant.jpg",
+    "alt": "Someone retrieving an item from its normal storage",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "start": "Bring the available dates, approved attendees and calendar owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for remote Sales Team Coordination Assistant for Outbound and Inside Sales Teams?",
+        "answer": "A team coordination board for cross-time-zone meetings, staffing and approvals."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the available dates, approved attendees and calendar owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "sales-reporting-packs": {
+    "title": "Pipeline Reporting Services",
+    "group": "pipeline",
+    "existing": false,
+    "example": "A forecast dashboard and CRM pipeline disagree on the same account's stage. The pack identifies both sources and the sales operations reviewer.",
+    "intro": "This workflow starts with the active CRM record, approved stage definitions and responsible rep. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Weekly pipeline summary packs",
+        "description": "Confirm the active CRM record, approved stage definitions and responsible rep before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Forecast and stage-conversion reporting",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Leadership-ready dashboards",
+        "description": "Prepare the completed handoff and any unresolved items together. A dated management reporting pack with stage totals, source links and interpretation notes."
+      }
+    ],
+    "deliverable": "A dated management reporting pack with stage totals, source links and interpretation notes.",
+    "photo": "/service-catalog/sales-reporting-packs.jpg",
+    "alt": "Preparing an item for handoff",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "start": "Bring the active CRM record, approved stage definitions and responsible rep. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for pipeline Reporting Services?",
+        "answer": "A dated management reporting pack with stage totals, source links and interpretation notes."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the active CRM record, approved stage definitions and responsible rep. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  }
+}

@@ -1,3 +1,4 @@
+import { PublishedServiceDirectory } from "./published-service-catalog";
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -168,5 +169,7 @@ export default function ServicesPage() {
         <Link className={styles.primaryLink} href="/contact-us">Plan a consultation <ArrowIcon /></Link>
       </div>
     </section>
-  </main>;
+
+      <PublishedServiceDirectory />
+</main>;
 }
