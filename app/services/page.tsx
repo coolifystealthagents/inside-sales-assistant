@@ -1,3 +1,5 @@
+
+import UnifiedServicesDirectory from './UnifiedServicesDirectory';
 import { PublishedServiceDirectory } from "./published-service-catalog";
 import type { Metadata } from 'next';
 import Image from 'next/image';
@@ -67,27 +69,7 @@ export default function ServicesPage() {
       </div>
     </header>
 
-    <section className={styles.rolesSection} id="full-offering" aria-labelledby="service-offering-heading">
-      <div className={styles.shell}>
-        <div className={styles.sectionHeading}>
-          <p className={`eyebrow ${styles.eyebrow}`}>Eight focused roles</p>
-          <h2 id="service-offering-heading">Match the role to the queue.</h2>
-          <p>Browse support built around the recurring work your sales team needs to prepare, coordinate, and review.</p>
-        </div>
-        <div className={`${styles.roleGrid} sales-catalog`}>
-          {site.services.map(service => {
-            return <Link className={styles.roleCard} href={`/services/${service.slug}`} key={service.slug}>
-              <span className={styles.roleImageFrame}>
-                <Image unoptimized className={styles.roleImage} src={`/specialist-studio/catalog/${service.slug}.webp`} alt="" width={1200} height={800} sizes="(max-width: 600px) 100vw, 300px" style={{ objectPosition: service.slug === 'inbound-lead-routing' ? 'center 72%' : 'center' }} />
-              </span>
-              <h3>{service.name}</h3>
-              <p>{service.short}</p>
-              <span className={styles.roleLink}>Explore the role <ArrowIcon /></span>
-            </Link>;
-          })}
-        </div>
-      </div>
-    </section>
+    <UnifiedServicesDirectory/>
     <section className="selection-guide" aria-label="Where does the next sales action belong?">
       <h2>Where does the next sales action belong?</h2>
       <div><h3>Before a seller takes the call</h3><p>Use inbound routing to establish ownership. Use prospect research when the owner is known but the account background is incomplete.</p></div>
@@ -170,6 +152,6 @@ export default function ServicesPage() {
       </div>
     </section>
 
-      <PublishedServiceDirectory />
+      <></>
 </main>;
 }

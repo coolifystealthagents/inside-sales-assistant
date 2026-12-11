@@ -1,0 +1,207 @@
+[
+  {
+    "name": "Scheduling & follow-up",
+    "items": [
+      {
+        "path": "/services/b2b-appointment-setting",
+        "title": "B2B Appointment Setting Services",
+        "image": "/service-catalog/b2b-appointment-setting.jpg"
+      },
+      {
+        "path": "/services/inside-sales-assistant-virtual-assistant",
+        "title": "Inside Sales Virtual Assistant for Follow-Up, CRM Updates & Quotes",
+        "image": "/service-catalog/inside-sales-assistant-virtual-assistant.jpg"
+      },
+      {
+        "path": "/services/sales-lead-reactivation-campaigns",
+        "title": "Lead Reactivation & Dormant Prospect Follow-Up Services",
+        "image": "/service-catalog/sales-lead-reactivation-campaigns.jpg"
+      },
+      {
+        "path": "/services/outsourced-lead-nurturing-follow-up-services",
+        "title": "Outsourced Lead Nurturing and Follow-Up Support",
+        "image": "/service-catalog/outsourced-lead-nurturing-follow-up-services.jpg"
+      },
+      {
+        "path": "/services/sales-follow-up",
+        "title": "Sales follow up support",
+        "image": "/service-catalog/sales-follow-up.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Projects & operations",
+    "items": [
+      {
+        "path": "/services/b2b-cold-calling-services",
+        "title": "B2B Cold Calling Support",
+        "image": "/service-catalog/b2b-cold-calling-services.jpg"
+      },
+      {
+        "path": "/services/crm-administration",
+        "title": "CRM administration",
+        "image": "/service-catalog/crm-administration.jpg"
+      },
+      {
+        "path": "/services/cold-call-script-development",
+        "title": "Custom Cold Calling Script and Strategy",
+        "image": "/service-catalog/cold-call-script-development.jpg"
+      },
+      {
+        "path": "/services/meeting-coordination",
+        "title": "Meeting coordination",
+        "image": "/service-catalog/meeting-coordination.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Clients & communication",
+    "items": [
+      {
+        "path": "/services/sending-domain-setup-and-deliverability",
+        "title": "Email Deliverability and Sender Health Support",
+        "image": "/service-catalog/sending-domain-setup-and-deliverability.jpg"
+      },
+      {
+        "path": "/services/outsourced-sales-email-outreach-management-services",
+        "title": "Outsourced Cold Email Outreach Management for B2B Sales Teams",
+        "image": "/service-catalog/outsourced-sales-email-outreach-management-services.jpg"
+      },
+      {
+        "path": "/services/sales-event-coordination-virtual-assistant",
+        "title": "Sales Event Coordination Assistant for Webinars, Trade Shows, and Client Meetings",
+        "image": "/service-catalog/sales-event-coordination-virtual-assistant.jpg"
+      },
+      {
+        "path": "/services/cold-outreach-messaging",
+        "title": "Segment-Based Outreach Messaging",
+        "image": "/service-catalog/cold-outreach-messaging.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Sales & marketing",
+    "items": [
+      {
+        "path": "/services/inbound-lead-routing",
+        "title": "Inbound lead routing",
+        "image": "/optimization/inbound-lead-routing.webp"
+      },
+      {
+        "path": "/services/linkedin-lead-generation-assistant",
+        "title": "LinkedIn Lead Generation Virtual Assistant",
+        "image": "/service-catalog/linkedin-lead-generation-assistant.jpg"
+      },
+      {
+        "path": "/services/outbound-campaign-support",
+        "title": "Outbound Campaign Support Services",
+        "image": "/service-catalog/outbound-campaign-support.jpg"
+      },
+      {
+        "path": "/services/outsourced-sales-proposal-administration-services",
+        "title": "Outsourced Sales Proposal Administration Support",
+        "image": "/service-catalog/outsourced-sales-proposal-administration-services.jpg"
+      },
+      {
+        "path": "/services/prospect-research",
+        "title": "Prospect research support",
+        "image": "/images/inside-sales/prospect-research.webp"
+      },
+      {
+        "path": "/services/qualified-sales-meeting-booking",
+        "title": "Qualified Sales Meeting Setting",
+        "image": "/service-catalog/qualified-sales-meeting-booking.jpg"
+      },
+      {
+        "path": "/services/sales-activity-logging",
+        "title": "Sales Activity Logging & CRM Updates by a Remote Inside Sales Assistant",
+        "image": "/service-catalog/sales-activity-logging.jpg"
+      },
+      {
+        "path": "/services/sales-enablement",
+        "title": "Sales enablement support",
+        "image": "/images/inside-sales/sales-enablement.webp"
+      },
+      {
+        "path": "/services/sales-incentive-program-design",
+        "title": "Sales Incentive Plan Administration and Design Support",
+        "image": "/service-catalog/sales-incentive-program-design.jpg"
+      },
+      {
+        "path": "/services/sales-proposal-administration",
+        "title": "Sales proposal administration",
+        "image": "/service-catalog/sales-proposal-administration.jpg"
+      },
+      {
+        "path": "/services/sdr-as-a-service",
+        "title": "SDR Support as a Service: Remote Sales Admin & Pipeline Assistance",
+        "image": "/service-catalog/sdr-as-a-service.jpg"
+      }
+    ]
+  },
+  {
+    "name": "People & staffing",
+    "items": [
+      {
+        "path": "/services/lead-segmentation-services",
+        "title": "Lead Segmentation Support for Inside Sales Teams",
+        "image": "/service-catalog/lead-segmentation-services.jpg"
+      },
+      {
+        "path": "/services/linkedin-prospecting-virtual-assistant",
+        "title": "LinkedIn Prospecting Virtual Assistant Services for Inside Sales Teams",
+        "image": "/service-catalog/linkedin-prospecting-virtual-assistant.jpg"
+      },
+      {
+        "path": "/services/outsourced-sales-handoff-coordination-services",
+        "title": "Outsourced Sales Handoff Coordination Services for B2B Teams",
+        "image": "/service-catalog/outsourced-sales-handoff-coordination-services.jpg"
+      },
+      {
+        "path": "/services/outsourced-sales-onboarding-coordination-services",
+        "title": "Outsourced Sales Onboarding Coordination Services",
+        "image": "/service-catalog/outsourced-sales-onboarding-coordination-services.jpg"
+      },
+      {
+        "path": "/services/outsourced-sdr-team",
+        "title": "Outsourced SDR Services for B2B Sales Teams",
+        "image": "/service-catalog/outsourced-sdr-team.jpg"
+      },
+      {
+        "path": "/services/remote-sales-team-coordination-virtual-assistant",
+        "title": "Remote Sales Team Coordination Assistant for Outbound and Inside Sales Teams",
+        "image": "/service-catalog/remote-sales-team-coordination-virtual-assistant.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Records & reporting",
+    "items": [
+      {
+        "path": "/services/outsourced-lead-data-cleansing-services",
+        "title": "Outsourced Lead Data Cleansing & CRM Record Standardization",
+        "image": "/service-catalog/outsourced-lead-data-cleansing-services.jpg"
+      },
+      {
+        "path": "/services/outsourced-sales-documentation-services",
+        "title": "Outsourced Sales Documentation Services",
+        "image": "/service-catalog/outsourced-sales-documentation-services.jpg"
+      },
+      {
+        "path": "/services/outsourced-sales-incentive-tracking-services",
+        "title": "Outsourced Sales Support and Incentive Tracking Services",
+        "image": "/service-catalog/outsourced-sales-incentive-tracking-services.jpg"
+      },
+      {
+        "path": "/services/sales-reporting-packs",
+        "title": "Pipeline Reporting Services",
+        "image": "/service-catalog/sales-reporting-packs.jpg"
+      },
+      {
+        "path": "/services/pipeline-reporting",
+        "title": "Pipeline reporting support",
+        "image": "/service-catalog/pipeline-reporting.jpg"
+      }
+    ]
+  }
+]
