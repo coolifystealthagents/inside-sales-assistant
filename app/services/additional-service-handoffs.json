@@ -18,6 +18,33 @@
     "setup": "Start with approved sales assets, product sources, and version history. Retire outdated references from the working library and link rep requests to the current resource.",
     "review": "The review packet contains a versioned content inventory and field questions list. Reps can distinguish approved collateral from drafts or superseded materials.",
     "question": "When should an open item go back for review?",
-    "answer": "For a request for a claim without an approved reference, keep the item open. Send the original records and the decision needed to the enablement owner, then record the resolution in the handoff."
+    "answer": "For a request for a claim without an approved reference, keep the item open. Send the original records and the decision needed to the enablement owner, then record the resolution in the handoff.",
+    "detail": {
+      "steps": [
+        {
+          "title": "Build a resource index a rep can use mid-conversation",
+          "description": "Group approved resources by buyer question, sales stage, and product or segment. Record the owner, version date, intended audience, and working file link for each resource. Make the active version easy to find and keep superseded copies in an archive for context rather than daily use."
+        },
+        {
+          "title": "Turn repeated field questions into a review queue",
+          "description": "Capture the original question, where it came up, and whether an approved answer already exists. Draft a short response or revision from authorized sources, then ask the appropriate product, brand, or sales reviewer to approve it. Keep comparisons, pricing, and claims in review until their owner confirms them."
+        },
+        {
+          "title": "Publish the accepted change and help the team find it",
+          "description": "Replace the working link with the approved version, log affected templates or playbooks, and send a brief release note through the approved sales channel. Use the next enablement review to check whether reps can find the answer and whether unanswered questions still recur."
+        }
+      ],
+      "example": "Two reps answer the same implementation question using different onboarding decks. The assistant identifies the current approved deck, logs which older link still circulates, and sends both to the enablement owner for confirmation. After approval, the working playbook links to the current answer, and the assistant marks the earlier deck as archived.",
+      "questions": [
+        {
+          "question": "What should a rep include when asking for a new sales resource?",
+          "answer": "Provide the buyer question, opportunity stage, segment, and the resource already consulted. A redacted call note or short excerpt can show what the approved answer needs to address."
+        },
+        {
+          "question": "Who approves an edited product claim or pricing reference?",
+          "answer": "The designated product, commercial, or brand owner approves the wording before it enters the active library. The assistant maintains the source, version, and review status."
+        }
+      ]
+    }
   }
 }

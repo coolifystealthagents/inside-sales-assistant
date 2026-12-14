@@ -5,7 +5,19 @@ import { serviceBriefs, type ServiceBrief } from "./published-service-data";
 import "./published-service-catalog.css";
 
 const groups: Record<string, string> = {"meetings": "Meetings and team coordination", "outreach": "Prospecting and campaigns", "pipeline": "CRM and pipeline operations", "proposals": "Quotes, records and incentives"};
-const additionalServiceHandoffs: Record<string, (typeof handoffs)[keyof typeof handoffs]> = handoffs;
+type ServiceHandoff = {
+  heading: string;
+  setup: string;
+  review: string;
+  question: string;
+  answer: string;
+  detail?: {
+    steps: { title: string; description: string }[];
+    example: string;
+    questions: { question: string; answer: string }[];
+  };
+};
+const additionalServiceHandoffs: Record<string, ServiceHandoff> = handoffs;
 const catalog = Object.entries(serviceBriefs);
 const contact = "/contact-us";
 
@@ -103,8 +115,27 @@ export function MappedServiceBrief({ slug }: { slug: string }) {
           <p>{handoff.setup}</p>
           <p>{handoff.review}</p>
         </section>
-        <section className="sp-band sp-faq" aria-label="Service handoff question">
+        {handoff.detail && (
+          <>
+            <section className="sp-band" aria-labelledby="additional-workflow-title">
+              <h2 id="additional-workflow-title">How the handoff works</h2>
+              <ol>
+                {handoff.detail.steps.map(({ title, description }) => (
+                  <li key={title}><strong>{title}</strong><p>{description}</p></li>
+                ))}
+              </ol>
+            </section>
+            <section className="sp-band sp-example" aria-labelledby="additional-example-title">
+              <h2 id="additional-example-title">A worked example</h2>
+              <p>{handoff.detail.example}</p>
+            </section>
+          </>
+        )}
+        <section className="sp-band sp-faq" aria-label="Service handoff questions">
           <details><summary>{handoff.question}</summary><p>{handoff.answer}</p></details>
+          {handoff.detail?.questions.map(({ question, answer }) => (
+            <details key={question}><summary>{question}</summary><p>{answer}</p></details>
+          ))}
         </section>
       </article>
     );
