@@ -39,9 +39,13 @@
     "title": "Sales Meeting Coordination",
     "group": "meetings",
     "existing": true,
-    "example": "A decision maker joins from a different time zone. The coordinator checks working windows and confirms attendance before updating the rep's calendar.",
+    "example": "A decision maker joins from a different time zone. The coordinator checks working windows and confirms attendance before updating the rep's calendar. A prospect confirms a time but asks for a technical colleague to attend. Check the rep and specialist availability, answer through the approved channel, and update the invite with the objective, joining link, and attendee roles. The seller sees the linked CRM opportunity before the meeting.",
     "intro": "This workflow starts with the available dates, approved attendees and calendar owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Verify attendance before handing the slot to sales",
+        "description": "Confirm the rep's calendar rules, buyer time zone, required attendees, and meeting details. Agree when to schedule directly and when a seller should choose among options."
+      },
       {
         "title": "Prospect and stakeholder calendar coordination",
         "description": "Confirm the available dates, approved attendees and calendar owner before starting. Record gaps in the worklist with a named reviewer."
@@ -68,6 +72,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the available dates, approved attendees and calendar owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "What does the seller get before the call?",
+        "answer": "A confirmed invite, attendee list, buyer's purpose, CRM reference, and any open scheduling or preparation item with its owner."
       }
     ]
   },
@@ -543,9 +551,13 @@
     "title": "Outbound Campaign Support Services",
     "group": "outreach",
     "existing": false,
-    "example": "A pilot uses a new lead segment and a short follow-up window. The owner verifies exclusions and approves the first batch.",
+    "example": "A pilot uses a new lead segment and a short follow-up window. The owner verifies exclusions and approves the first batch. If a buyer replies while a later step is queued, pause activity, tag the reply, and confirm that the account has one active owner. Put the original message, relevant account record, and next action in the rep's queue before processing the next batch.",
     "intro": "This workflow starts with the approved message, contact consent and permitted channel. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Keep audience, sequence, and replies synchronized",
+        "description": "Use the approved target list, existing CRM ownership, suppression records, sequence schedule, and the designated sales lead. Confirm when to stop automated touches and move an account to rep follow-up."
+      },
       {
         "title": "Outreach list preparation",
         "description": "Confirm the approved message, contact consent and permitted channel before starting. Record gaps in the worklist with a named reviewer."
@@ -572,6 +584,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved message, contact consent and permitted channel. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "How do we review a campaign handoff?",
+        "answer": "Check the live audience and exclusions, adoption of approved copy, reply disposition, and the outstanding follow-ups that still need a rep."
       }
     ]
   },
@@ -579,9 +595,13 @@
     "title": "Segment-Based Outreach Messaging",
     "group": "outreach",
     "existing": false,
-    "example": "A customer quote appears in a prospecting template. The assistant checks publication permission before the claim is used.",
+    "example": "A customer quote appears in a prospecting template. The assistant checks publication permission before the claim is used. For a new operations audience, prepare two short variants based on different buyer concerns. Give the campaign owner the personalization source, approved supporting claim, and requested action for each. Put ambiguous contacts on hold before audience approval.",
     "intro": "This workflow starts with the approved message, contact consent and permitted channel. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Build a reviewable set of message variants",
+        "description": "Provide the target profile, outreach channel, approved claims, do-not-contact source, and a few examples of the voice your team uses. Set ownership for sign-off and replies."
+      },
       {
         "title": "Audience Segment Messaging",
         "description": "Confirm the approved message, contact consent and permitted channel before starting. Record gaps in the worklist with a named reviewer."
@@ -608,6 +628,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved message, contact consent and permitted channel. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "What should a messaging review include?",
+        "answer": "Audience criteria, draft variants, source links for claims or personalization, exclusions, and the person responsible for final approval and reply routing."
       }
     ]
   },
