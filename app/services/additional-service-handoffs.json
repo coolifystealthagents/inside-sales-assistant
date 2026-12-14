@@ -1,0 +1,23 @@
+{
+  "inbound-lead-routing": {
+    "heading": "Make inbound ownership explicit",
+    "setup": "Start with form submissions, territory routing rules, and current account ownership. Match incoming requests to existing records and document the reason for assignment.",
+    "review": "The review packet contains a qualified inbound queue with accepted route and timestamps. Every accepted request has a receiving owner and a documented source.",
+    "question": "When should an open item go back for review?",
+    "answer": "For an account spanning territories or already in an active opportunity, keep the item open. Send the original records and the decision needed to the sales operations lead, then record the resolution in the handoff."
+  },
+  "prospect-research": {
+    "heading": "Give the rep a sourced account brief",
+    "setup": "Start with the target account profile, exclusion list, and approved research sources. Capture business context and the reason for target fit without asserting unverified buying intent.",
+    "review": "The review packet contains an account brief with source dates and open research questions. The rep can reproduce the evidence before using it in outreach.",
+    "question": "When should an open item go back for review?",
+    "answer": "For an uncertain account relationship or title, keep the item open. Send the original records and the decision needed to the prospecting lead, then record the resolution in the handoff."
+  },
+  "sales-enablement": {
+    "heading": "Keep the current selling material in circulation",
+    "setup": "Start with approved sales assets, product sources, and version history. Retire outdated references from the working library and link rep requests to the current resource.",
+    "review": "The review packet contains a versioned content inventory and field questions list. Reps can distinguish approved collateral from drafts or superseded materials.",
+    "question": "When should an open item go back for review?",
+    "answer": "For a request for a claim without an approved reference, keep the item open. Send the original records and the decision needed to the enablement owner, then record the resolution in the handoff."
+  }
+}

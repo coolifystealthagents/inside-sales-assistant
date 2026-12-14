@@ -17,12 +17,16 @@
       {
         "title": "Daily Activity Reporting",
         "description": "Prepare the completed handoff and any unresolved items together. A CRM activity register with source links and owner corrections."
+      },
+      {
+        "title": "Prepare auditable CRM updates",
+        "description": "Start with field definitions, ownership rules, and current account and contact exports. Compare records and review dependent opportunities before drafting a merge or reassignment."
       }
     ],
     "deliverable": "A CRM activity register with source links and owner corrections.",
     "photo": "/service-catalog/crm-administration.jpg",
     "alt": "A field note or paper worklist being updated",
-    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions. The review packet contains a change list with record IDs, reasons, and review status. The authorized reviewer can reproduce every proposed update.",
     "start": "Bring the active CRM record, approved stage definitions and responsible rep. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -32,6 +36,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the active CRM record, approved stage definitions and responsible rep. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a conflict between active account owners, keep the item open. Send the original records and the decision needed to the CRM owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -97,12 +105,16 @@
       {
         "title": "Weekly Management Reporting",
         "description": "Prepare the completed handoff and any unresolved items together. A stage report with dated snapshots and definition checks."
+      },
+      {
+        "title": "Treat stage changes as events with evidence",
+        "description": "Start with the current opportunity table, stage criteria, and reporting snapshot date. Compare the prior snapshot with current stage evidence and flag deals without an updated owner."
       }
     ],
     "deliverable": "A stage report with dated snapshots and definition checks.",
     "photo": "/service-catalog/pipeline-reporting.jpg",
     "alt": "Preparing an item for handoff",
-    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions. The review packet contains a pipeline movement report with source-linked exceptions. The team can trace each movement to its current opportunity record.",
     "start": "Bring the active CRM record, approved stage definitions and responsible rep. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -112,6 +124,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the active CRM record, approved stage definitions and responsible rep. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For stage entries that conflict with the latest seller note, keep the item open. Send the original records and the decision needed to the sales operations reviewer, then record the resolution in the handoff."
       }
     ]
   },
@@ -133,12 +149,16 @@
       {
         "title": "Approval & Handoff to Reps",
         "description": "Prepare the completed handoff and any unresolved items together. A current quote packet with approved pricing, signature documents and version history."
+      },
+      {
+        "title": "Check the right proposal reaches the approver",
+        "description": "Start with the latest request, scope matrix, authorized price source, and submission deadline. Match the package to the buyer's requirements and preserve prior revisions."
       }
     ],
     "deliverable": "A current quote packet with approved pricing, signature documents and version history.",
     "photo": "/service-catalog/sales-proposal-administration.jpg",
     "alt": "A check before sending something out",
-    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions. The review packet contains a submission checklist and verified proposal version. Every included attachment has the correct version and approval status.",
     "start": "Bring the approved version, source terms and designated reviewer. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -148,6 +168,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved version, source terms and designated reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a late-priced item or document not approved for release, keep the item open. Send the original records and the decision needed to the responsible account lead, then record the resolution in the handoff."
       }
     ]
   },
@@ -169,12 +193,16 @@
       {
         "title": "Meeting Handoff with Background Notes",
         "description": "Prepare the completed handoff and any unresolved items together. A booking record with qualification criteria, agenda and rep ownership."
+      },
+      {
+        "title": "Separate meeting acceptance from qualification",
+        "description": "Start with the accepted qualifying criteria, available meeting types, and handoff fields. Document known needs and missing details before offering an approved calendar slot."
       }
     ],
     "deliverable": "A booking record with qualification criteria, agenda and rep ownership.",
     "photo": "/service-catalog/qualified-sales-meeting-booking.jpg",
     "alt": "Sorting completed and outstanding work",
-    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions. The review packet contains a booking record with acceptance and qualification status. The seller can confirm each criterion and see what still needs discovery.",
     "start": "Bring the available dates, approved attendees and calendar owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -184,6 +212,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the available dates, approved attendees and calendar owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a buyer who accepts a meeting but does not match an agreed criterion, keep the item open. Send the original records and the decision needed to the rep responsible for the account, then record the resolution in the handoff."
       }
     ]
   },
@@ -205,12 +237,16 @@
       {
         "title": "Real-time call reporting on conversions and campaign performance",
         "description": "Prepare the completed handoff and any unresolved items together. A B2B appointment queue with buyer role, source and confirmed next step."
+      },
+      {
+        "title": "Confirm meetings against the accepted criteria",
+        "description": "Start with approved meeting criteria, rep calendars, and account ownership. Record buyer context and validate the agenda before sending an approved meeting invite."
       }
     ],
     "deliverable": "A B2B appointment queue with buyer role, source and confirmed next step.",
     "photo": "/service-catalog/b2b-appointment-setting.jpg",
     "alt": "Checking a discrepancy against a second source",
-    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions. The review packet contains a confirmed booking with the qualification evidence. The rep can see which criteria were verified and which are still open.",
     "start": "Bring the available dates, approved attendees and calendar owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -220,6 +256,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the available dates, approved attendees and calendar owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a prospect who requests a different meeting topic or participant, keep the item open. Send the original records and the decision needed to the assigned sales rep, then record the resolution in the handoff."
       }
     ]
   },
@@ -241,12 +281,16 @@
       {
         "title": "Segment-Based Follow-Up Handoff to Reps",
         "description": "Prepare the completed handoff and any unresolved items together. A segment workbook with fit criteria, exclusions and review notes."
+      },
+      {
+        "title": "Make segment rules reproducible",
+        "description": "Start with approved account fields, category definitions, and existing audience exclusions. Assign segments by explicit criteria and isolate records with multiple possible matches."
       }
     ],
     "deliverable": "A segment workbook with fit criteria, exclusions and review notes.",
     "photo": "/service-catalog/lead-segmentation-services.jpg",
     "alt": "Finishing the last open item before leaving",
-    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions. The review packet contains a tagged export and segment-rule exception log. The owner can trace each segment assignment to recorded criteria.",
     "start": "Bring the approved message, contact consent and permitted channel. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -256,6 +300,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved message, contact consent and permitted channel. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a record matching conflicting segments or campaigns, keep the item open. Send the original records and the decision needed to the marketing operations reviewer, then record the resolution in the handoff."
       }
     ]
   },
@@ -277,12 +325,16 @@
       {
         "title": "Reporting and Audit Checks on Logged Activity",
         "description": "Prepare the completed handoff and any unresolved items together. A standardized sales activity log with source records and correction history."
+      },
+      {
+        "title": "Reconcile activities by account and date",
+        "description": "Start with accepted activity types, CRM IDs, and authorized communication records. Check for duplicates and record the actual outreach date and outcome."
       }
     ],
     "deliverable": "A standardized sales activity log with source records and correction history.",
     "photo": "/service-catalog/sales-activity-logging.jpg",
     "alt": "A practical bottleneck being resolved",
-    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions. The review packet contains an activity register and exception list. The CRM history can be traced to actual contacts or meetings.",
     "start": "Bring the active CRM record, approved stage definitions and responsible rep. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -292,6 +344,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the active CRM record, approved stage definitions and responsible rep. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For an interaction whose account or rep owner is unclear, keep the item open. Send the original records and the decision needed to the team lead, then record the resolution in the handoff."
       }
     ]
   },
@@ -313,12 +369,16 @@
       {
         "title": "Meeting prep briefs and follow-up task assignment",
         "description": "Prepare the completed handoff and any unresolved items together. An accepted sales handoff checklist with open questions and named owners."
+      },
+      {
+        "title": "Make the receiving seller acknowledge the handoff",
+        "description": "Start with lead qualification details, ownership rules, and the approved handoff checklist. Transfer the relevant source notes and record the new owner's acceptance."
       }
     ],
     "deliverable": "An accepted sales handoff checklist with open questions and named owners.",
     "photo": "/service-catalog/outsourced-sales-handoff-coordination-services.jpg",
     "alt": "An informal walk-through in the working space",
-    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions. The review packet contains a handoff register with pending and accepted transfers. Every transferred opportunity has a current owner and clear next action.",
     "start": "Bring the active CRM record, approved stage definitions and responsible rep. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -328,6 +388,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the active CRM record, approved stage definitions and responsible rep. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a disputed account assignment or rejected lead, keep the item open. Send the original records and the decision needed to the sales operations lead, then record the resolution in the handoff."
       }
     ]
   },
@@ -349,12 +413,16 @@
       {
         "title": "CRM access setup and workflow training coordination",
         "description": "Prepare the completed handoff and any unresolved items together. An onboarding tracker with access requests, training and milestone owners."
+      },
+      {
+        "title": "Connect new rep onboarding to actual selling tasks",
+        "description": "Start with the approved sales learning plan, system access checklist, and manager assignments. Schedule training and check each resource dependency before marking a milestone ready."
       }
     ],
     "deliverable": "An onboarding tracker with access requests, training and milestone owners.",
     "photo": "/service-catalog/outsourced-sales-onboarding-coordination-services.jpg",
     "alt": "One person reviewing a routine correction",
-    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions. The review packet contains a readiness board with outstanding items by rep. The new rep and manager agree which prerequisites are complete.",
     "start": "Bring the available dates, approved attendees and calendar owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -364,6 +432,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the available dates, approved attendees and calendar owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a task blocked by account provisioning or missing collateral, keep the item open. Send the original records and the decision needed to the onboarding manager, then record the resolution in the handoff."
       }
     ]
   },
@@ -385,12 +457,16 @@
       {
         "title": "Weekly performance dashboards and exception flags",
         "description": "Prepare the completed handoff and any unresolved items together. An incentive workpaper with activity evidence and unresolved payouts."
+      },
+      {
+        "title": "Reconcile incentive records by period and owner",
+        "description": "Start with approved incentive plan, credited sales, and the adjustment log. Compare recorded credit against the approved criteria and isolate commission questions."
       }
     ],
     "deliverable": "An incentive workpaper with activity evidence and unresolved payouts.",
     "photo": "/service-catalog/outsourced-sales-incentive-tracking-services.jpg",
     "alt": "A quiet moment immediately after the task",
-    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions. The review packet contains an incentive activity register and unresolved adjustments. Every proposed credit shows its period, source sale, and approval status.",
     "start": "Bring the approved version, source terms and designated reviewer. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -400,6 +476,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved version, source terms and designated reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a disputed split or returned sale near the period close, keep the item open. Send the original records and the decision needed to the compensation owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -421,12 +501,16 @@
       {
         "title": "Post-Event Lead Capture and CRM Entry",
         "description": "Prepare the completed handoff and any unresolved items together. An event calendar with invitation, staffing and follow-up records."
+      },
+      {
+        "title": "Connect event logistics with sales follow-up",
+        "description": "Start with event schedule, attendee records, invite approvals, and account ownership. Compare attendee responses with sales assignments and prepare the agreed follow-up queue."
       }
     ],
     "deliverable": "An event calendar with invitation, staffing and follow-up records.",
     "photo": "/service-catalog/sales-event-coordination-virtual-assistant.jpg",
     "alt": "Someone retrieving an item from its normal storage",
-    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions. The review packet contains a roster and event task register with follow-up ownership. The sales team has confirmed attendees and a clear reason for each follow-up.",
     "start": "Bring the available dates, approved attendees and calendar owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -436,6 +520,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the available dates, approved attendees and calendar owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For an attendee changing company or preferred appointment date, keep the item open. Send the original records and the decision needed to the event lead, then record the resolution in the handoff."
       }
     ]
   },
@@ -457,12 +545,16 @@
       {
         "title": "Re-Engaged Lead Handoff and Meeting Booking",
         "description": "Prepare the completed handoff and any unresolved items together. A reactivation worklist with reason codes, eligible contacts and replies."
+      },
+      {
+        "title": "Recheck dormant account context before outreach",
+        "description": "Start with inactive leads, current account ownership, and suppression records. Validate last contact date and ask the owner where earlier negotiations or opt-outs make a lead unsuitable."
       }
     ],
     "deliverable": "A reactivation worklist with reason codes, eligible contacts and replies.",
     "photo": "/service-catalog/sales-lead-reactivation-campaigns.jpg",
     "alt": "Looking up a reference before making a decision",
-    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions. The review packet contains a reactivation list with status, last contact, and exclusions. The campaign can distinguish eligible leads from previously closed or protected accounts.",
     "start": "Bring the approved message, contact consent and permitted channel. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -472,6 +564,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved message, contact consent and permitted channel. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For an unresolved prior objection or active opportunity, keep the item open. Send the original records and the decision needed to the campaign owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -493,12 +589,16 @@
       {
         "title": "Process documentation and sales playbook upkeep",
         "description": "Prepare the completed handoff and any unresolved items together. A controlled sales documentation library with version and approval records."
+      },
+      {
+        "title": "Make sales procedures usable by the next rep",
+        "description": "Start with approved process descriptions, examples, and the current template library. Map workflow steps to their source system and point readers to active templates."
       }
     ],
     "deliverable": "A controlled sales documentation library with version and approval records.",
     "photo": "/service-catalog/outsourced-sales-documentation-services.jpg",
     "alt": "A brief question between two colleagues",
-    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions. The review packet contains a versioned playbook with ownership and decision points. Someone following the document can find the exact required fields and authorized reviewer.",
     "start": "Bring the approved version, source terms and designated reviewer. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -508,6 +608,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved version, source terms and designated reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For conflicting procedures used by different teams, keep the item open. Send the original records and the decision needed to the sales process owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -529,12 +633,16 @@
       {
         "title": "Why Intelus Is The Smarter Virtual Assistant Staffing Agency",
         "description": "Prepare the completed handoff and any unresolved items together. An account research list with permission notes and sourced contact records."
+      },
+      {
+        "title": "Document the business fit behind a prospect",
+        "description": "Start with the approved buyer criteria, account exclusions, and permitted research channels. Record the current public employer role and check against existing CRM activity."
       }
     ],
     "deliverable": "An account research list with permission notes and sourced contact records.",
     "photo": "/service-catalog/linkedin-lead-generation-assistant.jpg",
     "alt": "An anonymous workstation between appointments",
-    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions. The review packet contains a sourced prospect list with verified role references. The sales team can validate fit without relying on unsupported profile assumptions.",
     "start": "Bring the approved message, contact consent and permitted channel. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -544,6 +652,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved message, contact consent and permitted channel. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For an apparent match with stale role evidence, keep the item open. Send the original records and the decision needed to the account owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -653,12 +765,16 @@
       {
         "title": "Full-Time Quality Control Team",
         "description": "Prepare the completed handoff and any unresolved items together. A call guide and disposition report linked to approved audiences."
+      },
+      {
+        "title": "Prepare approved calls and separate response outcomes",
+        "description": "Start with the target list, approved script, exclusions, and rep calendar rules. Record contact attempts and classify objections using the assigned outcome codes."
       }
     ],
     "deliverable": "A call guide and disposition report linked to approved audiences.",
     "photo": "/service-catalog/b2b-cold-calling-services.jpg",
     "alt": "The person responsible taking a call",
-    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions. The review packet contains a call log with dispositions and accepted handoffs. Reps can locate every accepted follow-up and suppression request.",
     "start": "Bring the approved message, contact consent and permitted channel. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -668,6 +784,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved message, contact consent and permitted channel. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a request to stop contact or a question outside the approved script, keep the item open. Send the original records and the decision needed to the outbound lead, then record the resolution in the handoff."
       }
     ]
   },
@@ -689,12 +809,16 @@
       {
         "title": "Weekly Deliverability Review",
         "description": "Prepare the completed handoff and any unresolved items together. A sending configuration review with sender health, bounce records and changes for IT."
+      },
+      {
+        "title": "Record configuration checks for the authorized owner",
+        "description": "Start with the sending inventory, approved configurations, and delivery health reports. Document verification results and flag configuration differences for the domain administrator."
       }
     ],
     "deliverable": "A sending configuration review with sender health, bounce records and changes for IT.",
     "photo": "/service-catalog/sending-domain-setup-and-deliverability.jpg",
     "alt": "A detail of the actual tools in use",
-    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions. The review packet contains a readiness checklist and issues register. The owner can approve changes using verified evidence from the relevant sending domain.",
     "start": "Bring the approved message, contact consent and permitted channel. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -704,6 +828,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved message, contact consent and permitted channel. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For an unexpected authentication status or sustained delivery change, keep the item open. Send the original records and the decision needed to the authorized domain administrator, then record the resolution in the handoff."
       }
     ]
   },
@@ -725,12 +853,16 @@
       {
         "title": "Follow-up scheduling after proposal delivery",
         "description": "Prepare the completed handoff and any unresolved items together. A proposal intake checklist with signed-off pricing and distribution history."
+      },
+      {
+        "title": "Keep the proposal review path visible",
+        "description": "Start with the active opportunity, accepted scope, approved proposal template, and due date. Assemble the draft package and flag any field awaiting technical or pricing input."
       }
     ],
     "deliverable": "A proposal intake checklist with signed-off pricing and distribution history.",
     "photo": "/service-catalog/outsourced-sales-proposal-administration-services.jpg",
     "alt": "A colleague explaining one small detail",
-    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions. The review packet contains a versioned response pack and unresolved approval list. The final reviewer can see the current draft, sources, and outstanding decisions.",
     "start": "Bring the approved version, source terms and designated reviewer. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -740,6 +872,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved version, source terms and designated reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a prospect requesting a scope change during review, keep the item open. Send the original records and the decision needed to the proposal owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -761,12 +897,16 @@
       {
         "title": "Meeting Scheduling & Follow-Up Sequencing",
         "description": "Prepare the completed handoff and any unresolved items together. An SDR support worklist with activity summaries and owner checkpoints."
+      },
+      {
+        "title": "Define where research ends and sales takes over",
+        "description": "Start with the buyer profile, approved contact channels, and meeting handoff criteria. Maintain an active queue and flag when a reply requires a seller to step in."
       }
     ],
     "deliverable": "An SDR support worklist with activity summaries and owner checkpoints.",
     "photo": "/service-catalog/sdr-as-a-service.jpg",
     "alt": "An informal walk-through in the working space",
-    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions. The review packet contains a reply triage record with account context and next actions. Accepted handoffs include why the account fits and what the buyer asked for.",
     "start": "Bring the active CRM record, approved stage definitions and responsible rep. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -776,6 +916,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the active CRM record, approved stage definitions and responsible rep. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a buyer requesting terms or approval beyond the SDR scope, keep the item open. Send the original records and the decision needed to the assigned sales rep, then record the resolution in the handoff."
       }
     ]
   },
@@ -797,12 +941,16 @@
       {
         "title": "Month-to-month engagement without long-term contracts",
         "description": "Prepare the completed handoff and any unresolved items together. An SDR campaign brief, qualification checklist and reply handoff log."
+      },
+      {
+        "title": "Use a consistent worklist across SDR shifts",
+        "description": "Start with approved target segments, contact exclusions, and team escalation rules. Organize accounts by rep ownership and transfer open responses with the original context."
       }
     ],
     "deliverable": "An SDR campaign brief, qualification checklist and reply handoff log.",
     "photo": "/service-catalog/outsourced-sdr-team.jpg",
     "alt": "Sorting completed and outstanding work",
-    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions. The review packet contains a shared outbound queue and shift handoff log. The next shift knows which contacts need follow-up and which have already replied.",
     "start": "Bring the approved message, contact consent and permitted channel. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -812,6 +960,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved message, contact consent and permitted channel. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For two reps assigned to the same account or a live reply near shift change, keep the item open. Send the original records and the decision needed to the SDR manager, then record the resolution in the handoff."
       }
     ]
   },
@@ -833,12 +985,16 @@
       {
         "title": "Best in Class Cold Calling Services",
         "description": "Prepare the completed handoff and any unresolved items together. An approved call script with objections, qualification and escalation steps."
+      },
+      {
+        "title": "Draft objection paths for the agreed audience",
+        "description": "Start with buyer profiles, approved product claims, and real call objections. Draft the first question, follow-up options, and handoff triggers against the approved call goal."
       }
     ],
     "deliverable": "An approved call script with objections, qualification and escalation steps.",
     "photo": "/service-catalog/cold-call-script-development.jpg",
     "alt": "The person responsible taking a call",
-    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions. The review packet contains a versioned script with approved objection responses. A caller can select a response from the script and identify when to escalate.",
     "start": "Bring the approved message, contact consent and permitted channel. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -848,6 +1004,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved message, contact consent and permitted channel. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a requested comparison that cannot be supported with approved evidence, keep the item open. Send the original records and the decision needed to the sales enablement owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -869,12 +1029,16 @@
       {
         "title": "Template & Tone Approval Process",
         "description": "Prepare the completed handoff and any unresolved items together. A post-meeting follow-up draft, action log and CRM evidence reference."
+      },
+      {
+        "title": "Capture the commitment from the last conversation",
+        "description": "Start with meeting notes, current opportunity stage, and the rep's due-date rules. Record promised materials and reply date as tasks linked to the opportunity."
       }
     ],
     "deliverable": "A post-meeting follow-up draft, action log and CRM evidence reference.",
     "photo": "/service-catalog/sales-follow-up.jpg",
     "alt": "Looking up a reference before making a decision",
-    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions. The review packet contains a dated follow-up queue with linked account history. Every promised next step has one owner and due date.",
     "start": "Bring the available dates, approved attendees and calendar owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -884,6 +1048,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the available dates, approved attendees and calendar owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a buyer reply requiring a commercial commitment, keep the item open. Send the original records and the decision needed to the opportunity owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -905,12 +1073,16 @@
       {
         "title": "Deliverables",
         "description": "Cleansing Report & Updated CRM Import File. Prepare the completed handoff and any unresolved items together. A staged CRM correction file linking conflicting fields and source evidence."
+      },
+      {
+        "title": "Preserve original identifiers before correcting records",
+        "description": "Start with the CRM export, merge policy, and field normalization rules. Flag likely duplicates and compare linked activity before suggesting changes."
       }
     ],
     "deliverable": "A staged CRM correction file linking conflicting fields and source evidence.",
     "photo": "/service-catalog/outsourced-lead-data-cleansing-services.jpg",
     "alt": "A brief question between two colleagues",
-    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions. The review packet contains a proposed change report with original identifiers and exceptions. An authorized owner can trace and reverse an approved change if needed.",
     "start": "Bring the active CRM record, approved stage definitions and responsible rep. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -920,6 +1092,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the active CRM record, approved stage definitions and responsible rep. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For records with conflicting valid email or company details, keep the item open. Send the original records and the decision needed to the data steward, then record the resolution in the handoff."
       }
     ]
   },
@@ -941,12 +1117,16 @@
       {
         "title": "CRM activity logging and handoff to sales reps",
         "description": "Prepare the completed handoff and any unresolved items together. A nurture worklist with contact eligibility, cadence and outcomes."
+      },
+      {
+        "title": "Use the latest signal to choose the next step",
+        "description": "Start with buyer engagement history, criteria for rep follow-up, and approved sequence content. Check source and previous response before moving a lead into the next nurture step."
       }
     ],
     "deliverable": "A nurture worklist with contact eligibility, cadence and outcomes.",
     "photo": "/service-catalog/outsourced-lead-nurturing-follow-up-services.jpg",
     "alt": "A check before sending something out",
-    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions. The review packet contains a nurture-stage record with source evidence and handoff timing. Sales can see why a lead moved and how to pick up the conversation.",
     "start": "Bring the approved message, contact consent and permitted channel. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -956,6 +1136,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved message, contact consent and permitted channel. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a reply indicating that timing or buying authority has changed, keep the item open. Send the original records and the decision needed to the lead owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -977,12 +1161,16 @@
       {
         "title": "Meeting Handoff & Reporting",
         "description": "booking qualified replies onto sales calendars and reporting sequence activity and response outcomes. Prepare the completed handoff and any unresolved items together. An approved email campaign worksheet with audience, replies and suppression outcomes."
+      },
+      {
+        "title": "Review audience eligibility before a sequence goes live",
+        "description": "Start with the approved audience, reply rules, suppression source, and sequence owner. Reconcile exclusions against the current CRM and record which message version was approved."
       }
     ],
     "deliverable": "An approved email campaign worksheet with audience, replies and suppression outcomes.",
     "photo": "/service-catalog/outsourced-sales-email-outreach-management-services.jpg",
     "alt": "Finishing the last open item before leaving",
-    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions. The review packet contains an outreach schedule with approval and response-routing records. The owner can match every queued batch to eligibility, copy version, and sender.",
     "start": "Bring the approved message, contact consent and permitted channel. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -992,6 +1180,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved message, contact consent and permitted channel. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a replied contact still queued for automated outreach, keep the item open. Send the original records and the decision needed to the campaign manager, then record the resolution in the handoff."
       }
     ]
   },
@@ -1013,12 +1205,16 @@
       {
         "title": "CRM logging of replies and booked meetings",
         "description": "Prepare the completed handoff and any unresolved items together. A prospecting queue with fit evidence, company role and review notes."
+      },
+      {
+        "title": "Preserve account ownership during social prospecting",
+        "description": "Start with account assignments, approved outreach rules, and public role evidence. Check existing contact activity before preparing a prospect handoff."
       }
     ],
     "deliverable": "A prospecting queue with fit evidence, company role and review notes.",
     "photo": "/service-catalog/linkedin-prospecting-virtual-assistant.jpg",
     "alt": "An anonymous workstation between appointments",
-    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions. The review packet contains a prospecting queue with outreach status and source context. No prepared record duplicates an active rep conversation.",
     "start": "Bring the approved message, contact consent and permitted channel. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -1028,6 +1224,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved message, contact consent and permitted channel. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a rep already in a live conversation with the same person, keep the item open. Send the original records and the decision needed to the sales owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -1049,12 +1249,16 @@
       {
         "title": "Deliverables",
         "description": "Daily Task Report & Updated CRM Activity Records. Prepare the completed handoff and any unresolved items together. An inside-sales handoff ledger for quotes, follow-ups and CRM corrections."
+      },
+      {
+        "title": "Agree what goes into the sales assistant queue",
+        "description": "Start with the service inbox, lead stages, and a list of rep-owned decisions. Put recurring tasks into named queues before requesting access to the associated records."
       }
     ],
     "deliverable": "An inside-sales handoff ledger for quotes, follow-ups and CRM corrections.",
     "photo": "/service-catalog/inside-sales-assistant-virtual-assistant.jpg",
     "alt": "A colleague explaining one small detail",
-    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions. The review packet contains a sales desk worklist and handoff summary. Each completed item ties to an account, a request, and the next rep action.",
     "start": "Bring the active CRM record, approved stage definitions and responsible rep. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -1064,6 +1268,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the active CRM record, approved stage definitions and responsible rep. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a task involving a new price, discount, or contractual promise, keep the item open. Send the original records and the decision needed to the sales operations owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -1085,12 +1293,16 @@
       {
         "title": "Rep-Facing Plan Summaries and Enablement Materials",
         "description": "Prepare the completed handoff and any unresolved items together. An incentive plan draft with eligibility fields and owner-approved exception rules."
+      },
+      {
+        "title": "Compare incentive scenarios using approved assumptions",
+        "description": "Start with the current plan, sales roles, eligibility definitions, and finance inputs. Model approved sample scenarios and record where a definition changes the calculation."
       }
     ],
     "deliverable": "An incentive plan draft with eligibility fields and owner-approved exception rules.",
     "photo": "/service-catalog/sales-incentive-program-design.jpg",
     "alt": "Checking a discrepancy against a second source",
-    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions. The review packet contains a scenario workbook and list of decisions awaiting sign-off. The owner can see the calculation assumptions and reproduce each illustrative outcome.",
     "start": "Bring the approved version, source terms and designated reviewer. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -1100,6 +1312,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved version, source terms and designated reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For an exception involving pay eligibility or a revised commission rule, keep the item open. Send the original records and the decision needed to the compensation or finance owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -1121,12 +1337,16 @@
       {
         "title": "Follow-Up Reminders and Status Updates for Reps and Managers",
         "description": "Prepare the completed handoff and any unresolved items together. A team coordination board for cross-time-zone meetings, staffing and approvals."
+      },
+      {
+        "title": "Coordinate next steps across rep calendars",
+        "description": "Start with team calendars, current opportunity stages, and open follow-up commitments. Match meeting preparation requests with their correct accounts and supporting materials."
       }
     ],
     "deliverable": "A team coordination board for cross-time-zone meetings, staffing and approvals.",
     "photo": "/service-catalog/remote-sales-team-coordination-virtual-assistant.jpg",
     "alt": "Someone retrieving an item from its normal storage",
-    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions. The review packet contains a meeting and action register with owners and dates. The manager can identify which next steps are ready and which need a decision.",
     "start": "Bring the available dates, approved attendees and calendar owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -1136,6 +1356,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the available dates, approved attendees and calendar owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a rescheduled account meeting with an open deliverable, keep the item open. Send the original records and the decision needed to the sales manager, then record the resolution in the handoff."
       }
     ]
   },
@@ -1157,12 +1381,16 @@
       {
         "title": "Leadership-ready dashboards",
         "description": "Prepare the completed handoff and any unresolved items together. A dated management reporting pack with stage totals, source links and interpretation notes."
+      },
+      {
+        "title": "Explain why a report changed between periods",
+        "description": "Start with report definitions, source exports, and reporting cutoffs. Reconcile metric changes to verified stage movement and document any changed definition."
       }
     ],
     "deliverable": "A dated management reporting pack with stage totals, source links and interpretation notes.",
     "photo": "/service-catalog/sales-reporting-packs.jpg",
     "alt": "Preparing an item for handoff",
-    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions.",
+    "owner": "Sales leadership owns qualification rules, messaging, outreach permission and commercial terms. The assistant works inside the approved process and logs exceptions. The review packet contains a sales pack with tables, source references, and methodology. The reader can reproduce period totals from the stated definitions.",
     "start": "Bring the active CRM record, approved stage definitions and responsible rep. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -1172,6 +1400,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the active CRM record, approved stage definitions and responsible rep. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a total that varies between source exports, keep the item open. Send the original records and the decision needed to the reporting owner, then record the resolution in the handoff."
       }
     ]
   }

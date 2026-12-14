@@ -1,9 +1,11 @@
+import handoffs from "./additional-service-handoffs.json";
 import Image from "next/image";
 import Link from "next/link";
 import { serviceBriefs, type ServiceBrief } from "./published-service-data";
 import "./published-service-catalog.css";
 
 const groups: Record<string, string> = {"meetings": "Meetings and team coordination", "outreach": "Prospecting and campaigns", "pipeline": "CRM and pipeline operations", "proposals": "Quotes, records and incentives"};
+const additionalServiceHandoffs: Record<string, (typeof handoffs)[keyof typeof handoffs]> = handoffs;
 const catalog = Object.entries(serviceBriefs);
 const contact = "/contact-us";
 
@@ -90,7 +92,24 @@ export function NewPublishedService({ service }: { service: ServiceBrief }) {
 
 export function MappedServiceBrief({ slug }: { slug: string }) {
   const service = serviceBriefs[slug];
-  if (!service || !service.existing) return null;
+  if (!service) {
+    const handoff = additionalServiceHandoffs[slug];
+    if (!handoff) return null;
+
+    return (
+      <article className="sp-service sp-existing" data-service-catalog="sales" aria-labelledby="additional-handoff-title">
+        <section id="additional-handoff" className="sp-band">
+          <h2 id="additional-handoff-title">{handoff.heading}</h2>
+          <p>{handoff.setup}</p>
+          <p>{handoff.review}</p>
+        </section>
+        <section className="sp-band sp-faq" aria-label="Service handoff question">
+          <details><summary>{handoff.question}</summary><p>{handoff.answer}</p></details>
+        </section>
+      </article>
+    );
+  }
+  if (!service.existing) return null;
   return (
     <article className="sp-service sp-existing" data-service-catalog="sales" aria-label="Detailed service brief">
       <header className="sp-brief-heading"><h2>{service.title}</h2></header>
