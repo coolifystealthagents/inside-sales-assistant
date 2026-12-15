@@ -24,7 +24,7 @@ export const december15BlogPosts: BlogPost[] = [
       {
         "heading": "Key features of intelligent sales engagement platforms",
         "paragraphs": [
-          "Sales engagement platforms are the tools reps use to reach buyers. They often work side by side with a CRM. InsideSales lists features like cadence, scoring, and reporting on its platform page ([InsideSales](https://www.insidesales.com/))."
+          "Sales engagement platforms are inside sales tools that reps use to reach buyers, often side by side with a CRM. InsideSales lists features like cadence, scoring, and reporting on its platform page ([InsideSales](https://www.insidesales.com/))."
         ],
         "subsections": [
           {
