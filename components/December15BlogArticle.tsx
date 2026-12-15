@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import Link from 'next/link';
 import { ArticleToc } from '@/components/ArticleToc';
+import { ScrollToTop } from '@/components/ScrollToTop';
 import { assignHeadingIds } from '@/lib/article-toc';
 import type { BlogPost } from '@/lib/types';
 import { site } from '@/lib/site';
@@ -71,6 +72,7 @@ export function December15BlogArticle({ post }: { post: BlogPost }) {
 
   return (
     <main className="dec15-article">
+      <ScrollToTop />
       <header className="dec15-hero owner-split-hero">
         <div className="dec15-hero__copy">
           <p className="eyebrow">Home / Blog / {post.category}</p>
@@ -88,11 +90,10 @@ export function December15BlogArticle({ post }: { post: BlogPost }) {
 
       <section className="content-wrap dec15-layout">
         <aside className="dec15-rail" data-article-sidebar aria-label="Article guide and next step">
-          <ArticleToc headings={headings} />
+          <ArticleToc headings={headings} defaultOpen closeOnNavigate={false} />
           <div className="dec15-side-card">
             <p className="eyebrow">A practical next step</p>
             <h3>Keep CRM records clean and current.</h3>
-            <p>Start with a short call about your team's workflow.</p>
             <Link className="button primary dec15-side-button" href="/contact-us">Schedule a free call</Link>
           </div>
         </aside>
