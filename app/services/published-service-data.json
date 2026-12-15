@@ -217,7 +217,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a buyer who accepts a meeting but does not match an agreed criterion, keep the item open. Send the original records and the decision needed to the rep responsible for the account, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For sales teams that want meetings to arrive with a buyer need, purpose, and owner already documented. Start with one qualification checklist and a representative set of responses so the sales lead can validate borderline examples.",
+      "inputs": [
+        "Approved qualification criteria and booking calendar",
+        "Agenda template and rep routing rules"
+      ],
+      "quality": [
+        "Compare the stated buyer need to the approved criteria and flag any uncertainty for the rep.",
+        "Check that the invitation and CRM record reflect the same agenda and accepted next action."
+      ],
+      "scenario": {
+        "title": "A prospect accepts a call but asks about a different product",
+        "description": "Record the revised request and send it to the named rep before finalizing the agenda. Update the calendar and opportunity note together once ownership is confirmed. Keep the previous request visible so the rep understands why the agenda changed."
+      },
+      "related": [
+        "b2b-appointment-setting",
+        "outsourced-sales-handoff-coordination-services"
+      ]
+    }
   },
   "b2b-appointment-setting": {
     "title": "B2B Appointment Setting Services",
@@ -261,7 +280,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a prospect who requests a different meeting topic or participant, keep the item open. Send the original records and the decision needed to the assigned sales rep, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For sales teams coordinating appointments across multiple buyer roles and time zones. Start with a documented route for each segment and a sales owner who can resolve scheduling or coverage questions.",
+      "inputs": [
+        "Approved segment and role guides",
+        "Rep availability, contact permissions, and confirmation templates"
+      ],
+      "quality": [
+        "Verify the buyer's local date and required attendees before recording a meeting as confirmed.",
+        "Keep declined, tentative, and accepted meetings distinct in the queue."
+      ],
+      "scenario": {
+        "title": "A buyer asks to add a colleague from a second office",
+        "description": "Check the required participants, both time zones, and the assigned rep's availability. Reconfirm the proposed slot using the approved wording. Close the scheduling task after the CRM and calendar show the same confirmed group."
+      },
+      "related": [
+        "qualified-sales-meeting-booking",
+        "remote-sales-team-coordination-virtual-assistant"
+      ]
+    }
   },
   "lead-segmentation-services": {
     "title": "Lead Segmentation Support for Inside Sales Teams",
@@ -305,7 +343,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a record matching conflicting segments or campaigns, keep the item open. Send the original records and the decision needed to the marketing operations reviewer, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For teams that need incoming accounts grouped by documented fit and exclusions before a routing or outreach decision. Begin with one approved list and a sales owner who can review the exceptions and ambiguous records.",
+      "inputs": [
+        "Approved fit criteria and exclusion list",
+        "Dated account source and segment ownership rules"
+      ],
+      "quality": [
+        "Check whether each classification has current supporting evidence.",
+        "Keep unconfirmed records out of approved segments until ownership or fit is reviewed."
+      ],
+      "scenario": {
+        "title": "A parent company and two subsidiaries appear in different segments",
+        "description": "Preserve their relationships and show why each record received its proposed category. Ask the segment owner whether routing is determined at the parent or location level. Update the workbook only after that decision is recorded."
+      },
+      "related": [
+        "outsourced-lead-data-cleansing-services",
+        "crm-administration"
+      ]
+    }
   },
   "sales-activity-logging": {
     "title": "Sales Activity Logging & CRM Updates by a Remote Inside Sales Assistant",
@@ -349,7 +406,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For an interaction whose account or rep owner is unclear, keep the item open. Send the original records and the decision needed to the team lead, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For inside sales managers who need reliable logs from calls, meetings, or messages. Define the types of activity that matter and pick one queue where the team can compare logged entries to their source records.",
+      "inputs": [
+        "Authorized activity sources and CRM logging fields",
+        "Disposition rules and correction owner"
+      ],
+      "quality": [
+        "Match the account, contact, and activity date before linking a record.",
+        "Record the reason and approval for any correction involving another rep's activity."
+      ],
+      "scenario": {
+        "title": "A forwarded email appears as an activity on the wrong opportunity",
+        "description": "Preserve the original CRM entry and identify the email's account and opportunity references. Ask the records owner to confirm the correct assignment. Once approved, remove the duplicate work item from the queue and record the correction."
+      },
+      "related": [
+        "crm-administration",
+        "sales-reporting-packs"
+      ]
+    }
   },
   "outsourced-sales-handoff-coordination-services": {
     "title": "Outsourced Sales Handoff Coordination Services for B2B Teams",
@@ -393,7 +469,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a disputed account assignment or rejected lead, keep the item open. Send the original records and the decision needed to the sales operations lead, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For sales teams passing work between development reps, closers, or account owners. Start with one transition where the receiving rep can define the evidence, unanswered questions, and communication commitments needed to accept it.",
+      "inputs": [
+        "Accepted status definitions and handoff template",
+        "Current account notes and receiving owner"
+      ],
+      "quality": [
+        "Verify that promised replies and outstanding decisions each have a named owner.",
+        "Record the recipient's acknowledgment before closing the handoff."
+      ],
+      "scenario": {
+        "title": "An accepted lead has a follow-up question about approved terms",
+        "description": "Prepare the conversation history and mark the question for the assigned sales owner. Track the agreed customer callback time separately from the internal review. Confirm the receiving rep acknowledges both before archiving the transfer."
+      },
+      "related": [
+        "qualified-sales-meeting-booking",
+        "sales-activity-logging"
+      ]
+    }
   },
   "outsourced-sales-onboarding-coordination-services": {
     "title": "Outsourced Sales Onboarding Coordination Services",
@@ -437,7 +532,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a task blocked by account provisioning or missing collateral, keep the item open. Send the original records and the decision needed to the onboarding manager, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For sales leaders who need access requests, training, and early role tasks tracked in one place. Start with an existing role checklist and a manager who can approve stage gates and resolve overdue dependencies.",
+      "inputs": [
+        "Role-specific training checklist and starter schedule",
+        "System owners, permissions, and manager sign-off rules"
+      ],
+      "quality": [
+        "Check that a completed checklist item has its required evidence or owner confirmation.",
+        "Separate training progress from access approval so a blocked system stays visible."
+      ],
+      "scenario": {
+        "title": "A new seller finishes training before receiving sandbox access",
+        "description": "Log the cleared training milestone and ask the system owner to confirm the access request status. Tell the onboarding manager which exercise depends on access. Update the milestone only after the approved owner confirms the change."
+      },
+      "related": [
+        "remote-sales-team-coordination-virtual-assistant",
+        "sales-enablement"
+      ]
+    }
   },
   "outsourced-sales-incentive-tracking-services": {
     "title": "Outsourced Sales Support and Incentive Tracking Services",
@@ -481,7 +595,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a disputed split or returned sale near the period close, keep the item open. Send the original records and the decision needed to the compensation owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For organizations with an approved incentive plan that need help preparing an auditable workpaper. Start with one period and keep eligibility, exceptions, and payout approval with the designated compensation or finance owner.",
+      "inputs": [
+        "Approved incentive plan and effective dates",
+        "Credited activity samples and assigned reviewer"
+      ],
+      "quality": [
+        "Tie each amount or status to source activity and the applicable plan version.",
+        "Send conflicting credits or disputed eligibility for owner review before preparing a release-ready file."
+      ],
+      "scenario": {
+        "title": "Two sellers claim credit on the same controlled account",
+        "description": "Capture both claims with the opportunity references and plan rule used by the reviewer. Hold the affected item for the compensation owner. Record the approved determination and keep the earlier calculation available for comparison."
+      },
+      "related": [
+        "sales-incentive-program-design",
+        "sales-reporting-packs"
+      ]
+    }
   },
   "sales-event-coordination-virtual-assistant": {
     "title": "Sales Event Coordination Assistant for Webinars, Trade Shows, and Client Meetings",
@@ -525,7 +658,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For an attendee changing company or preferred appointment date, keep the item open. Send the original records and the decision needed to the event lead, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For teams planning sales events with prospects, partner contacts, or multiple reps. Begin with a dated event plan and a reviewer who can accept invitation language, schedule changes, and the post-event follow-up list.",
+      "inputs": [
+        "Event calendar, invite sources, and staffing assignments",
+        "Approved audience, venue details, and follow-up routing"
+      ],
+      "quality": [
+        "Compare invitation and attendee lists to approved contact and event records.",
+        "Track incomplete follow-ups separately from attendance or registration status."
+      ],
+      "scenario": {
+        "title": "A featured speaker changes after invitations were scheduled",
+        "description": "Flag affected reminders and ask the event owner to confirm the revised agenda. Update the approved schedule and record which recipients need the new information. Preserve the follow-up owners for leads already registered."
+      },
+      "related": [
+        "remote-sales-team-coordination-virtual-assistant",
+        "qualified-sales-meeting-booking"
+      ]
+    }
   },
   "sales-lead-reactivation-campaigns": {
     "title": "Lead Reactivation & Dormant Prospect Follow-Up Services",
@@ -569,7 +721,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For an unresolved prior objection or active opportunity, keep the item open. Send the original records and the decision needed to the campaign owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For teams reviewing past leads against new timing or account-fit information. Start with a consent-aware list and a sales owner who can explain why a lead was paused, what has changed, and who should receive a reply.",
+      "inputs": [
+        "Previous CRM dispositions and approved reactivation rules",
+        "Audience exclusions, contact permissions, and response owners"
+      ],
+      "quality": [
+        "Recheck suppression and contact preferences before assigning any touch.",
+        "Record the original pause reason and the approved trigger for reactivation."
+      ],
+      "scenario": {
+        "title": "A previously paused lead asks to reconnect in a different quarter",
+        "description": "Update the preferred timing and cancel any earlier scheduled touch that conflicts with it. Send the assigned rep the previous conversation and the prospect's new request. Keep the follow-up tied to the confirmed date."
+      },
+      "related": [
+        "outsourced-lead-nurturing-follow-up-services",
+        "lead-segmentation-services"
+      ]
+    }
   },
   "outsourced-sales-documentation-services": {
     "title": "Outsourced Sales Documentation Services",
@@ -613,7 +784,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For conflicting procedures used by different teams, keep the item open. Send the original records and the decision needed to the sales process owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For sales teams managing approved playbooks, templates, or reference material with several contributors. Start with a document family whose usage, owner, and release rules are clear.",
+      "inputs": [
+        "Document inventory and authorized edit access",
+        "Current source versions and approval history"
+      ],
+      "quality": [
+        "Check that each shared document points to its current approved version.",
+        "Move superseded materials under the retention instructions and document the replacement."
+      ],
+      "scenario": {
+        "title": "A field team uses a proposal checklist that has since changed",
+        "description": "Find the original and current approved versions and identify where the older checklist is still linked. Have the document owner approve updates to those destinations. Preserve the replacement history so teams can check which version applied earlier."
+      },
+      "related": [
+        "sales-enablement",
+        "outsourced-sales-proposal-administration-services"
+      ]
+    }
   },
   "linkedin-lead-generation-assistant": {
     "title": "LinkedIn Lead Generation Virtual Assistant",
@@ -657,7 +847,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For an apparent match with stale role evidence, keep the item open. Send the original records and the decision needed to the account owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For teams that want account research from approved public sources and organized records for sales review. Begin with named target accounts, permitted tools, and clear rules for which details the researcher may use.",
+      "inputs": [
+        "Approved account criteria and public research sources",
+        "Contact data rules and assigned reviewer"
+      ],
+      "quality": [
+        "Record the source date and company relationship behind the research note.",
+        "Omit details the workflow does not have permission to collect or use."
+      ],
+      "scenario": {
+        "title": "A public profile shows a new role that is not yet reflected on the company site",
+        "description": "Record the apparent change with its date and sources and flag the uncertainty for the sales owner. Leave the contact unassigned for outreach until the reviewer confirms the company and role."
+      },
+      "related": [
+        "linkedin-prospecting-virtual-assistant",
+        "lead-segmentation-services"
+      ]
+    }
   },
   "outbound-campaign-support": {
     "title": "Outbound Campaign Support Services",
@@ -701,7 +910,26 @@
         "question": "How do we review a campaign handoff?",
         "answer": "Check the live audience and exclusions, adoption of approved copy, reply disposition, and the outstanding follow-ups that still need a rep."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For sales teams with approved campaigns that need a consistent handoff for assets, scheduling, and replies. Start with one audience and verify the approval and exclusion rules before coordinating execution.",
+      "inputs": [
+        "Approved campaign brief, audience, and exclusions",
+        "Authorized send calendar and response owners"
+      ],
+      "quality": [
+        "Check the campaign version and destinations before adding an item to the execution sheet.",
+        "Keep suppressed, deferred, and accepted replies distinct on the handoff."
+      ],
+      "scenario": {
+        "title": "A launch date shifts while replies from a prior campaign are still open",
+        "description": "Mark which audience entries still have an active conversation and ask the campaign owner to confirm whether they should be excluded from the next touch. Update the execution sheet and preserve the existing reply owners."
+      },
+      "related": [
+        "outsourced-sales-email-outreach-management-services",
+        "cold-outreach-messaging"
+      ]
+    }
   },
   "cold-outreach-messaging": {
     "title": "Segment-Based Outreach Messaging",
@@ -745,7 +973,26 @@
         "question": "What should a messaging review include?",
         "answer": "Audience criteria, draft variants, source links for claims or personalization, exclusions, and the person responsible for final approval and reply routing."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For sales teams preparing new message drafts under review. Start with one buyer segment, evidence for the claims the owner permits, and a process for confirming opt-out language or audience restrictions.",
+      "inputs": [
+        "Approved buyer profile and evidence for offer claims",
+        "Brand language, audience constraints, and approver"
+      ],
+      "quality": [
+        "Check each draft against its evidence and verify that it does not imply unsupported terms or outcomes.",
+        "Keep the approved wording and subject line under the same draft version."
+      ],
+      "scenario": {
+        "title": "A buyer segment uses different terminology for the same workflow",
+        "description": "Draft a segment-specific alternative using the prospect context and client-approved terminology. Ask the campaign owner to review how the claim reads before it is used. Preserve the prior approved version for comparison."
+      },
+      "related": [
+        "outbound-campaign-support",
+        "cold-call-script-development"
+      ]
+    }
   },
   "b2b-cold-calling-services": {
     "title": "B2B Cold Calling Support",
@@ -789,7 +1036,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a request to stop contact or a question outside the approved script, keep the item open. Send the original records and the decision needed to the outbound lead, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For sales teams that already have approved calling audiences and a defined process for permission, disposition, and rep follow-up. Start with one queue and review calls against approved wording and opt-out procedures.",
+      "inputs": [
+        "Approved contact list and call guide",
+        "Contact permissions, disposition fields, and response owners"
+      ],
+      "quality": [
+        "Compare the contact record with approved calling eligibility before activity.",
+        "Log any opt-out or requested callback and route follow-up under the approved rules."
+      ],
+      "scenario": {
+        "title": "A prospect says a different person now handles vendor evaluation",
+        "description": "Record the update without treating the new contact as automatically approved for calling. Route it to the sales owner for validation. Retain the original contact's preference and the current disposition."
+      },
+      "related": [
+        "cold-call-script-development",
+        "qualified-sales-meeting-booking"
+      ]
+    }
   },
   "sending-domain-setup-and-deliverability": {
     "title": "Email Deliverability and Sender Health Support",
@@ -833,7 +1099,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For an unexpected authentication status or sustained delivery change, keep the item open. Send the original records and the decision needed to the authorized domain administrator, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For organizations reviewing the configuration and health of domains they own or administer. Begin with approved sender inventory, provider reports, and an IT owner who can authorize and execute configuration changes.",
+      "inputs": [
+        "Authorized sending-domain inventory and mail provider diagnostics",
+        "Ownership, authentication, and change-review contacts"
+      ],
+      "quality": [
+        "Compare configuration documentation with the approved provider reports for each sender.",
+        "Keep bounce and complaint findings visible and route any changes through IT and approved sending policies."
+      ],
+      "scenario": {
+        "title": "A new sender integration reports an authentication discrepancy",
+        "description": "Record the affected sender and provider diagnostic, and note the last known approved configuration. Send the finding to the domain owner for investigation. Keep deployment of the integration pending until IT records its approved disposition."
+      },
+      "related": [
+        "outsourced-sales-email-outreach-management-services",
+        "outbound-campaign-support"
+      ]
+    }
   },
   "outsourced-sales-proposal-administration-services": {
     "title": "Outsourced Sales Proposal Administration Support",
@@ -877,7 +1162,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a prospect requesting a scope change during review, keep the item open. Send the original records and the decision needed to the proposal owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For sales teams assembling approved proposal materials without shifting responsibility for pricing or terms. Start with a stable proposal template and identify who can approve pricing, changes to scope, and distribution.",
+      "inputs": [
+        "Approved proposal scope, pricing records, and current template",
+        "Review roles and authorized delivery channel"
+      ],
+      "quality": [
+        "Check scope and pricing against the approved version before exporting a proposal.",
+        "File the issued version separately from drafts and record authorized distribution."
+      ],
+      "scenario": {
+        "title": "A customer requests an added option after receiving a quote",
+        "description": "Keep the current proposal and record the new option as pending scope. Send it with the original pricing source to the sales owner. Issue a revised file only after approved pricing and terms are recorded."
+      },
+      "related": [
+        "sales-enablement",
+        "outsourced-sales-documentation-services"
+      ]
+    }
   },
   "sdr-as-a-service": {
     "title": "SDR Support as a Service: Remote Sales Admin & Pipeline Assistance",
@@ -921,7 +1225,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a buyer requesting terms or approval beyond the SDR scope, keep the item open. Send the original records and the decision needed to the assigned sales rep, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For teams with written outbound boundaries and a sales owner who can accept qualified next steps. Begin with one supported segment and agree what evidence belongs in the activity summary and how replies move to the rep.",
+      "inputs": [
+        "Approved account or prospect queue and messaging rules",
+        "Qualification definition, reviewer, and reply handoff instructions"
+      ],
+      "quality": [
+        "Track completed activity and owner decisions separately in the worklist.",
+        "Check that replies and opt-outs update both the conversation record and the approved queue."
+      ],
+      "scenario": {
+        "title": "A reply indicates interest but asks for an unsupported service",
+        "description": "Record the stated need and route it to an appropriate sales owner without claiming availability. Keep the previous campaign status visible and update the handoff after the owner confirms the next step."
+      },
+      "related": [
+        "outsourced-sdr-team",
+        "qualified-sales-meeting-booking"
+      ]
+    }
   },
   "outsourced-sdr-team": {
     "title": "Outsourced SDR Services for B2B Sales Teams",
@@ -965,7 +1288,27 @@
         "question": "When should an open item go back for review?",
         "answer": "For two reps assigned to the same account or a live reply near shift change, keep the item open. Send the original records and the decision needed to the SDR manager, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For organizations coordinating several SDR workstreams under one approved campaign framework. Start where an owner can define each queue, authorizations, acceptance criteria, and an internal rep responsible for known exceptions.",
+      "inputs": [
+        "Campaign brief, account ownership, and contact rules",
+        "Approved activity checkpoints and reporting cadence",
+        "Reply and qualification approval rules"
+      ],
+      "quality": [
+        "Check each queue against the current brief and assigned sales owner.",
+        "Sample handoff records for consistent qualification evidence across coordinators."
+      ],
+      "scenario": {
+        "title": "Two outbound workstreams research the same account",
+        "description": "Link the account and record both campaign assignments before any further contact. Ask the sales owner to decide which team owns the conversation. Preserve the original research context so the chosen owner can accept the handoff."
+      },
+      "related": [
+        "sdr-as-a-service",
+        "sales-reporting-packs"
+      ]
+    }
   },
   "cold-call-script-development": {
     "title": "Custom Cold Calling Script and Strategy",
@@ -1009,7 +1352,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a requested comparison that cannot be supported with approved evidence, keep the item open. Send the original records and the decision needed to the sales enablement owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For sales teams preparing a repeatable conversation guide with approved claims and clear exit paths. Start with one service and a reviewer who can approve how the guide handles common questions, refusal, and requests for later contact.",
+      "inputs": [
+        "Approved offer information and sample conversation objections",
+        "Contact rules, escalation guidance, and script reviewer"
+      ],
+      "quality": [
+        "Verify script prompts and claims against the approved offer record.",
+        "Include explicit opt-out, callback, and rep-escalation outcomes in the review copy."
+      ],
+      "scenario": {
+        "title": "Two reps handle a pricing objection differently",
+        "description": "Collect the approved examples and ask the sales owner which response can be used in the guide. Document when the caller should offer a rep follow-up and when to close the contact. Version the approved script for training."
+      },
+      "related": [
+        "b2b-cold-calling-services",
+        "cold-outreach-messaging"
+      ]
+    }
   },
   "sales-follow-up": {
     "title": "Post-Meeting Sales Follow-Up Email Service",
@@ -1097,7 +1459,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For records with conflicting valid email or company details, keep the item open. Send the original records and the decision needed to the data steward, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For sales operations teams with an approved source for updating lead and account records. Start with a limited field set and record how conflicting values, duplicate references, and review notes should be kept.",
+      "inputs": [
+        "Dated CRM export and approved field sources",
+        "Duplicate rules and owner for material record changes"
+      ],
+      "quality": [
+        "Keep previous values and source references with proposed edits.",
+        "Flag duplicates with linked opportunities before any authorized merge."
+      ],
+      "scenario": {
+        "title": "Two records share a business email but have different opportunity owners",
+        "description": "Compare account relationships and recent notes and flag the conflict to the CRM owner. Preserve both records until the owner confirms the correct approach. Return a staged correction with the identifiers needed to review the effects."
+      },
+      "related": [
+        "lead-segmentation-services",
+        "crm-administration"
+      ]
+    }
   },
   "outsourced-lead-nurturing-follow-up-services": {
     "title": "Outsourced Lead Nurturing and Follow-Up Support",
@@ -1141,7 +1522,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a reply indicating that timing or buying authority has changed, keep the item open. Send the original records and the decision needed to the lead owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For teams managing leads that need approved follow-up over several weeks or months. Start with eligibility and timing rules, plus a handoff route for leads who reply with a clear next step.",
+      "inputs": [
+        "Approved cadence and contact preference records",
+        "Nurture content, exclusions, and internal response owner"
+      ],
+      "quality": [
+        "Review the current contact preference before scheduling a follow-up.",
+        "Pause or route an active reply so a scheduled touch cannot override it."
+      ],
+      "scenario": {
+        "title": "A lead replies to ask for materials before scheduling a conversation",
+        "description": "Pause the routine sequence and mark which approved materials the owner can share. Record the requested timing and next checkpoint alongside the reply. Resume planned touches only according to the updated preference and campaign procedure."
+      },
+      "related": [
+        "sales-lead-reactivation-campaigns",
+        "outsourced-sales-email-outreach-management-services"
+      ]
+    }
   },
   "outsourced-sales-email-outreach-management-services": {
     "title": "Outsourced Cold Email Outreach Management for B2B Sales Teams",
@@ -1185,7 +1585,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a replied contact still queued for automated outreach, keep the item open. Send the original records and the decision needed to the campaign manager, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For sales teams using approved messages, audience criteria, and reply routing for email campaigns. Begin with one campaign where the responsible owner can confirm the sender, audience eligibility, proof, and handling of unsubscribe requests.",
+      "inputs": [
+        "Approved message, sender identity, and permissioned audience",
+        "Suppression sources and reply escalation rules"
+      ],
+      "quality": [
+        "Reconcile the audience after any changes to exclusions or contact preferences.",
+        "Check that approved responses, unsubscribes, and delivery issues have separate outcomes."
+      ],
+      "scenario": {
+        "title": "A campaign's preview list changes after an exclusion file is updated",
+        "description": "Compare the affected audience under the approved rules and flag the difference to the campaign owner. Keep the scheduled send on hold until the latest list and proof are reviewed. File the approved record and note when the new exclusion took effect."
+      },
+      "related": [
+        "outbound-campaign-support",
+        "sending-domain-setup-and-deliverability"
+      ]
+    }
   },
   "linkedin-prospecting-virtual-assistant": {
     "title": "LinkedIn Prospecting Virtual Assistant Services for Inside Sales Teams",
@@ -1229,7 +1648,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a rep already in a live conversation with the same person, keep the item open. Send the original records and the decision needed to the sales owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For inside sales teams turning an approved target list into research tasks that sales can review. Start with named companies, permitted research sources, and a reviewer who can confirm the relevance of people or roles before contact.",
+      "inputs": [
+        "Account list and accepted public sources",
+        "Fit criteria, record permissions, and prospect reviewer"
+      ],
+      "quality": [
+        "Cite the current fit evidence and distinguish an inferred role from a verified job title.",
+        "Check whether the account is already assigned before adding a review item."
+      ],
+      "scenario": {
+        "title": "Two people at the same company appear to own the workflow",
+        "description": "Record each cited role and note what could not be confirmed. Ask the assigned seller to decide whether further research is needed. Leave the prospect record in review until the accountable contact or role is clear."
+      },
+      "related": [
+        "linkedin-lead-generation-assistant",
+        "lead-segmentation-services"
+      ]
+    }
   },
   "inside-sales-assistant-virtual-assistant": {
     "title": "Inside Sales Virtual Assistant for Follow-Up, CRM Updates & Quotes",
@@ -1273,7 +1711,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a task involving a new price, discount, or contractual promise, keep the item open. Send the original records and the decision needed to the sales operations owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For inside sales teams that need repeatable quote, follow-up, and CRM administration tied to a named reviewer. Start with two distinct queues and a clear account of what an accepted output looks like for each.",
+      "inputs": [
+        "Approved task queues and reference materials",
+        "Access rules, review owners, and priority instructions"
+      ],
+      "quality": [
+        "Check each completed task against its documented expected output.",
+        "Mark work that requires pricing, access, or customer commitment approval for the relevant owner."
+      ],
+      "scenario": {
+        "title": "A quote update and an urgent callback arrive at the same time",
+        "description": "Identify which task has a promised customer deadline and which awaits seller sign-off. Confirm the priority with the assigned owner and track each handoff separately. Record any approved customer update before marking either item complete."
+      },
+      "related": [
+        "crm-administration",
+        "outsourced-sales-proposal-administration-services"
+      ]
+    }
   },
   "sales-incentive-program-design": {
     "title": "Sales Incentive Plan Administration and Design Support",
@@ -1317,7 +1774,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For an exception involving pay eligibility or a revised commission rule, keep the item open. Send the original records and the decision needed to the compensation or finance owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For sales operations teams preparing plan documentation for an authorized finance or compensation review. Begin with a known plan audience, approved goals, and the owner who determines eligibility, amounts, and effective dates.",
+      "inputs": [
+        "Existing plan details, draft criteria, and authorized decision owners",
+        "Approved sales activity examples and review timetable"
+      ],
+      "quality": [
+        "Track which definitions and examples are still proposals and which were approved.",
+        "Confirm that the same plan version appears in the draft and review notes."
+      ],
+      "scenario": {
+        "title": "A draft proposes different credit rules for renewals and new accounts",
+        "description": "Prepare a small set of illustrative cases with the orders and outcomes that need clarification. Ask the plan owner to specify how each case is handled. Record approved examples alongside the decision and effective date."
+      },
+      "related": [
+        "outsourced-sales-incentive-tracking-services",
+        "sales-reporting-packs"
+      ]
+    }
   },
   "remote-sales-team-coordination-virtual-assistant": {
     "title": "Remote Sales Team Coordination Assistant for Outbound and Inside Sales Teams",
@@ -1361,7 +1837,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a rescheduled account meeting with an open deliverable, keep the item open. Send the original records and the decision needed to the sales manager, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For sales groups working across time zones and multiple workstreams. Start with a documented team calendar, named delegates, and known approvals for shared customer meetings and staffing-related administration.",
+      "inputs": [
+        "Team hours, coverage schedule, and meeting policies",
+        "Assigned managers and approval owners"
+      ],
+      "quality": [
+        "Verify the current time zone and attendee list whenever a shared meeting changes.",
+        "Track pending preparation, ownership, or coverage items separately from confirmed appointments."
+      ],
+      "scenario": {
+        "title": "A regional sales review moves during a rep's customer meeting block",
+        "description": "Check both commitments against the approved scheduling priorities and prepare available options. Ask the team owner to choose a time and confirm any changed follow-up. Update the schedule and affected attendee notes together."
+      },
+      "related": [
+        "b2b-appointment-setting",
+        "outsourced-sales-onboarding-coordination-services"
+      ]
+    }
   },
   "sales-reporting-packs": {
     "title": "Pipeline Reporting Services",
@@ -1405,6 +1900,25 @@
         "question": "When should an open item go back for review?",
         "answer": "For a total that varies between source exports, keep the item open. Send the original records and the decision needed to the reporting owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For sales managers who need a dated, traceable report rather than manual summaries pulled from different systems. Start with one meeting cadence and agree stage definitions, date range, and reviewer authority.",
+      "inputs": [
+        "Approved CRM reports, definitions, and reporting period",
+        "Review owner and process for documenting revisions"
+      ],
+      "quality": [
+        "Reconcile counts and values to their sources before publication.",
+        "Label exceptions and state the report version if new data changes a period summary."
+      ],
+      "scenario": {
+        "title": "A major opportunity moves after the scheduled reporting cutoff",
+        "description": "Keep the first pack tied to its original period and prepare a note showing the later stage change. The sales owner decides how it should appear in the next report. Preserve both dates so managers can distinguish the snapshot from the update."
+      },
+      "related": [
+        "sales-activity-logging",
+        "crm-administration"
+      ]
+    }
   }
 }

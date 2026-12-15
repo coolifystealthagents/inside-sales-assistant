@@ -3,6 +3,13 @@ export type ServiceBrief = {
   title: string;
   group: string;
   existing: boolean;
+  guide?: {
+    audience: string;
+    inputs: string[];
+    quality: string[];
+    scenario: { title: string; description: string };
+    related: string[];
+  };
   intro: string;
   workflow: { title: string; description: string }[];
   example: string;
