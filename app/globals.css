@@ -256,3 +256,69 @@ header .brand>span{min-width:0}header nav{margin-left:auto}
 .home-engagement-steps li{grid-template-columns:1.25rem minmax(0,1fr);gap:.65rem;align-items:start}
 .home-engagement-steps li>.home-list-icon{padding-top:.1rem}
 @media(max-width:600px){.home-service-item{grid-template-columns:1.25rem minmax(0,1fr) auto;gap:.65rem}}
+
+/* December 15 blog article layout: split hero, full-height sticky rail, CTA banners */
+.dec15-article{width:100%;max-width:1440px;margin:0 auto;padding-bottom:1rem}
+.dec15-hero{max-width:1440px;margin:0 auto;padding:clamp(1.75rem,3vw,2.75rem) clamp(1.25rem,4vw,4rem) clamp(1.25rem,2.2vw,2rem);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,0.85fr);gap:clamp(1.75rem,3.5vw,3.5rem);align-items:center}
+.dec15-hero__copy{min-width:0}
+.dec15-hero h1{font-size:clamp(2.25rem,4.1vw,3.7rem);line-height:1.06;letter-spacing:-.03em;margin:0 0 .85rem}
+.dec15-hero__description{max-width:44rem;font-size:clamp(1rem,1.3vw,1.15rem);line-height:1.55;margin:0 0 .75rem;color:color-mix(in srgb,var(--ink) 78%,transparent)}
+.dec15-hero .meta{font-size:.82rem;color:var(--muted);margin:0}
+.dec15-hero__image{display:block;width:100%;max-width:600px;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:16px;border:1px solid var(--line);justify-self:end}
+.dec15-layout{max-width:1440px;margin:0 auto;padding:clamp(1.25rem,2.4vw,2rem) clamp(1.25rem,4vw,4rem) clamp(3.5rem,6vw,5.5rem);display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:clamp(1.75rem,3vw,3rem);align-items:start}
+.dec15-main{grid-column:1;grid-row:1;min-width:0}
+.dec15-body{margin:0;max-width:none;min-width:0}
+.dec15-body h2{font-size:clamp(1.7rem,2.5vw,2.2rem);line-height:1.15;letter-spacing:-.02em;margin:2.4rem 0 .7rem}
+.dec15-body h2:first-child{margin-top:0}
+.dec15-body h3{font-size:1.22rem;line-height:1.25;letter-spacing:-.01em;margin:1.65rem 0 .45rem}
+.dec15-body p{font-size:1.04rem;line-height:1.68;margin:0 0 1rem;color:color-mix(in srgb,var(--ink) 90%,transparent)}
+.dec15-body p a,.dec15-references a{display:inline;color:var(--primary);text-decoration:underline;text-underline-offset:2px;font-weight:600}
+.dec15-body :is(h2[id],h3[id]){scroll-margin-top:104px}
+.dec15-rail{grid-column:2;grid-row:1;align-self:start;position:sticky;top:88px;height:calc(100vh - 96px);max-height:calc(100vh - 96px);overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;display:flex;flex-direction:column;gap:.5rem;min-width:0;padding-bottom:2px}
+.dec15-rail .article-toc-region{position:static;top:auto;width:100%;min-width:0}
+.dec15-rail .article-toc{position:static;top:auto;max-height:none;height:auto;overflow:visible;border:1px solid var(--line);border-radius:14px;background:white;color:var(--ink);padding:.15rem}
+.dec15-rail .article-toc__nav{max-height:none;overflow:visible;padding:.2rem .25rem;margin:0}
+.dec15-rail .article-toc__title{display:block;padding:.15rem .35rem .15rem;font-size:.64rem}
+.dec15-rail .article-toc__list{columns:2;column-gap:.45rem}
+.dec15-rail .article-toc__list>li{break-inside:avoid;margin:0}
+.dec15-rail .article-toc__link{min-height:0;padding:.06rem .3rem;font-size:.73rem;line-height:1.18;border-left-width:2px}
+.dec15-rail .article-toc__children{padding-left:.35rem;margin-left:.1rem}
+.dec15-rail .article-toc__children .article-toc__link{font-size:.67rem;font-weight:600;padding:.05rem .25rem}
+.dec15-side-card{background:var(--ink);color:white;border-radius:14px;padding:.75rem .9rem .8rem}
+.dec15-side-card .eyebrow{color:var(--accent);font-size:.64rem;margin:0 0 .25rem}
+.dec15-side-card h3{font-size:1.05rem;line-height:1.18;letter-spacing:-.01em;margin:0 0 .35rem;color:white}
+.dec15-side-card p:not(.eyebrow){font-size:.8rem;line-height:1.45;margin:0 0 .7rem;color:#ffffffd9}
+.dec15-side-button{width:100%;min-height:44px;padding:.6rem .9rem;font-size:.84rem;text-decoration:none}
+.dec15-article .button{text-decoration:none}
+.dec15-banner{margin:1.75rem 0}
+.dec15-banner .article-banner-panel{display:flex;align-items:center;justify-content:space-between;gap:1.25rem;background:#0d1b2e;color:white;padding:1.15rem 1.4rem;border-radius:16px}
+.dec15-banner__eyebrow{color:#ffd166;text-transform:uppercase;letter-spacing:.12em;font-size:.66rem;font-weight:800;margin:0 0 .2rem}
+.dec15-banner__heading{font-family:var(--display),Georgia,serif;font-size:1.16rem;line-height:1.25;font-weight:700;margin:0;color:white;max-width:26rem}
+.dec15-banner__button{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;background:#ffd166;color:#0b1b2e;border:1px solid #ffd166;border-radius:999px;padding:.85rem 1.2rem;min-height:48px;font-weight:800;font-size:.88rem;line-height:1.2;white-space:nowrap;text-decoration:none}
+.dec15-banner__button:hover{background:#ffdf8a}
+.dec15-references{margin-top:2.25rem;border-top:1px solid var(--line);padding-top:1rem}
+.dec15-references h2{font-size:1.25rem;margin:0 0 .6rem}
+.dec15-references ul{margin:0;padding-left:1.1rem}
+.dec15-references li{margin:.35rem 0;font-size:.92rem;line-height:1.5}
+@media(max-width:1023px){
+  .dec15-hero{grid-template-columns:1fr;gap:1.4rem;align-items:start}
+  .dec15-hero__image{width:100%;max-width:none;height:auto;justify-self:start}
+  .dec15-layout{display:block;padding-top:.75rem}
+  .dec15-rail{position:static;top:auto;height:auto;max-height:none;overflow:visible;margin-bottom:1.25rem;padding-bottom:0}
+  .dec15-rail .article-toc__toggle{display:flex;position:sticky;top:86px;z-index:30;width:100%;min-height:48px;align-items:center;justify-content:space-between;padding:.7rem .9rem;border:0;border-radius:12px;background:white;color:var(--ink);font-weight:800;text-align:left;cursor:pointer;box-shadow:0 4px 0 color-mix(in srgb,var(--ink) 8%,transparent)}
+  .dec15-rail .article-toc__nav{max-height:min(55svh,28rem);overflow-y:auto;border-top:1px solid var(--line);padding:.5rem;margin:0 0 .25rem}
+  .dec15-rail .article-toc__nav[data-open="false"]{display:none}
+  .dec15-rail .article-toc__list{columns:1}
+  .dec15-rail .article-toc__link{font-size:.86rem;padding:.45rem .55rem;min-height:40px}
+  .dec15-rail .article-toc__children .article-toc__link{font-size:.8rem}
+  .dec15-side-card{display:block}
+  .dec15-body h2:first-child{margin-top:1.6rem}
+}
+@media(max-width:900px){
+  .dec15-rail .article-toc__toggle{top:100px}
+}
+@media(max-width:600px){
+  .dec15-banner .article-banner-panel{flex-direction:column;align-items:flex-start;gap:.85rem;padding:1.05rem 1.1rem}
+  .dec15-banner__heading{max-width:none}
+  .dec15-banner__button{width:100%}
+}
