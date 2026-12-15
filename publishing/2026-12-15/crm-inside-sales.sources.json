@@ -1,0 +1,30 @@
+{
+  "slug": "crm-inside-sales",
+  "checked_at": "2026-12-15",
+  "sources": [
+    {
+      "url": "https://www.salesforce.com/sales/what-is-inside-sales/",
+      "accessed_at": "2026-12-15",
+      "supports": "Inside sales is remote selling using tools such as video calls, phone calls, emails, and chat.",
+      "verified": true
+    },
+    {
+      "url": "https://www.hubspot.com/glossary/inside-sales-representative",
+      "accessed_at": "2026-12-15",
+      "supports": "An inside sales representative conducts the entire sales process remotely.",
+      "verified": true
+    },
+    {
+      "url": "https://www.insidesales.com/",
+      "accessed_at": "2026-12-15",
+      "supports": "InsideSales platform navigation lists Cadence, Reporting, and Scoring features.",
+      "verified": true
+    },
+    {
+      "url": "https://insidesalesassistant.com/services/crm-administration",
+      "accessed_at": "2026-12-15",
+      "supports": "CRM administration support uses a CRM field dictionary, duplicate handling procedure, approved update queue, change log, and sales-owner review boundary.",
+      "verified": true
+    }
+  ]
+}
