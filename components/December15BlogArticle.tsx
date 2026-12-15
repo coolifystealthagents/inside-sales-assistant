@@ -53,11 +53,15 @@ const displayDate = (date: string) =>
   new Intl.DateTimeFormat('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })
     .format(new Date(`${date.slice(0, 10)}T00:00:00Z`));
 
+const headingIdOverrides: Record<string, string> = {
+  'Shared contact records': 'shared-records',
+};
+
 export function December15BlogArticle({ post }: { post: BlogPost }) {
   const headingInputs = [
     ...post.sections.flatMap((section) => [
       { level: 2 as const, text: section.heading },
-      ...(section.subsections ?? []).map((sub) => ({ level: 3 as const, text: sub.heading })),
+      ...(section.subsections ?? []).map((sub) => ({ level: 3 as const, text: sub.heading, existingId: headingIdOverrides[sub.heading] })),
     ]),
     { level: 2 as const, text: 'Common questions answered' },
     ...post.faq.map((item) => ({ level: 3 as const, text: item.q })),

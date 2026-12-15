@@ -13,18 +13,21 @@ export function ArticleToc({ headings, defaultOpen = false, closeOnNavigate = tr
   return (
     <div className="article-toc-region">
       <div className="article-toc">
-      <button
-        type="button"
+      <details
+        className="article-toc__details"
+        open={open}
+        onToggle={(event) => setOpen(event.currentTarget.open)}
+      >
+      <summary
         className="article-toc__toggle"
         aria-expanded={open}
         aria-controls="article-table-of-contents"
-        onClick={() => setOpen((current) => !current)}
       >
         <span>On this page</span>
         <span className="article-toc__toggle-mark" aria-hidden="true">
           {open ? '−' : '+'}
         </span>
-      </button>
+      </summary>
       <nav
         id="article-table-of-contents"
         className="article-toc__nav"
@@ -53,6 +56,7 @@ export function ArticleToc({ headings, defaultOpen = false, closeOnNavigate = tr
           ))}
         </ol>
       </nav>
+      </details>
       </div>
     </div>
   );
