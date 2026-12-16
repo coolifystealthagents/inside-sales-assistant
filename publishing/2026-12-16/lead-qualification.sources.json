@@ -1,0 +1,24 @@
+{
+  "slug": "lead-qualification",
+  "checked_at": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://www.salesforce.com/blog/sales/lead-qualification/",
+      "accessed_at": "2026-12-16",
+      "supports": "Lead qualification checks whether a product fits a lead's need and whether the lead can pay; Salesforce reports reps spend 28% of their week selling; distinguishes scoring from qualification and defines MQL and SQL.",
+      "verified": true
+    },
+    {
+      "url": "https://business.linkedin.com/sell/resources/sales-terms/lead-qualification",
+      "accessed_at": "2026-12-16",
+      "supports": "Defines BANT (Budget, Authority, Need, Timeline), CHAMP (Challenges, Authority, Money, Prioritization) and MEDDIC (Metrics, Economic Buyer, Decision Criteria, Decision Process, Identify Pain, Champion) as lead qualification frameworks.",
+      "verified": true
+    },
+    {
+      "url": "https://insidesalesassistant.com/services/inbound-lead-routing",
+      "accessed_at": "2026-12-16",
+      "supports": "Inbound lead routing checks required fields, records source and received time, applies written routing rules, routes ambiguous records to an owner, and does not decide qualification, prices, discounts, contracts or commercial promises.",
+      "verified": true
+    }
+  ]
+}
