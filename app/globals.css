@@ -296,6 +296,8 @@ header .brand>span{min-width:0}header nav{margin-left:auto}
 .dec15-banner .article-banner-panel{display:flex;align-items:center;justify-content:space-between;gap:1.25rem;background:#0d1b2e;color:white;padding:1.15rem 1.4rem;border-radius:16px}
 .dec15-banner__eyebrow{color:#ffd166;text-transform:uppercase;letter-spacing:.12em;font-size:.66rem;font-weight:800;margin:0 0 .2rem}
 .dec15-banner__heading{font-family:var(--display),Georgia,serif;font-size:1.16rem;line-height:1.25;font-weight:700;margin:0;color:white;max-width:26rem}
+.dec15-body .dec15-banner__eyebrow{color:#ffd166;margin:0 0 .2rem}
+.dec15-body .dec15-banner__heading{color:#fff;margin:0}
 .dec15-banner__button{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;background:#ffd166;color:#0b1b2e;border:1px solid #ffd166;border-radius:999px;padding:.85rem 1.2rem;min-height:48px;font-weight:800;font-size:.88rem;line-height:1.2;white-space:nowrap;text-decoration:none}
 .dec15-banner__button:hover{background:#ffdf8a}
 .dec15-references{margin-top:2.25rem;border-top:1px solid var(--line);padding-top:1rem}
