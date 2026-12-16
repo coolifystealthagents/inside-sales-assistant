@@ -324,3 +324,8 @@ header .brand>span{min-width:0}header nav{margin-left:auto}
   .dec15-banner__heading{max-width:none}
   .dec15-banner__button{width:100%}
 }
+
+@media(min-width:960px){
+html:root:has(link[rel="canonical"]:is([href$="insidesalesassistant.com/"],[href$="insidesalesassistant.com"],[href$="insidesalesassistant.com/"])) body main DIV.article-grid:has(> :first-child:nth-last-child(1)){grid-template-columns:minmax(0,1fr)!important;max-width:46rem!important;margin-inline:auto!important;}
+}
+
