@@ -30,5 +30,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       data-domain="insidesalesassistant.com"
       strategy="afterInteractive"
     />
-  </body></html>;
+  <PostCoverAssets /></body></html>;
 }
+
+import PostCoverAssets from "./PostCoverAssets";
