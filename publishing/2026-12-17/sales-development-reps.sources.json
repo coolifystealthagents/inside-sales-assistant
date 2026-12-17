@@ -1,0 +1,33 @@
+{
+  "slug": "sales-development-reps",
+  "checked_at": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://www.ziprecruiter.com/Jobs/Sales-Development-Representative/-in-Detroit,MI",
+      "accessed_at": "2026-12-17",
+      "supports": "Saved search snapshot observed 2026-12-08 16:37:01 UTC listed a ZipRecruiter page of sales development representative job listings in Detroit, MI; used only as a one-day example with no count claimed.",
+      "verified": false,
+      "verification_note": "Live page returned HTTP 403 to automated access on 2026-12-17; wording labels it as a saved snapshot and says the page blocked checks."
+    },
+    {
+      "url": "https://www.glassdoor.com/Job/boise-sales-development-representative-jobs-SRCH_IL.0,5_IC1127927_KO6,38.htm",
+      "accessed_at": "2026-12-17",
+      "supports": "Saved search snapshot observed 2026-12-08 16:37:01 UTC showed 307 sales development representative job listings in Boise, ID; wording labels it as a one-day snapshot that can change.",
+      "verified": false,
+      "verification_note": "Live page returned HTTP 403 to automated access on 2026-12-17; wording labels it as a saved snapshot and says the page blocked checks."
+    },
+    {
+      "url": "https://www.glassdoor.com/Job/columbus-sales-development-representative-jobs-SRCH_IL.0,8_IC1145845_KO9,41.htm",
+      "accessed_at": "2026-12-17",
+      "supports": "Saved search snapshot observed 2026-12-08 16:37:01 UTC showed 590 sales development representative job listings in Columbus, OH; wording labels it as a one-day snapshot that can change.",
+      "verified": false,
+      "verification_note": "Live page returned HTTP 403 to automated access on 2026-12-17; wording labels it as a saved snapshot and says the page blocked checks."
+    },
+    {
+      "url": "https://insidesalesassistant.com/services/meeting-coordination",
+      "accessed_at": "2026-12-17",
+      "supports": "Internal service link required by the brief when explaining the service handoff for booking meetings.",
+      "verified": true
+    }
+  ]
+}
