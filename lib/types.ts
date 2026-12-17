@@ -17,7 +17,7 @@ export type Service = {
   visual: { intake: string; process: string; output: string };
 };
 export type BlogSection = { heading: string; paragraphs: string[]; listItems?: string[]; subsections?: { heading: string; paragraphs: string[]; listItems?: string[] }[] };
-export type BlogPost = { slug: string; title: string; metaTitle?: string; description: string; category: string; publishedAt: string; readTime: string; thumbnail?: string; sections: BlogSection[]; faq: { q: string; a: string }[]; references?: { label: string; url: string }[]; internalService: string; internalSibling: string; source: { label: string; url: string } };
+export type BlogPost = { slug: string; title: string; metaTitle?: string; description: string; category: string; publishedAt: string; readTime: string; thumbnail?: string; intro?: string[]; sections: BlogSection[]; faq: { q: string; a: string }[]; references?: { label: string; url: string }[]; internalService: string; internalSibling: string; source: { label: string; url: string } };
 export type ResearchPost = { slug: string; title: string; summary: string; cluster: string; publishedAt: string; thumbnail?: string; finding: string; sections?: { heading: string; paragraphs: string[] }[]; sources: { label: string; url: string }[]; internalService?: string; internalSibling?: string };
 export type SiteConfig = {
   name: string; domain: string; siteId: string; niche: string; audience: string; design: string;
