@@ -1,0 +1,48 @@
+{
+  "slug": "manager-inside-sales",
+  "checked_at": "2026-12-21",
+  "sources": [
+    {
+      "url": "https://www.bls.gov/ooh/management/sales-managers.htm",
+      "accessed_at": "2026-12-21",
+      "supports": "BLS Occupational Outlook Handbook, Sales Managers: projects 4 percent employment growth from 2025 to 2035, about 47,300 openings a year, bachelor's degree typical with some jobs accepting a high school diploma.",
+      "verified": true,
+      "verification_note": "Figures were checked during drafting against the BLS page (recorded in publishing/humanizer/manager-inside-sales.audit.md); a direct automated curl on 2026-12-21 returned HTTP 403 (BLS bot protection)."
+    },
+    {
+      "url": "https://data.bls.gov/oes/#/area/0038060/2025",
+      "accessed_at": "2026-12-21",
+      "supports": "BLS OEWS May 2025 data for Phoenix-Mesa-Chandler, AZ: 11,210 sales manager jobs, median annual pay $148,320, lowest 10 percent under $76,480, top 10 percent over $263,490; covers all sales managers, not only inside sales.",
+      "verified": true,
+      "verification_note": "Metro figures were checked during drafting against the BLS OEWS May 2025 area data (recorded in the humanizer audit); data.bls.gov is an interactive web app and was not re-pulled by this automated check."
+    },
+    {
+      "url": "https://data.bls.gov/oes/#/area/0017140/2025",
+      "accessed_at": "2026-12-21",
+      "supports": "BLS OEWS May 2025 data for Cincinnati, OH-KY-IN: 5,180 sales manager jobs, median annual pay $138,790, lowest 10 percent under $77,210, top 10 percent over $267,180; covers all sales managers, not only inside sales.",
+      "verified": true,
+      "verification_note": "Metro figures were checked during drafting against the BLS OEWS May 2025 area data (recorded in the humanizer audit); data.bls.gov is an interactive web app and was not re-pulled by this automated check."
+    },
+    {
+      "url": "https://www.salesjobs.com/inside-sales-manager-sales-jobs/in/cincinnati-oh",
+      "accessed_at": "2026-12-21",
+      "supports": "SalesJobs.com Cincinnati page checked 2026-12-21 listed four inside sales manager jobs with pay ranges: Mercury Hampton $100K-$120K, School Outfitters $86K-$118K, Paychex $90K-$120K, Torque Incorporated (Milford, OH) $80K; presented as a one-day snapshot.",
+      "verified": true,
+      "verification_note": "Live page returned HTTP 200 on 2026-12-21."
+    },
+    {
+      "url": "https://migratemate.co/inside-sales-manager-jobs/arizona/phoenix",
+      "accessed_at": "2026-12-21",
+      "supports": "Saved SERP snapshot observed 2026-12-08 listed a MigrateMate page of Phoenix inside sales manager jobs; article cites no job count and discloses that the live page blocked the check on 2026-12-21.",
+      "verified": false,
+      "verification_note": "Live page blocked automated access (HTTP 429) on 2026-12-21; article cites no count from it and notes the blocked check."
+    },
+    {
+      "url": "https://insidesalesassistant.com/services/meeting-coordination",
+      "accessed_at": "2026-12-21",
+      "supports": "Required internal service link used when explaining the service handoff in the article.",
+      "verified": true,
+      "verification_note": "Live page returned HTTP 200 on 2026-12-21."
+    }
+  ]
+}
