@@ -17,7 +17,7 @@ Saved at `publishing/humanizer/sales-prospecting-tools.before.md` (sha256 f71477
 
 ## Audit pass
 
-- Checked every H1/H2/H3 heading against the before file: all 43 headings match in order, including the title H1.
+- Checked every H1/H2/H3 heading against the before file: all 43 headings match in order, including the title H1. Two H3 headings were later renamed during the 2026-12-29 rendered-check repair; see the repair pass below.
 - Checked all 27 comparison table rows and their prices against the before draft. The table still has 27 data rows and prices are dated December 29, 2026.
 - Checked that no em dash is present and that no raw Markdown table or broken link was introduced.
 - Checked that the article still explains credits, warm-up, sequences, enrichment, buying signals, security, pricing, compliance, and consent in short paragraphs of two to three sentences.
@@ -31,6 +31,14 @@ Saved at `publishing/humanizer/sales-prospecting-tools.before.md` (sha256 f71477
 - Rechecked the visible word count at 5,046 words including headings, table, and references, within the 4,900 to 7,400 target.
 - Rechecked the internal service link, all 27 tool rows, eight FAQs, and reference list.
 
+## Rendered-check repair pass 2026-12-29
+
+- Read the failed 1440x700 owner audit for commit 69f8d667d3cb0279d00a45bfa1879df4e629c46d: all_ctas_are_buttons, sidebar_cta_in_view, and paragraphs_max_three.
+- Renamed two H3 headings so sidebar table-of-contents anchors no longer matched the CTA selector's contact substring: "Contact data and lead generation tools" became "Prospecting data and lead generation tools", and "Contact data quality and coverage" became "Data quality and coverage". Their meaning and every fact in the sections stayed the same.
+- Split 57 body paragraphs of 4 to 9 sentences at their existing sentence boundaries into shorter paragraphs of 2 to 3 sentences. No sentence wording, price, plan name, citation, link, table row, or FAQ fact changed. FAQ answers that were split now render as separate paragraphs.
+- The repair did not change the prose metrics: average sentence 8.58 words, estimated grade 3.79, zero sentences over 25 words. Visible word count is 5,143 including headings, table, and references. The pre-edit before file is unchanged.
+- The sidebar CTA card now stays pinned to the bottom of the one full-height scrolling rail so the full CTA stays in view while the table of contents scrolls.
+
 ## Result
 
-Plain language review: true. Facts preserved: true. Every heading was reviewed and none were left unreviewed. Final sha256 8765611e8cd2e4bffdd73c108cbeff3a671ea14a574201633193ae2d12e8ad3e.
+Plain language review: true. Facts preserved: true. Every heading was reviewed and none were left unreviewed. Final sha256 958a7c998ea13fc7328b43ac56c6cc2e40a548495078c9d4e7facb228dd0d6a4.

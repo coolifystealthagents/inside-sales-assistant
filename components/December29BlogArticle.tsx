@@ -190,7 +190,9 @@ export function December29BlogArticle({ post }: { post: December29BlogPost }) {
               return (
                 <div key={qId}>
                   <h3 id={qId}>{item.q}</h3>
-                  <p>{renderParagraph(item.a)}</p>
+                  {item.a.split('\n\n').map((answer) => (
+                    <p key={answer}>{renderParagraph(answer)}</p>
+                  ))}
                 </div>
               );
             })}
