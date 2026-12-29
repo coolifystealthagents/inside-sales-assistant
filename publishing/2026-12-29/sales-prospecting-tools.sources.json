@@ -1,0 +1,202 @@
+{
+  "slug": "sales-prospecting-tools",
+  "checked_at": "2026-12-29",
+  "sources": [
+    {
+      "url": "https://business.linkedin.com/sales-solutions/sales-navigator",
+      "accessed_at": "2026-12-29",
+      "supports": "LinkedIn Sales Navigator product page cited for paid search filters, lead alerts, buyer intent signals, 50 InMail credits on some plans, and plan pricing listed on LinkedIn (profile and table row).",
+      "verified": true,
+      "verification_note": "Automated HTTPS check on 2026-12-29 returned HTTP 200. Headline price tokens were spot-checked in the live page HTML during the 2026-12-29 writer pass; figures should still be re-read on the vendor page at review because prices change."
+    },
+    {
+      "url": "https://www.apollo.io/pricing",
+      "accessed_at": "2026-12-29",
+      "supports": "Apollo.io pricing page cited for contact database, email sequencing, core integrations, free plan, and paid plans priced per user (profile and table row).",
+      "verified": true,
+      "verification_note": "Automated HTTPS check on 2026-12-29 returned HTTP 200. Headline price tokens were spot-checked in the live page HTML during the 2026-12-29 writer pass; figures should still be re-read on the vendor page at review because prices change."
+    },
+    {
+      "url": "https://www.zoominfo.com/pricing",
+      "accessed_at": "2026-12-29",
+      "supports": "ZoomInfo pricing page cited for sales and company data (Packages with data paid once; page says no charge per API call); price details: From $3K a year (article profile and comparison table row, dated 2026-12-29).",
+      "verified": true,
+      "verification_note": "Automated HTTPS check on 2026-12-29 returned HTTP 200. Headline price tokens were spot-checked in the live page HTML during the 2026-12-29 writer pass; figures should still be re-read on the vendor page at review because prices change."
+    },
+    {
+      "url": "https://www.lusha.com/pricing/",
+      "accessed_at": "2026-12-29",
+      "supports": "Lusha pricing page cited for contact data (Free plan with 40 credits a month; one credit pool across tools); price details: Free; Starter $49.90/mo monthly ($37.45/mo yearly) (article profile and comparison table row, dated 2026-12-29).",
+      "verified": true,
+      "verification_note": "Automated HTTPS check on 2026-12-29 returned HTTP 200. Headline price tokens were spot-checked in the live page HTML during the 2026-12-29 writer pass; figures should still be re-read on the vendor page at review because prices change."
+    },
+    {
+      "url": "https://hunter.io/pricing",
+      "accessed_at": "2026-12-29",
+      "supports": "Hunter pricing page cited for email finder and checker (Free plan with 50 credits a month; outreach tools); price details: Free; Starter $49/mo ($34/mo yearly) (article profile and comparison table row, dated 2026-12-29).",
+      "verified": true,
+      "verification_note": "Automated HTTPS check on 2026-12-29 returned HTTP 200. Headline price tokens were spot-checked in the live page HTML during the 2026-12-29 writer pass; figures should still be re-read on the vendor page at review because prices change."
+    },
+    {
+      "url": "https://www.uplead.com/pricing/",
+      "accessed_at": "2026-12-29",
+      "supports": "UpLead pricing page cited for verified contact data (7-day free trial with 5 credits; one credit per contact export); price details: Essentials $99/mo for 170 credits (article profile and comparison table row, dated 2026-12-29).",
+      "verified": true,
+      "verification_note": "Automated HTTPS check on 2026-12-29 returned HTTP 200. Headline price tokens were spot-checked in the live page HTML during the 2026-12-29 writer pass; figures should still be re-read on the vendor page at review because prices change."
+    },
+    {
+      "url": "https://www.lead411.com/pricing/",
+      "accessed_at": "2026-12-29",
+      "supports": "Lead411 pricing page cited for contact data and intent (Verified emails and direct phones; 7-day free trial with 50 exports); price details: Spark $49/mo for 1,000 exports (article profile and comparison table row, dated 2026-12-29).",
+      "verified": true,
+      "verification_note": "Automated HTTPS check on 2026-12-29 returned HTTP 200. Headline price tokens were spot-checked in the live page HTML during the 2026-12-29 writer pass; figures should still be re-read on the vendor page at review because prices change."
+    },
+    {
+      "url": "https://rocketreach.co/pricing",
+      "accessed_at": "2026-12-29",
+      "supports": "RocketReach pricing page cited for contact lookup (Exports and API access on yearly Essentials plan); price details: Essentials $33/mo yearly ($69 monthly) (article profile and comparison table row, dated 2026-12-29).",
+      "verified": true,
+      "verification_note": "Automated HTTPS check on 2026-12-29 returned HTTP 200. Headline price tokens were spot-checked in the live page HTML during the 2026-12-29 writer pass; figures should still be re-read on the vendor page at review because prices change."
+    },
+    {
+      "url": "https://www.cognism.com/pricing",
+      "accessed_at": "2026-12-29",
+      "supports": "Cognism pricing page cited for phone-verified mobile numbers, buying intent, CRM enrichment, and quote-based pricing (profile and table row).",
+      "verified": true,
+      "verification_note": "Automated HTTPS check on 2026-12-29 returned HTTP 200. Headline price tokens were spot-checked in the live page HTML during the 2026-12-29 writer pass; figures should still be re-read on the vendor page at review because prices change."
+    },
+    {
+      "url": "https://www.seamless.ai/pricing",
+      "accessed_at": "2026-12-29",
+      "supports": "Seamless.AI pricing page cited for AI lead search, buyer intent, job-change alerts, CRM enrichment, free trial, and listed Pro plan (profile and table row).",
+      "verified": true,
+      "verification_note": "Automated HTTPS check on 2026-12-29 returned HTTP 200. Headline price tokens were spot-checked in the live page HTML during the 2026-12-29 writer pass; figures should still be re-read on the vendor page at review because prices change."
+    },
+    {
+      "url": "https://snov.io/pricing",
+      "accessed_at": "2026-12-29",
+      "supports": "Snov.io pricing page cited for email finder, checker, campaigns (Email finder, verifier, drip campaigns, LinkedIn tools); price details: Starter from $36.75/mo yearly (article profile and comparison table row, dated 2026-12-29).",
+      "verified": true,
+      "verification_note": "Automated HTTPS check on 2026-12-29 returned HTTP 200. Headline price tokens were spot-checked in the live page HTML during the 2026-12-29 writer pass; figures should still be re-read on the vendor page at review because prices change."
+    },
+    {
+      "url": "https://www.kaspr.io/pricing",
+      "accessed_at": "2026-12-29",
+      "supports": "Kaspr pricing page cited for linkedin contact data (Email and phone credits; free plan; browser extension); price details: Starter $49/mo yearly ($65 monthly) (article profile and comparison table row, dated 2026-12-29).",
+      "verified": true,
+      "verification_note": "Automated HTTPS check on 2026-12-29 returned HTTP 200. Headline price tokens were spot-checked in the live page HTML during the 2026-12-29 writer pass; figures should still be re-read on the vendor page at review because prices change."
+    },
+    {
+      "url": "https://www.outreach.io/pricing",
+      "accessed_at": "2026-12-29",
+      "supports": "Outreach pricing page cited for seat fee plus AI credits, sequences, deal work, and forecasting, priced by quote from sales (profile and table row).",
+      "verified": true,
+      "verification_note": "Automated HTTPS check on 2026-12-29 returned HTTP 200. Headline price tokens were spot-checked in the live page HTML during the 2026-12-29 writer pass; figures should still be re-read on the vendor page at review because prices change."
+    },
+    {
+      "url": "https://www.salesloft.com/pricing",
+      "accessed_at": "2026-12-29",
+      "supports": "Salesloft pricing page cited for Cadence, Conversations, Deals, Rhythm, and forecasting tools, priced by quote from sales (profile and table row).",
+      "verified": true,
+      "verification_note": "Automated HTTPS check on 2026-12-29 returned HTTP 200. Headline price tokens were spot-checked in the live page HTML during the 2026-12-29 writer pass; figures should still be re-read on the vendor page at review because prices change."
+    },
+    {
+      "url": "https://www.lemlist.com/pricing",
+      "accessed_at": "2026-12-29",
+      "supports": "Lemlist pricing page cited for multichannel outreach (Email plan; multichannel adds LinkedIn, SMS, WhatsApp); price details: Email $69/mo ($55/mo yearly) (article profile and comparison table row, dated 2026-12-29).",
+      "verified": true,
+      "verification_note": "Automated HTTPS check on 2026-12-29 returned HTTP 200. Headline price tokens were spot-checked in the live page HTML during the 2026-12-29 writer pass; figures should still be re-read on the vendor page at review because prices change."
+    },
+    {
+      "url": "https://www.instantly.ai/pricing",
+      "accessed_at": "2026-12-29",
+      "supports": "Instantly pricing page cited for cold email (Unlimited accounts and warm-up on Growth; lead database); price details: Growth $47/mo; VIP Starter $94/mo (article profile and comparison table row, dated 2026-12-29).",
+      "verified": true,
+      "verification_note": "Automated HTTPS check on 2026-12-29 returned HTTP 200. Headline price tokens were spot-checked in the live page HTML during the 2026-12-29 writer pass; figures should still be re-read on the vendor page at review because prices change."
+    },
+    {
+      "url": "https://mailshake.com/pricing/",
+      "accessed_at": "2026-12-29",
+      "supports": "Mailshake pricing page cited for outreach by email, phone, linkedin (Email, LinkedIn, phone, and AI outreach tools); price details: Starter $29/mo (article profile and comparison table row, dated 2026-12-29).",
+      "verified": true,
+      "verification_note": "Automated HTTPS check on 2026-12-29 returned HTTP 200. Headline price tokens were spot-checked in the live page HTML during the 2026-12-29 writer pass; figures should still be re-read on the vendor page at review because prices change."
+    },
+    {
+      "url": "https://reply.io/pricing/",
+      "accessed_at": "2026-12-29",
+      "supports": "Reply.io pricing page cited for email and multichannel (Email warm-up on every mailbox; 50 live data credits a month); price details: Email plans from $59/mo (article profile and comparison table row, dated 2026-12-29).",
+      "verified": true,
+      "verification_note": "Automated HTTPS check on 2026-12-29 returned HTTP 200. Headline price tokens were spot-checked in the live page HTML during the 2026-12-29 writer pass; figures should still be re-read on the vendor page at review because prices change."
+    },
+    {
+      "url": "https://woodpecker.co/pricing/",
+      "accessed_at": "2026-12-29",
+      "supports": "Woodpecker pricing page cited for cold email and linkedin (Warm-up, inbox rotation, domain audit, GDPR rules); price details: 40% off yearly plans listed (article profile and comparison table row, dated 2026-12-29).",
+      "verified": true,
+      "verification_note": "Automated HTTPS check on 2026-12-29 returned HTTP 200. Headline price tokens were spot-checked in the live page HTML during the 2026-12-29 writer pass; figures should still be re-read on the vendor page at review because prices change."
+    },
+    {
+      "url": "https://www.hubspot.com/products/sales",
+      "accessed_at": "2026-12-29",
+      "supports": "HubSpot Sales Hub product page cited for CRM-based sales tools, 14-day free trial, free tools, and paid tiers quoted by seats and features (profile and table row).",
+      "verified": true,
+      "verification_note": "Automated HTTPS check on 2026-12-29 returned HTTP 200. Headline price tokens were spot-checked in the live page HTML during the 2026-12-29 writer pass; figures should still be re-read on the vendor page at review because prices change."
+    },
+    {
+      "url": "https://www.salesforce.com/sales/pricing/",
+      "accessed_at": "2026-12-29",
+      "supports": "Salesforce Sales Cloud pricing page cited for crm platform (Starter Suite, Pro Suite; Core and Advanced editions); price details: Starter Suite $25/user/mo (article profile and comparison table row, dated 2026-12-29).",
+      "verified": true,
+      "verification_note": "Automated HTTPS check on 2026-12-29 returned HTTP 200. Headline price tokens were spot-checked in the live page HTML during the 2026-12-29 writer pass; figures should still be re-read on the vendor page at review because prices change."
+    },
+    {
+      "url": "https://www.zoho.com/crm/zohocrm-pricing.html",
+      "accessed_at": "2026-12-29",
+      "supports": "Zoho CRM pricing page cited for crm platform (Free for up to 3 users; Express, Standard, Professional, Enterprise); price details: Free for 3 users; paid per user (article profile and comparison table row, dated 2026-12-29).",
+      "verified": true,
+      "verification_note": "Automated HTTPS check on 2026-12-29 returned HTTP 200. Headline price tokens were spot-checked in the live page HTML during the 2026-12-29 writer pass; figures should still be re-read on the vendor page at review because prices change."
+    },
+    {
+      "url": "https://www.freshworks.com/crm/pricing/",
+      "accessed_at": "2026-12-29",
+      "supports": "Freshsales pricing page cited for crm platform (Growth, Pro, Enterprise; contact scoring on Pro); price details: Growth $9/user/mo yearly (article profile and comparison table row, dated 2026-12-29).",
+      "verified": true,
+      "verification_note": "Automated HTTPS check on 2026-12-29 returned HTTP 200. Headline price tokens were spot-checked in the live page HTML during the 2026-12-29 writer pass; figures should still be re-read on the vendor page at review because prices change."
+    },
+    {
+      "url": "https://monday.com/crm/pricing",
+      "accessed_at": "2026-12-29",
+      "supports": "monday Sales CRM pricing page cited for work-based crm (Leads, contacts, and deals on monday boards); price details: Basic $12 to $18/seat/mo (article profile and comparison table row, dated 2026-12-29).",
+      "verified": true,
+      "verification_note": "Automated HTTPS check on 2026-12-29 returned HTTP 200. Headline price tokens were spot-checked in the live page HTML during the 2026-12-29 writer pass; figures should still be re-read on the vendor page at review because prices change."
+    },
+    {
+      "url": "https://close.com/pricing",
+      "accessed_at": "2026-12-29",
+      "supports": "Close pricing page cited for crm with calling (Built-in calling, email, SMS; 14-day free trial); price details: Solo $9/mo yearly ($19 monthly) (article profile and comparison table row, dated 2026-12-29).",
+      "verified": true,
+      "verification_note": "Automated HTTPS check on 2026-12-29 returned HTTP 200. Headline price tokens were spot-checked in the live page HTML during the 2026-12-29 writer pass; figures should still be re-read on the vendor page at review because prices change."
+    },
+    {
+      "url": "https://www.copper.com/pricing",
+      "accessed_at": "2026-12-29",
+      "supports": "Copper pricing page cited for crm for google workspace (Pipelines, task automation; bulk email on higher plans); price details: Basic $29/seat/mo (article profile and comparison table row, dated 2026-12-29).",
+      "verified": true,
+      "verification_note": "Automated HTTPS check on 2026-12-29 returned HTTP 200. Headline price tokens were spot-checked in the live page HTML during the 2026-12-29 writer pass; figures should still be re-read on the vendor page at review because prices change."
+    },
+    {
+      "url": "https://www.clay.com/pricing",
+      "accessed_at": "2026-12-29",
+      "supports": "Clay pricing page cited for data enrichment and workflows (Free plan with 500 actions and 100 data credits a month); price details: Free plan; paid plans by use (article profile and comparison table row, dated 2026-12-29).",
+      "verified": true,
+      "verification_note": "Automated HTTPS check on 2026-12-29 returned HTTP 200. Headline price tokens were spot-checked in the live page HTML during the 2026-12-29 writer pass; figures should still be re-read on the vendor page at review because prices change."
+    },
+    {
+      "url": "https://insidesalesassistant.com/services/meeting-coordination",
+      "accessed_at": "2026-12-29",
+      "supports": "Required internal service link used when explaining the meeting handoff in the 'Hand off meetings cleanly' section.",
+      "verified": true,
+      "verification_note": "Automated HTTPS check on 2026-12-29 returned HTTP 200; internal destination required by the sheet brief."
+    }
+  ]
+}

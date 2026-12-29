@@ -305,6 +305,16 @@ header .brand>span{min-width:0}header nav{margin-left:auto}
 .dec15-references h2{font-size:1.25rem;margin:0 0 .6rem}
 .dec15-references ul{margin:0;padding-left:1.1rem}
 .dec15-references li{margin:.35rem 0;font-size:.92rem;line-height:1.5}
+.dec15-table-wrap{width:100%;max-width:100%;margin:1rem 0 1.35rem;border:1px solid var(--line);border-radius:12px;overflow-x:auto;background:white}
+.dec15-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.9rem;line-height:1.45}
+.dec15-table th,.dec15-table td{padding:.6rem .7rem;text-align:left;vertical-align:top;white-space:normal;overflow-wrap:anywhere;word-break:normal;border-bottom:1px solid var(--line)}
+.dec15-table thead th{background:#0d1b2e;color:white;font-size:.78rem;letter-spacing:.02em;font-weight:800;border-bottom:0}
+.dec15-table tbody th{font-weight:700;color:var(--ink);background:#f6f7f9}
+.dec15-table tbody tr:last-child th,.dec15-table tbody tr:last-child td{border-bottom:0}
+.dec15-col-tool{width:17%}
+.dec15-col-job{width:17%}
+.dec15-col-features{width:33%}
+.dec15-col-price{width:33%}
 @media(max-width:1023px){
   .dec15-hero{grid-template-columns:1fr;gap:1.4rem;align-items:start}
   .dec15-hero__image{width:100%;max-width:none;height:auto;justify-self:start}
@@ -326,4 +336,6 @@ header .brand>span{min-width:0}header nav{margin-left:auto}
   .dec15-banner .article-banner-panel{flex-direction:column;align-items:flex-start;gap:.85rem;padding:1.05rem 1.1rem}
   .dec15-banner__heading{max-width:none}
   .dec15-banner__button{width:100%}
+  .dec15-table{min-width:640px;font-size:.86rem}
+  .dec15-table th,.dec15-table td{padding:.55rem .6rem}
 }
