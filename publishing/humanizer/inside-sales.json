@@ -1,0 +1,30 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/inside-sales.before.md",
+  "before_sha256": "9d168024eaed88c693b3fe31f9568beeb7c637a397e2ad58f1b7abce64b17dad",
+  "audit_path": "publishing/humanizer/inside-sales.audit.md",
+  "final_sha256": "192961f8048fc3b32230a1240c91e8cb8b821a14dc45ee27c3b4d2a4a895eaeb",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Inside Sales: What the Role Is and Where It Is Hiring",
+    "What is Inside Sales?",
+    "Key Responsibilities of Inside Sales Teams",
+    "Current Job Market for Inside Sales",
+    "Regional Hiring Trends (Colorado, New Jersey)",
+    "Skills and Tools for Inside Sales Success",
+    "Common questions answered",
+    "Where are inside sales jobs currently hiring?",
+    "How is inside sales different from outside sales?",
+    "Do inside sales jobs pay well?",
+    "Do you need a degree for inside sales?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}

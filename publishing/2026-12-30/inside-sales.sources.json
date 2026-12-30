@@ -1,0 +1,51 @@
+{
+  "slug": "inside-sales",
+  "checked_at": "2026-12-30",
+  "sources": [
+    {
+      "url": "https://www.bls.gov/ooh/sales/wholesale-and-manufacturing-sales-representatives.htm",
+      "accessed_at": "2026-12-30",
+      "supports": "BLS Occupational Outlook Handbook chapter for wholesale and manufacturing sales representatives, cited for the definition of office-based sales reps who cold-call groups and take inbound calls, 1,571,400 jobs, 0% projected change 2025-2035 (about 7,700 fewer jobs), about 123,400 openings per year, May 2025 median pay of $72,080 (nontechnical) and $104,920 (technical/scientific), remote sales tools, and typical education (high school diploma for nontechnical roles).",
+      "verified": true,
+      "verification_note": "Verified in the 2026-12-30 writer pass (figures matched the BLS page). An automated curl recheck later on 2026-12-30 returned HTTP 403 bot protection, so the HTTP status itself could not be re-confirmed programmatically."
+    },
+    {
+      "url": "https://www.bls.gov/oes/current/oes_co.htm",
+      "accessed_at": "2026-12-30",
+      "supports": "BLS Occupational Employment and Wage Statistics, Colorado, May 2025 estimates: 27,530 wholesale/manufacturing sales reps with average pay $91,500 and median $79,250; 4,150 technical/scientific sales reps with average pay $140,020; 37,810 service sales reps with average pay $93,520; larger margin of error on the technical group.",
+      "verified": true,
+      "verification_note": "Verified in the 2026-12-30 writer pass against the state OEWS table. Automated curl recheck on 2026-12-30 returned HTTP 403 bot protection."
+    },
+    {
+      "url": "https://www.bls.gov/oes/current/oes_nj.htm",
+      "accessed_at": "2026-12-30",
+      "supports": "BLS Occupational Employment and Wage Statistics, New Jersey, May 2025 estimates: 34,360 wholesale/manufacturing sales reps with average pay $99,790 and median $79,410; 5,600 technical/scientific sales reps with average pay $142,790; 44,980 service sales reps with average pay $93,800.",
+      "verified": true,
+      "verification_note": "Verified in the 2026-12-30 writer pass against the state OEWS table. Automated curl recheck on 2026-12-30 returned HTTP 403 bot protection."
+    },
+    {
+      "url": "https://www.onetonline.org/link/summary/41-4012.00",
+      "accessed_at": "2026-12-30",
+      "supports": "O*NET OnLine summary for Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products (41-4012.00), cited for key skills (active listening, speaking, persuasion, service orientation) and tools (Salesforce CRM, Microsoft Excel/Office, Google Meet, Webex, HubSpot).",
+      "verified": true,
+      "verification_note": "Automated HTTPS check on 2026-12-30 returned HTTP 200."
+    },
+    {
+      "url": "https://insidesalesassistant.com/services/meeting-coordination",
+      "accessed_at": "2026-12-30",
+      "supports": "Internal destination required by the sheet brief; linked from the first section when explaining the meeting handoff after a rep books a meeting.",
+      "verified": true,
+      "verification_note": "Automated HTTPS check on 2026-12-30 returned HTTP 200."
+    }
+  ],
+  "unverified_or_blocked": [
+    {
+      "url": "https://www.indeed.com/q-inside-sales-l-colorado-jobs.html",
+      "reason": "SERP context only; automated fetch blocked (HTTP 403 reported in 2026-12-30 writer pass). Live job counts are not stated in the article."
+    },
+    {
+      "url": "https://www.ziprecruiter.com/Jobs/Inside-Sales/--in-New-Jersey",
+      "reason": "SERP context only; automated fetch blocked (HTTP 403 reported in 2026-12-30 writer pass). Live job counts are not stated in the article."
+    }
+  ]
+}
