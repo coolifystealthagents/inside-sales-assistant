@@ -46,11 +46,13 @@ import { december15BlogPosts } from './december15-blog';
 import { december16BlogPosts } from './december16-blog';
 import { december17BlogPosts } from './december17-blog';
 import { december29BlogPosts } from './december29-blog';
+import { december30BlogPosts } from './december30-blog';
 import { october22BlogBatch, october22ResearchBatch } from './october22Batch';
 import { october27BlogBatch, october27ResearchBatch } from './october27Batch';
 import { october28BlogBatch, october28ResearchBatch } from './october28Batch';
 
 export const blogPosts: BlogPost[] = [
+  ...december30BlogPosts,
   ...december29BlogPosts,
   ...december17BlogPosts,
   ...december16BlogPosts,
