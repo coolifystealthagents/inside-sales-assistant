@@ -117,7 +117,7 @@ export default function ServicesPage() {
     <section className={styles.managedSection} aria-labelledby="managed-support-heading">
       <div className={`${styles.shell} ${styles.managedGrid}`}>
         <figure className={styles.managedImageFrame}>
-          <Image src={imagery.managedSupport.src} alt={imagery.managedSupport.alt} width={2400} height={1600} sizes="(max-width: 900px) 100vw, 48vw" style={{ objectPosition: imagery.managedSupport.position }} />
+          <Image src="/section-images/M-PEOPLE-009.webp" alt="Assistant meeting with colleagues" width={2048} height={1374} sizes="(max-width: 900px) 100vw, 48vw" style={{ objectPosition: imagery.managedSupport.position }} />
         </figure>
         <div className={styles.managedCopy}>
           <p className={`eyebrow ${styles.eyebrow}`}>Managed service support</p>
